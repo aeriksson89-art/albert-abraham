@@ -1,0 +1,8 @@
+__pycache__/
+motor/ep*/*.mp4
+motor/ep*/*.wav
+motor/ep*/*.jpg
+motor/ep*/l.txt
+motor/ep*/tl.js
+motor/omslag/
+.env

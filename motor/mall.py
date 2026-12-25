@@ -1,0 +1,176 @@
+"""Omslagsmall för Albert & Abraham. Ny bild: lägg till en rad i AVSNITT och kör
+     python mall.py            alla        python mall.py abraham   bara en
+Titel: högst ca 14 tecken per rad, dela med |. Underrad: högst ca 26 tecken.
+Allt viktigt ligger i den säkra zonen y 270-1536, utanför appens knappar och text."""
+import base64,random,math,asyncio,glob,html,sys
+b=lambda p:base64.b64encode(open(glob.glob(p)[0],'rb').read()).decode()
+GOLD,IVORY,BLUE='#E3B55B','#F5EEDC','#7fa8e6'
+def stars():
+    o=''
+    for _ in range(620):
+        x,y=random.uniform(0,1080),random.uniform(0,1330)
+        o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{random.choice([.7,.9,1.1,1.5,2])}" fill="#f5eedc" opacity="{random.uniform(.12,.75)*(1-y/2200):.2f}"/>'
+    for _ in range(900):
+        t=random.uniform(-.1,1.1);x=1080*t+random.gauss(0,75);y=1250-900*t+random.gauss(0,95)
+        if y<1300:o+=f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{random.choice([.6,.8,1])}" fill="#dfe6ff" opacity="{random.uniform(.08,.4):.2f}"/>'
+    return o
+DEFS=f'''<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b20"/><stop offset=".45" stop-color="#0B1330"/><stop offset=".78" stop-color="#1b2a55"/><stop offset="1" stop-color="#3a3a58"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6dc9c"/><stop offset=".55" stop-color="#E3B55B"/><stop offset="1" stop-color="#c8923a"/></linearGradient>
+<linearGradient id="d1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2546"/><stop offset="1" stop-color="#0d1430"/></linearGradient>
+<linearGradient id="d2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#252a48"/><stop offset="1" stop-color="#0c122b"/></linearGradient>
+<linearGradient id="d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c2b42"/><stop offset=".5" stop-color="#171a34"/><stop offset="1" stop-color="#080c20"/></linearGradient>
+<radialGradient id="pool" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".75"/><stop offset=".45" stop-color="#d9923c" stop-opacity=".28"/><stop offset="1" stop-color="#d9923c" stop-opacity="0"/></radialGradient>
+<linearGradient id="tl" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#b9782d"/><stop offset=".6" stop-color="#eab259"/><stop offset="1" stop-color="#ffd98c"/></linearGradient>
+<linearGradient id="tr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5421"/><stop offset="1" stop-color="#c0823a"/></linearGradient>
+<linearGradient id="door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98c"/><stop offset="1" stop-color="#fffaf0"/></linearGradient>
+{''.join(f'<linearGradient id="r{i}" gradientUnits="userSpaceOnUse" x1="540" y1="1500" x2="{x}" y2="1900"><stop offset="0" stop-color="#fff3d0" stop-opacity=".95"/><stop offset=".3" stop-color="{c}" stop-opacity=".95"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></linearGradient>' for i,(x,c) in enumerate([(120,'#E3B55B'),(540,'#F5EEDC'),(960,'#7fa8e6')]))}
+<filter id="b8" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter><filter id="b60" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="60"/></filter><filter id="b120" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="95"/></filter>
+<filter id="ts" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="16" flood-color="#04071a" flood-opacity=".9"/></filter>
+<filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 -.2"/></filter></defs>'''
+DUNES='''<ellipse cx="540" cy="1420" rx="560" ry="130" fill="#b98a5a" opacity=".28" filter="url(#b60)"/>
+<path d="M0,1420C160,1390 300,1290 420,1262C520,1300 700,1410 1080,1392V2200H0Z" fill="url(#d1)"/><path d="M420,1262C450,1330 380,1390 250,1430C500,1420 640,1410 760,1398C640,1370 520,1310 420,1262Z" fill="#0a102a" opacity=".7"/>
+<path d="M0,1500C220,1450 400,1420 620,1450S920,1420 1080,1380V2200H0Z" fill="url(#d2)"/>
+<path d="M0,1600C260,1520 520,1500 760,1530S1000,1560 1080,1590V2200H0Z" fill="url(#d3)"/>
+'''
+TENT='''<circle cx="540" cy="1360" r="250" fill="#ffb95a" opacity=".5" filter="url(#b120)"/>
+<ellipse cx="540" cy="1560" rx="520" ry="150" fill="url(#pool)"/>
+<g filter="url(#b8)" opacity=".75"><path d="M470,1530C430,1650 250,1790 0,1900V1960H190C380,1840 490,1680 512,1530Z" fill="url(#r0)"/><path d="M522,1530H558L618,1930H462Z" fill="url(#r1)"/><path d="M610,1530C650,1650 830,1790 1080,1900V1960H890C700,1840 590,1680 568,1530Z" fill="url(#r2)"/></g>
+<g><path d="M476,1530C440,1650 270,1790 -70,1960L110,1960C330,1820 480,1670 508,1530Z" fill="url(#r0)" opacity=".8"/><path d="M526,1530H554L596,1920H484Z" fill="url(#r1)" opacity=".8"/><path d="M604,1530C640,1650 810,1790 1150,1960L970,1960C750,1820 600,1670 572,1530Z" fill="url(#r2)" opacity=".8"/></g>
+<path d="M540,1150L300,1545H620Z" fill="url(#tl)"/><path d="M540,1150L780,1535L620,1545Z" fill="url(#tr)"/>
+<path d="M540,1150C500,1290 440,1440 392,1545M540,1150L620,1545" stroke="#7a4a1c" stroke-width="3" fill="none" opacity=".55"/>
+<path d="M540,1255C520,1370 490,1470 462,1545H592C582,1450 562,1350 540,1255Z" fill="url(#door)"/><path d="M540,1255C520,1370 490,1470 462,1545L440,1545C478,1450 512,1350 540,1255Z" fill="#8a5421" opacity=".8"/>
+<path d="M300,1545L232,1572M780,1535L852,1560M540,1150L526,1122M540,1150L554,1122" stroke="#b98a4a" stroke-width="4" stroke-linecap="round"/>
+'''
+
+def glow(x,y,r,c='#ffb95a',o=.5):return f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}" opacity="{o}" filter="url(#b120)"/>'
+def lamp(x,y,w,h,r=4):return f'<rect x="{x-10}" y="{y-10}" width="{w+20}" height="{h+20}" rx="12" fill="#ffb95a" opacity=".7" filter="url(#b8)"/><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="url(#door)"/>'
+def desert(m):return f'<g transform="translate(0,-145)">{DUNES}{m}</g>'
+def ark():
+    sea=''.join(f'<path d="M0,{1385+k*62}C180,{1360+k*62} 330,{1408+k*62} 540,{1385+k*62}S900,{1362+k*62} 1080,{1388+k*62}V1920H0Z" fill="{c}"/>' for k,c in enumerate(['#1d2b58','#17234a','#111b3d','#0c1430','#080e24']))
+    refl=''.join(f'<ellipse cx="{540+random.gauss(0,60+k*9):.0f}" cy="{1425+k*17}" rx="{random.uniform(40,130):.0f}" ry="4" fill="#ffd98c" opacity="{.75-k*.045:.2f}"/>' for k in range(16))
+    return glow(540,1230,260)+'<path d="M330,1190H750V1300H330Z" fill="#6b4420"/><path d="M330,1190H540V1300H330Z" fill="#a56d30"/><path d="M296,1200L540,1070L784,1200Z" fill="url(#tl)"/><path d="M540,1070L784,1200H600Z" fill="#8a5421"/>'+''.join(lamp(x,1222,40,50) for x in (380,466,574,660))+'<path d="M170,1285C330,1312 750,1312 910,1285C890,1390 830,1450 720,1450H360C250,1450 190,1390 170,1285Z" fill="url(#hull)"/><path d="M182,1330C360,1354 720,1354 898,1330M204,1378C380,1398 700,1398 876,1378" stroke="#4d2f14" stroke-width="5" fill="none" opacity=".8"/>'+sea.replace('M0,1385','M0,1405',1)+refl
+def city():
+    wall=''.join(f'<rect x="{x}" y="1372" width="42" height="34" fill="#5b4a48"/>' for x in range(60,1020,72))
+    return DUNES_SHIFT+glow(540,1210,330,'#ffb95a',.55)+'<path d="M0,1480C200,1400 380,1370 540,1370S900,1400 1080,1470V1920H0Z" fill="#141a36"/>'+'<g fill="#3a3550"><rect x="205" y="1210" width="150" height="200"/><rect x="372" y="1270" width="80" height="140"/><rect x="765" y="1240" width="90" height="170"/></g><path d="M205,1210C215,1130 250,1105 280,1100C310,1105 345,1130 355,1210Z" fill="#7d8bb0"/><path d="M280,1100V1050M260,1070H300" stroke="#F5EEDC" stroke-width="6"/><rect x="455" y="1240" width="250" height="170" fill="#33456f"/><path d="M455,1240H705" stroke="#E3B55B" stroke-width="8"/><path d="M476,1236C470,1130 520,1080 580,1064C640,1080 690,1130 684,1236Z" fill="url(#tl)"/><path d="M580,1064C640,1080 690,1130 684,1236H610C625,1150 610,1090 580,1064Z" fill="#a66a2a" opacity=".75"/><path d="M580,1064V1034" stroke="#E3B55B" stroke-width="6"/><path d="M590,1002a18,18 0 1 0 0,30a14,14 0 1 1 0,-30Z" fill="#E3B55B"/><rect x="884" y="1120" width="46" height="290" fill="#6d5a50"/><path d="M876,1120L907,1050L938,1120Z" fill="#7fa8e6"/>'+''.join(lamp(x,y,w,h,14) for x,y,w,h in [(258,1262,44,70),(484,1290,34,60),(563,1284,34,76),(642,1290,34,60),(398,1310,24,36),(796,1290,26,42),(899,1160,16,34)])+wall+'<rect x="60" y="1400" width="978" height="120" fill="#4a3e42"/><path d="M60,1430H1038M60,1460H1038M60,1490H1038" stroke="#2b2636" stroke-width="4"/>'+''.join(f'<path d="M{x},{1400+k*30}v30" stroke="#2b2636" stroke-width="4"/>' for k in range(4) for x in range(100+(k%2)*36,1030,72))+'<path d="M0,1510C300,1480 760,1490 1080,1515V1920H0Z" fill="#090e24"/>'
+def die(x,y,z,top,left,right):
+    """Tärning i isometri: z är kantlängden."""
+    a,h=z*.866,z*.5
+    def face(o,u,v,n):
+        spots={1:[(.5,.5)],2:[(.28,.28),(.72,.72)],3:[(.25,.25),(.5,.5),(.75,.75)],5:[(.25,.25),(.75,.25),(.5,.5),(.25,.75),(.75,.75)],6:[(.28,.22),(.28,.5),(.28,.78),(.72,.22),(.72,.5),(.72,.78)]}[n]
+        return ''.join(f'<circle cx="0" cy="0" r="{z*.085:.1f}" fill="#0B1330" transform="matrix({u[0]/z:.3f},{u[1]/z:.3f},{v[0]/z:.3f},{v[1]/z:.3f},{o[0]+u[0]*p+v[0]*q:.1f},{o[1]+u[1]*p+v[1]*q:.1f})"/>' for p,q in spots)
+    J='stroke-width="14" stroke-linejoin="round"'
+    return f'<g transform="translate({x},{y})"><path d="M0,{-z}L{a},{-h}L0,0L{-a},{-h}Z" fill="#fff6df" stroke="#fff6df" {J}/><path d="M{-a},{-h}L0,0V{z}L{-a},{h}Z" fill="#E3B55B" stroke="#E3B55B" {J}/><path d="M{a},{-h}L0,0V{z}L{a},{h}Z" fill="#9c6a2c" stroke="#9c6a2c" {J}/>'+face((0,-z),(a,h),(-a,h),top)+face((-a,-h),(a,h),(0,z),left)+face((0,0),(a,-h),(0,z),right)+'</g>'
+def dice():
+    grid=''.join(f'<path d="M{540+(x-540)*3.4:.0f},1920L{x},1330" stroke="{BLUE}" stroke-width="2" opacity=".28"/>' for x in range(90,1000,75))+''.join(f'<path d="M0,{1330+k*k*9}Q540,{1370+k*k*11} 1080,{1330+k*k*9}" stroke="{BLUE}" stroke-width="2" fill="none" opacity="{.12+k*.03:.2f}"/>' for k in range(9))
+    dust=''.join(f'<circle cx="{540+random.gauss(0,230):.0f}" cy="{1210+random.gauss(0,130):.0f}" r="{random.choice([2,3,4])}" fill="{random.choice([BLUE,IVORY,GOLD])}" opacity="{random.uniform(.25,.9):.2f}"/>' for _ in range(170))
+    return grid+glow(540,1230,320,'#4f7fe0',.55)+'<ellipse cx="540" cy="1420" rx="400" ry="60" fill="#050818" opacity=".7" filter="url(#b60)"/>'+dust+f'<ellipse cx="540" cy="1235" rx="450" ry="120" fill="none" stroke="{GOLD}" stroke-width="3" opacity=".55" transform="rotate(-14 540 1235)"/><circle cx="968" cy="1105" r="13" fill="{IVORY}"/>'+die(395,1240,150,5,3,1)+die(705,1285,125,2,6,3)
+DUNES_SHIFT=f'<g transform="translate(0,-145)">{DUNES}</g>'
+DEFS=DEFS.replace('</defs>','<linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c0823a"/><stop offset="1" stop-color="#5a3617"/></linearGradient></defs>')
+
+C=lambda x,y,r,f,e='':f'<circle cx="{x}" cy="{y}" r="{r}" fill="{f}" {e}/>'
+P=lambda d,f='none',e='':f'<path d="{d}" fill="{f}" {e}/>'
+R=lambda x,y,w,h,f,r=0,e='':f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{f}" {e}/>'
+L=lambda d,c,w,e='':f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linecap="round" stroke-linejoin="round" {e}/>'
+def david(x,y,r,c=GOLD):
+    t=lambda q:'M'+'L'.join(f'{x+r*math.sin(q+a*2.0944):.1f},{y-r*math.cos(q+a*2.0944):.1f}' for a in range(3))+'Z'
+    return L(t(0),c,r*.17)+L(t(math.pi),c,r*.17)
+def cross(x,y,r,c=IVORY):return R(x-r*.13,y-r,r*.26,r*2,c,r*.05)+R(x-r*.62,y-r*.5,r*1.24,r*.26,c,r*.05)
+def moon(x,y,r,c=BLUE):
+    x-=r*.12;return P(f'M{x+r*.42},{y-r*.9}A{r},{r} 0 1 0 {x+r*.42},{y+r*.9}A{r*.8},{r*.8} 0 1 1 {x+r*.42},{y-r*.9}Z',c)
+def spark(x,y,r,c=IVORY,n=4,k=.2):return P('M'+'L'.join(f'{x+math.sin(a*math.pi/n)*(r if a%2==0 else r*k):.1f},{y-math.cos(a*math.pi/n)*(r if a%2==0 else r*k):.1f}' for a in range(2*n))+'Z',c)
+SYM=[('Judaism',david,GOLD),('Christianity',cross,IVORY),('Islam',moon,BLUE)]
+def faiths(y,which):
+    from PIL import ImageFont
+    f=ImageFont.truetype('o.ttf',42);it=[SYM[w] for w in which];ws=[74+f.getlength(n) for n,_,_ in it];x=540-(sum(ws)+56*(len(it)-1))/2;o=''
+    for (n,fn,c),w in zip(it,ws):o+=fn(x+27,y,27,c)+f'<text x="{x+68:.0f}" y="{y+14}" font-family="O" font-size="42" fill="{c}" filter="url(#ts)">{n}</text>';x+=w+56
+    return o
+def pool(y=1420,c='#ffcf7a'):return f'<ellipse cx="540" cy="{y}" rx="470" ry="95" fill="url(#pool)"/>'
+def flat(m,g=1):return DUNES_SHIFT+(glow(540,1220,280)+pool() if g else '')+m
+def space(m,c='#4f7fe0'):
+    return ''.join(L(f'M{540+(x-540)*3.4:.0f},1920L{x},1330',BLUE,2,'opacity=".28"') for x in range(90,1000,75))+''.join(L(f'M0,{1330+q*q*9}Q540,{1370+q*q*11} 1080,{1330+q*q*9}',BLUE,2,f'opacity="{.12+q*.03:.2f}"') for q in range(9))+glow(540,1230,320,c,.55)+m
+def card(x,y,a,z,m):return f'<g transform="translate({x},{y}) rotate({a}) scale({z})">'+R(-108,-138,216,276,'#04071a',14,'opacity=".6" filter="url(#b8)"')+R(-105,-135,210,270,'url(#gold)',12)+R(-92,-122,184,244,'url(#d1)',6)+m+'</g>'
+def album():return flat(card(275,1260,-9,1.15,david(0,0,60))+card(805,1260,9,1.15,moon(0,0,62))+card(540,1225,0,1.3,cross(0,0,66)))
+def garden():
+    fr=[(395,1150),(470,1085),(560,1055),(655,1100),(705,1180),(610,1175),(500,1185),(425,1235),(660,1245)]
+    return flat(P('M500,1480C520,1400 515,1330 470,1270L520,1290L540,1230L565,1290L620,1262C575,1330 565,1400 590,1480Z','url(#hull)')+''.join(C(x,y,r,c) for x,y,r,c in [(420,1190,115,'#14244a'),(660,1190,118,'#101d40'),(540,1110,135,'#1a2d58'),(500,1215,95,'#1a2d58'),(610,1220,90,'#14244a')])+''.join(C(x,y,34,'#ffb95a','opacity=".55" filter="url(#b8)"')+C(x,y,20,'url(#tl)') for x,y in fr)+L('M470,1475C640,1470 640,1400 545,1392C450,1384 455,1320 560,1318C610,1316 632,1300 640,1276',BLUE,24)+C(642,1272,20,BLUE)+C(648,1266,4,'#0B1330'))
+def moses():
+    w=lambda d,c:P(d,c)
+    left=w('M0,1040C160,1050 330,1090 400,1180C450,1260 420,1400 330,1560L0,1700Z','#1c3568')+w('M0,1120C150,1130 280,1170 340,1240C385,1310 360,1420 280,1560L0,1690Z','#244a8c')+w('M0,1230C110,1240 220,1270 265,1330C300,1390 270,1480 210,1570L0,1680Z','#17305f')+L('M0,1040C160,1050 330,1090 400,1180C450,1260 420,1400 330,1560','#a9c6f5',7)+''.join(L(f'M0,{1090+q*48}C140,{1100+q*48} 260,{1130+q*46} {330-q*16},{1200+q*44}','#7fa8e6',3,'opacity=".45"') for q in range(7))
+    return glow(540,1230,260)+P('M0,1480H1080V1920H0Z','#0c1430')+P('M500,1290H580L820,1920H260Z','url(#path)')+left+f'<g transform="translate(1080,0) scale(-1,1)">{left}</g>'+C(540,1275,70,'#fff3d0','filter="url(#b8)"')
+def crown(x,y,z):return f'<g transform="translate({x},{y}) scale({z})">'+P('M-170,-110L-85,0L0,-190L85,0L170,-110L140,120H-140Z','url(#tl)')+P('M0,-190L85,0L170,-110L140,120H0Z','#8a5421','opacity=".55"')+R(-148,110,296,44,'url(#gold)',8)+''.join(C(q,132,11,c) for q,c in [(-90,BLUE),(0,IVORY),(90,BLUE)])+C(-170,-118,15,IVORY)+C(0,-200,18,IVORY)+C(170,-118,15,IVORY)+'</g>'
+def kings():return flat(crown(350,1290,1.1)+crown(745,1330,.88))
+def recap():return flat(''.join(card(x,y,0,.82,f'<text x="0" y="46" text-anchor="middle" font-family="S" font-size="140" fill="url(#gold)">{n}</text>') for n,(x,y) in enumerate([(320,1110),(540,1110),(760,1110),(320,1360),(540,1360),(760,1360)],1)))
+def manger():return flat(P('M540,1080L720,1400H360Z','#fff3d0','opacity=".22" filter="url(#b8)"')+glow(540,1075,80,'#ffe9b0',.8)+spark(540,1075,110,IVORY,8,.18)+L('M380,1360L690,1500M700,1360L390,1500','#6b4420',26)+P('M320,1330H760L700,1440H380Z','url(#hull)')+P('M390,1330C430,1262 650,1262 690,1330Z','#fff3d0')+''.join(L(f'M{x},1335l{random.randint(-30,30)},-52',GOLD,7) for x in range(335,760,28)),0)
+def cave():return glow(560,1330,200)+P('M0,1480L220,1260L370,1350L590,1000L800,1300L900,1230L1080,1400V1920H0Z','#1a2347')+P('M590,1000L800,1300L720,1480L540,1220Z','#27315c')+C(560,1420,170,'#ffb95a','opacity=".6" filter="url(#b8)"')+P('M440,1500Q440,1290 555,1290Q675,1290 675,1500Z','url(#door)')+P('M0,1495C300,1470 760,1470 1080,1500V1920H0Z','#0a1028')+pool(1510)+moon(250,1080,58)
+def hour():return flat(P('M420,1070H660C660,1190 580,1220 560,1250C580,1280 660,1310 660,1430H420C420,1310 500,1280 520,1250C500,1220 420,1190 420,1070Z','#7fa8e6','opacity=".2"')+P('M446,1140H634C620,1200 565,1220 540,1246C515,1220 460,1200 446,1140Z','url(#tl)')+L('M540,1246V1370',GOLD,7)+P('M430,1430C440,1370 500,1345 540,1340C580,1345 640,1370 650,1430Z','url(#tl)')+L('M420,1070C420,1190 500,1220 520,1250C500,1280 420,1310 420,1430M660,1070C660,1190 580,1220 560,1250C580,1280 660,1310 660,1430',IVORY,8)+R(385,1040,310,34,'url(#gold)',10)+R(385,1428,310,34,'url(#gold)',10))
+def arches():return flat(''.join(C(x,1340,110,'#ffb95a','opacity=".45" filter="url(#b8)"')+P(f'M{x-105},1480V1180Q{x-105},1050 {x},1040Q{x+105},1050 {x+105},1180V1480Z','#2a3560')+P(f'M{x-80},1480V1190Q{x-80},1078 {x},1068Q{x+80},1078 {x+80},1190V1480Z','url(#door)')+fn(x,1200,44,c) for x,fn,c in [(290,david,'#9c6a2c'),(540,cross,'#5a3617'),(790,moon,'#2f56a0')]))
+def plate():return flat(f'<ellipse cx="540" cy="1310" rx="290" ry="150" fill="#0a1028" opacity=".6" filter="url(#b8)"/><ellipse cx="540" cy="1280" rx="290" ry="150" fill="url(#gold)"/><ellipse cx="540" cy="1272" rx="272" ry="138" fill="{IVORY}"/><ellipse cx="540" cy="1280" rx="190" ry="92" fill="#d9cfb8"/><ellipse cx="540" cy="1284" rx="182" ry="86" fill="#efe6d0"/>'+L('M150,1150V1215Q150,1255 178,1255Q206,1255 206,1215V1150M178,1150V1420',GOLD,11)+P('M905,1150Q950,1210 925,1300H898V1150Z',GOLD)+L('M903,1150V1420',GOLD,11))
+def wings():
+    w=''.join(P(f'M50,{-40+q*48}C{170-q*8},{-190+q*50} {300-q*30},{-210+q*66} {390-q*52},{-170+q*84}C{310-q*34},{0+q*44} 190,{20+q*40} 50,{30+q*44}Z',c) for q,c in enumerate(['#fff6df','#e6d9bb','#c7b68f','#9d8a63']))
+    return flat(f'<g transform="translate(540,1230)">{w}<g transform="scale(-1,1)">{w}</g></g>'+C(540,1290,120,'#ff8a3a','opacity=".6" filter="url(#b8)"')+P('M540,1050C680,1220 640,1330 625,1380Q600,1450 540,1455Q470,1450 455,1370Q450,1290 500,1220Q506,1290 530,1290Q520,1150 540,1050Z','url(#fire)')+P('M543,1240C610,1330 590,1390 580,1410Q562,1436 540,1436Q500,1430 500,1375Q508,1335 530,1310Q538,1345 552,1340Q544,1290 543,1240Z','#fff3d0'))
+def lamps4():return flat(''.join(C(x,y-95,60,'#ffb95a','opacity=".7" filter="url(#b8)"')+P(f'M{x},{y-160}C{x+42},{y-100} {x+28},{y-60} {x},{y-56}C{x-28},{y-60} {x-42},{y-100} {x},{y-160}Z','url(#door)')+P(f'M{x-80},{y-40}Q{x-60},{y+42} {x},{y+42}Q{x+60},{y+42} {x+80},{y-40}Q{x},{y-66} {x-80},{y-40}Z','url(#hull)')+P(f'M{x-34},{y+36}H{x+34}L{x+50},{y+64}H{x-50}Z','#6b4420') for x,y in [(210,1330),(430,1390),(650,1390),(870,1330)]))
+def food():return flat(P('M600,1060H810C815,1190 775,1250 715,1262V1400C770,1406 795,1420 800,1440H610C615,1420 640,1406 695,1400V1262C635,1250 595,1190 600,1060Z','url(#tl)')+P('M612,1100H798C795,1185 765,1232 705,1240C645,1232 615,1185 612,1100Z','#6e2436')+'<ellipse cx="370" cy="1370" rx="225" ry="92" fill="url(#hull)"/><ellipse cx="362" cy="1345" rx="205" ry="80" fill="url(#tl)"/>'+''.join(L(f'M{x},1290q30,45 10,100','#8a5421',10) for x in (270,350,430)))
+def roads():
+    r=''.join(P(d,f'url(#q{n})') for n,d in enumerate(['M505,1270L525,1270C500,1420 330,1620 90,1920H-160C260,1610 460,1420 505,1270Z','M530,1270H550L640,1920H440Z','M555,1270L575,1270C620,1420 820,1610 1240,1920H990C750,1620 580,1420 555,1270Z']))
+    return DUNES_SHIFT+glow(540,1200,300)+C(540,1200,115,'#fff3d0','filter="url(#b8)"')+P('M0,1275C300,1258 780,1258 1080,1275V1920H0Z','#0f1735')+r
+def fir(x,y,z):return f'<g transform="translate({x},{y}) scale({z})">'+R(-12,-20,24,50,'#2b1c14')+P('M0,-190L130,0H-130ZM0,-290L105,-110H-105ZM0,-380L75,-215H-75Z','#132a3c')+P('M0,-380L38,-296L14,-312L0,-290L-14,-312L-38,-296ZM-105,-110L-60,-187L-30,-150L-50,-128ZM-130,0L-80,-73L-40,-30L-70,-14Z','#dfe8fa')+'</g>'
+def xmas():return P('M0,1400C300,1350 700,1350 1080,1395V1920H0Z','#2a3a68')+glow(540,1290,260)+fir(120,1450,1.0)+fir(270,1420,.7)+fir(955,1450,1.1)+fir(820,1415,.65)+R(650,1070,62,130,'#4d2f14')+P('M540,1070L770,1250V1450H310V1250Z','url(#wood)')+''.join(L(f'M{x},1260V1445','#4a1f18',4,'opacity=".7"') for x in range(342,760,34))+R(500,1320,80,130,'#1d3a3a',4)+''.join(lamp(x,1290,88,88)+L(f'M{x+44},1290V1378M{x},1334H{x+88}','#6b3a26',6) for x in (365,627))+L('M285,1262L540,1062L795,1262',IVORY,26)+P('M0,1450C300,1420 780,1425 1080,1455V1920H0Z','#c9d6f0')+P('M0,1520C400,1470 700,1530 1080,1490V1920H0Z','#8ea4d0')+f'<ellipse cx="540" cy="1462" rx="330" ry="34" fill="#ffd98c" opacity=".55" filter="url(#b8)"/>'+''.join(C(random.randint(0,1080),random.randint(950,1700),random.choice([2,3,4,5]),IVORY,'opacity=".8"') for _ in range(110))
+def eyeg(x,y,z):return f'<g transform="translate({x},{y}) scale({z})">'+L('M-300,-130Q-20,-262 310,-104','url(#gold)',36)+P('M-300,0Q-20,-170 300,10Q0,136 -300,0Z',IVORY)+C(0,-10,80,'#0B1330')+C(0,-10,80,'none',f'stroke="{BLUE}" stroke-width="10"')+C(24,-34,18,IVORY)+L('M-300,0Q-20,-170 300,10Q0,136 -300,0Z',GOLD,24)+L('M-55,92V262',GOLD,32)+L('M55,92Q74,236 212,272Q304,280 296,198Q278,146 228,176',GOLD,27)+'</g>'
+def horus():return flat(eyeg(540,1210,1.02))
+def pyramid():return DUNES_SHIFT+C(800,1080,60,IVORY)+glow(800,1080,110,'#cfdcff',.5)+glow(480,1250,240)+P('M80,1440L470,1010L600,1440Z','url(#tl)')+P('M470,1010L880,1440H600Z','#6b4420')+P('M700,1440L880,1240L960,1440Z','url(#hull)')+P('M880,1240L1060,1440H960Z','#4d2f14')+''.join(L(f'M{470-(y-1010)*.905:.0f},{y}L{470+(y-1010)*.302:.0f},{y}','#8a5421',2,'opacity=".6"') for y in range(1060,1440,42))+eyeg(400,1335,.33)+P('M0,1435C300,1420 780,1425 1080,1440V1920H0Z','#141a36')+pool(1450)
+def tr(x,y,c,z):
+    d=[('M0,0C6,-90 -4,-150 0,-215',40),('M0,-205C-20,-270 -70,-300 -120,-370M0,-205C20,-270 70,-300 120,-370M0,-200V-400',26),('M-120,-370C-170,-390 -210,-400 -245,-430M-120,-370C-120,-430 -130,-460 -150,-500M120,-370C170,-390 210,-400 245,-430M120,-370C120,-430 130,-460 150,-500M0,-400C-20,-440 -40,-470 -50,-520M0,-400C20,-440 40,-470 50,-520',14)]
+    e=[(-245,-430),(-150,-500),(-50,-520),(50,-520),(150,-500),(245,-430)]
+    return f'<g transform="translate({x},{y}) scale({z})">'+'<g filter="url(#b8)" opacity=".7">'+''.join(L(a,c,w+10) for a,w in d)+'</g>'+''.join(L(a,c,w) for a,w in d)+''.join(C(a,b,26,c,'opacity=".6" filter="url(#b8)"')+C(a,b,13,IVORY) for a,b in e)+'</g>'
+def tree1(c):return lambda:DUNES_SHIFT+glow(540,1220,280,c,.35)+tr(540,1470,c,.86)+f'<ellipse cx="540" cy="1470" rx="240" ry="26" fill="{c}" opacity=".4" filter="url(#b8)"/>'
+def tree3():return DUNES_SHIFT+glow(540,1300,260,'#ffb95a',.35)+L('M215,1400C230,1480 420,1500 540,1510C660,1500 850,1480 865,1400M540,1400V1510',IVORY,12)+tr(200,1410,GOLD,.54)+tr(540,1410,IVORY,.54)+tr(880,1410,BLUE,.54)+C(540,1510,44,'#ffd98c','filter="url(#b8)"')+C(540,1510,18,IVORY)
+def quarrel():
+    bb=lambda x,y,w,h,c,t:P(f'M{x-w+46},{y-h}H{x+w-46}Q{x+w},{y-h} {x+w},{y-h+46}V{y+h-46}Q{x+w},{y+h} {x+w-46},{y+h}H{x+t+44}L{x+t-22},{y+h+72}L{x+t-38},{y+h}H{x-w+46}Q{x-w},{y+h} {x-w},{y+h-46}V{y-h+46}Q{x-w},{y-h} {x-w+46},{y-h}Z',c)
+    return flat(bb(310,1130,180,108,'url(#gold)',-40)+bb(770,1150,180,108,BLUE,60)+bb(540,1345,180,100,IVORY,0)+david(310,1130,56,'#0B1330')+moon(770,1150,56,'#0B1330')+cross(540,1345,58,'#0B1330'))
+def ball(x,y,r,c):return C(x,y,r*1.5,c,'opacity=".6" filter="url(#b60)"')+C(x,y,r,c)+C(x-r*.3,y-r*.32,r*.3,'#fff','opacity=".55" filter="url(#b8)"')
+def entangle():return space(''.join(L(f'M245,1235Q{318},{1235+a} 392,1235T540,1235T688,1235T835,1235',c,w,f'opacity="{o}"') for a,c,w,o in [(-190,IVORY,6,.9),(190,GOLD,6,.7),(-100,BLUE,4,.6)])+ball(245,1235,100,'#5f8fe8')+ball(835,1235,100,GOLD))
+def cloud(n=420,sx=120,sy=100):return ''.join(C(round(random.gauss(540,sx)),round(random.gauss(1225,sy)),random.choice([2,3,4,5]),random.choice([BLUE,IVORY,GOLD,BLUE]),f'opacity="{random.uniform(.4,1):.2f}"') for _ in range(n))
+def lens():return space(cloud()+C(540,1220,175,'#7fa8e6','opacity=".12"')+C(540,1220,175,'none','stroke="url(#gold)" stroke-width="24"')+L('M668,1348L790,1470','url(#gold)',44)+L('M668,1348L790,1470','#c8923a',30))
+def chip():return space(''.join(L(f'M{x},1010V1450',GOLD,12) for x in range(385,720,62))+''.join(L(f'M320,{y}H760',GOLD,12) for y in range(1075,1410,62))+R(360,1050,360,360,'url(#d1)',28,'stroke="url(#gold)" stroke-width="10"')+C(540,1230,120,'#4f7fe0','opacity=".45" filter="url(#b8)"')+C(540,1230,120,'none',f'stroke="{IVORY}" stroke-width="7"')+f'<ellipse cx="540" cy="1230" rx="120" ry="36" fill="none" stroke="{BLUE}" stroke-width="5"/>'+L('M540,1230L612,1146',GOLD,11)+C(612,1146,17,'url(#gold)')+C(540,1230,10,IVORY))
+def atm(x,y,r,w=7,n=3):return ''.join(f'<g transform="rotate({a*180/n} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*.36}" fill="none" stroke="{GOLD}" stroke-width="{w}"/>'+C(x+r*.8,y+r*.216,r*.075,IVORY)+'</g>' for a in range(n))+C(x,y,r*.4,'#ffb95a','opacity=".7" filter="url(#b8)"')+C(x,y,r*.2,'url(#door)')
+def look():return space(P('M170,1235Q540,930 910,1235Q540,1540 170,1235Z',IVORY)+L('M170,1235Q540,930 910,1235Q540,1540 170,1235Z','url(#gold)',16)+C(540,1235,152,'#13224d')+C(540,1235,152,'none',f'stroke="{BLUE}" stroke-width="9"')+atm(540,1235,125,6))
+def leaf():return space(P('M250,1440C270,1130 500,1010 830,1010C850,1330 660,1470 420,1460C350,1458 290,1452 250,1440Z','url(#leaf)')+L('M200,1490C400,1360 600,1200 780,1055','#e9fbe9',9)+''.join(L(d,'#d6f5dc',5,'opacity=".8"') for d in ['M400,1350L385,1215','M400,1350L540,1390','M505,1262L500,1130','M505,1262L650,1290','M615,1170L620,1060','M615,1170L750,1185'])+cloud(120,230,140),'#3fae7a')
+def light():return space(glow(540,1180,170,'#ffd98c',.9)+''.join(L('M540,985V935',GOLD,9,f'transform="rotate({a} 540 1180)"') for a in range(0,360,30))+C(540,1180,130,'url(#door)')+''.join(L(f'M-60,{1395+q*26}'+''.join('q45,-60 90,0t90,0' for _ in range(7)),c,8,'opacity=".9"') for q,c in enumerate(['#d9604a','#E3B55B','#6fbf8f','#7fa8e6'])))
+def wall():return space('')+''.join(R(-40+q*150-(75 if r%2 else 0),1010+r*72,142,64,['#33283a','#3d2f3e','#2b2434'][(q*2+r)%3],4) for r in range(8) for q in range(9))+P('M0,1000H1080V1600H0Z','url(#wsh)')+C(540,1260,235,'#0a1028')+glow(540,1260,190,'#4f7fe0',.7)+C(540,1260,235,'none',f'stroke="{GOLD}" stroke-width="5" opacity=".7"')+atm(540,1260,205,8)
+_g=lambda i,*st:f'<linearGradient id="{i}" x1="0" y1="0" x2="0" y2="1">'+''.join(f'<stop offset="{o}" stop-color="{c}" stop-opacity="{a}"/>' for o,c,a in st)+'</linearGradient>'
+DEFS=DEFS.replace('</defs>',_g('path',(0,'#fff3d0',1),(.35,'#d9a45a',.9),(1,'#4d2f14',0))+_g('fire',(0,'#ffd98c',1),(.5,'#f0813a',1),(1,'#b8431f',1))+_g('wood',(0,'#a5402c',1),(1,'#6e2a1f',1))+_g('leaf',(0,'#7fd9a0',1),(1,'#1f6b4c',1))+_g('wsh',(0,'#0B1330',.75),(.4,'#0B1330',0),(.7,'#0B1330',0),(1,'#1d2850',1))+''.join(_g(f'q{n}',(0,'#fff3d0',1),(.2,c,.85),(.75,c,0)) for n,c in enumerate([GOLD,IVORY,BLUE]))+'</defs>')
+ALL=(0,1,2)
+def einstein():return DUNES_SHIFT+glow(540,1190,330,'#4f7fe0',.7)+f'<g transform="rotate(-18 540 1190)">'+''.join(f'<ellipse cx="540" cy="1190" rx="{r}" ry="{r*.42:.0f}" fill="none" stroke="{c}" stroke-width="6"/>'+C(540+r*math.cos(a),1190+r*.42*math.sin(a),z,IVORY) for r,c,a,z in [(150,GOLD,2.4,13),(250,IVORY,.5,17),(350,BLUE,3.6,20),(445,GOLD,1.1,24)])+'</g>'+C(540,1190,110,'#ffd98c','opacity=".8" filter="url(#b8)"')+C(540,1190,58,'#fff6df')
+AVSNITT={
+ '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
+ '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
+ '07':('The Recap','6 stories in one',recap,ALL),'08':('Mary &|Jesus','Who is he?',manger,ALL),'09':('Muhammad','The last prophet?',cave,ALL),
+ '10':('The End|of Days','How does it end?',hour,ALL),'11':('Prayer','3 ways, 1 last word',arches,ALL),'12':('Fasting','Why 40 days?',plate,ALL),
+ '13':('Jerusalem','1 hill, 3 stories',city,ALL),'14':('Angels &|Demons','Who is Satan?',wings,ALL),'15':('Women of|the Book','4 women, 3 traditions',lamps4,ALL),
+ '16':('Food','Kosher, halal or anything?',food,ALL),'17':('Pilgrimage','3 faiths, 3 journeys',roads,ALL),'18':('Christmas|Eve','Why the 24th?',xmas,ALL),
+ '19':('A Copy|of Horus?','Checking the claim',horus,ALL),'20':('Horus','Older than Moses',pyramid,ALL),
+ '21':('Judaism','The family tree',tree1(GOLD),(0,)),'22':('Christianity','The family tree',tree1(IVORY),(1,)),'23':('Islam','The family tree',tree1(BLUE),(2,)),
+ '24':('Three Trees','1 shared root',tree3,ALL),'25':('The Family|Quarrel','A theory',quarrel,ALL),
+ 'E18':('Einstein’s|God','Did Albert believe?',einstein,ALL),
+ 'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
+ 'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
+ 'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
+}
+def svg(key):
+    title,sub,motif,rel=AVSNITT[key];random.seed(key);rows=title.split('|');y0=540 if len(rows)==1 else 442
+    t=''.join(f'<text class="t" x="540" y="{y0+i*188}" font-family="S" font-size="{258 if len(rows)==1 else 200}" fill="url(#gold)" filter="url(#ts)">{html.escape(r)}</text>' for i,r in enumerate(rows))
+    y=y0+(len(rows)-1)*188+(26 if set(rows[-1])&set('gjpqyQ') else 0)
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">{DEFS}<rect width="1080" height="1920" fill="url(#sky)"/><path d="M-100,1300L1180,330" stroke="#5a6fb0" stroke-width="190" opacity=".26" filter="url(#b120)"/>{stars()}{motif()}<g text-anchor="middle">{t}<path d="M440,{y+66}H640" stroke="{GOLD}" stroke-width="3" opacity=".8"/><text class="s" x="540" y="{y+162}" font-family="O" font-size="82" fill="{IVORY}" filter="url(#ts)">{html.escape(sub)}</text></g>{faiths(y+252,rel) if rel else ""}<rect width="1080" height="1920" filter="url(#gr)" opacity=".09"/></svg>'
+FIT="""()=>{let m=null;const f=(e,w)=>{const l=e.getComputedTextLength();const s=parseFloat(e.getAttribute('font-size'));return l>w?s*w/l:s};
+const T=[...document.querySelectorAll('.t')];m=Math.min(...T.map(e=>f(e,920)));T.forEach(e=>e.setAttribute('font-size',m));document.querySelectorAll('.s').forEach(e=>e.setAttribute('font-size',f(e,880)))}"""
+async def go(keys):
+    import os;os.makedirs('omslag',exist_ok=True)
+    from playwright.async_api import async_playwright
+    async with async_playwright() as p:
+        br=await p.chromium.launch();pg=await br.new_page(viewport={'width':1080,'height':1920})
+        for k in keys:
+            await pg.set_content(f"<style>@font-face{{font-family:S;src:url(data:font/woff2;base64,{b('S.woff2')})}}@font-face{{font-family:O;src:url(data:font/woff2;base64,{b('outfit-latin-600-normal.woff2')})}}body{{margin:0}}svg{{display:block}}</style>"+svg(k))
+            await pg.evaluate('document.fonts.ready');await pg.evaluate(FIT);await pg.screenshot(path=f'omslag/{k}.jpg',type='jpeg',quality=93)
+        await br.close()
+if __name__=='__main__':asyncio.run(go(sys.argv[1:] or list(AVSNITT)))
