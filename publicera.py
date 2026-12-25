@@ -44,7 +44,7 @@ def main():
         return print("Inget att schemalägga.")
     user = os.environ.get("FB_USER_TOKEN", "").strip()
     if not user:
-        sys.exit("STOPP: hemligheten FB_USER_TOKEN saknas i GitHub.")
+        return print("::warning::Hemligheten FB_USER_TOKEN saknas i GitHub. Avsnitten ligger kvar i kön.")
     sida = call("GET", f"{G}/{SIDA}", user, params={"fields": "id,name,access_token"})
     if sida.get("name") != NAMN or not sida.get("access_token"):
         sys.exit("STOPP: nyckeln når inte sidan Albert & Abraham.")
