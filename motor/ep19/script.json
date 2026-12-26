@@ -1,0 +1,11 @@
+{"say":{"Quran": "Kor-ahn", "Mount Judi": "Mount Joodee"},"scenes":[
+{"key": "hook", "lines": ["Did a flood once cover the whole Earth?", "Three religions tell the story.", "So what do the rocks say?"]},
+{"key": "ark", "lines": ["One man. One ark. Water everywhere.", "In Genesis, the ark lands on the mountains of Ararat.", "In the Quran, it comes to rest on Mount Judi."]},
+{"key": "tablet", "lines": ["In eighteen seventy two, a scholar in London reads a clay tablet.", "A man builds a boat. He loads his animals. He sends out a dove.", "The tale comes from Mesopotamia, and it is older than the Bible."]},
+{"key": "buckland", "lines": ["In Oxford, William Buckland, a priest and a geologist, looked for proof of the flood.", "At first, he was sure he had found it.", "Then he changed his mind.", "Much of it was the work of ice."]},
+{"key": "layers", "lines": ["Today, geologists find no sign of one flood that covered the planet.", "The layers tell of many ages, not one event."]},
+{"key": "mud", "lines": ["But they do find floods.", "In Iraq, ancient cities hold layers of river mud.", "They come from different centuries. Local disasters."]},
+{"key": "blacksea", "lines": ["Some point to the Black Sea, filling up after the Ice Age.", "How big that flood was, is still debated."]},
+{"key": "read", "lines": ["Some believers hold that the flood was worldwide.", "Others read it as a local flood,", "or as a story about starting again."]},
+{"key": "end", "lines": ["Why do you think we still tell it?"]}
+]}
