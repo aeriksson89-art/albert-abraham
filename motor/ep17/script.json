@@ -1,0 +1,11 @@
+{"speed":1.08,"say":{"Quran": "Kor-ahn", "Saint Augustine": "Saint Aw-gustin", "Georges Lemaître": "Zhorzh Luh-mettr"},"scenes":[
+{"key": "hook", "lines": ["Was the world made in six days?", "Or did it take thirteen point eight billion years?", "And does it have to be a fight?"]},
+{"key": "week", "lines": ["Genesis opens with a week.", "Light on day one. Sun and moon on day four.", "On the seventh day, God rests.", "Jews remember it every week, on the Sabbath."]},
+{"key": "nosun", "lines": ["But what is a day, before there is a sun?", "Around the year four hundred, Saint Augustine asked that.", "He came to think that God made everything at once."]},
+{"key": "ages", "lines": ["The Quran also speaks of six days.", "But it says a day with God is like a thousand years of ours.", "Some Muslim scholars read the days as long ages."]},
+{"key": "poll", "lines": ["Other believers take the story as it stands.", "In a poll from twenty twenty four,", "thirty seven percent of Americans said God made humans", "within the last ten thousand years."]},
+{"key": "glow", "lines": ["Science reads the sky.", "Telescopes catch the afterglow of a hot, young universe.", "That light is more than thirteen billion years old."]},
+{"key": "priest", "lines": ["And who first described that beginning?", "Georges Lemaître. A physicist, and a Catholic priest.", "But when the Pope linked the theory to God, he was alarmed.", "His physics, he said, stood outside religion."]},
+{"key": "two", "lines": ["Some see two rival answers.", "Others see two different questions."]},
+{"key": "end", "lines": ["What do you see?"]}
+]}

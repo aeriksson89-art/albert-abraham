@@ -142,6 +142,28 @@ _g=lambda i,*st:f'<linearGradient id="{i}" x1="0" y1="0" x2="0" y2="1">'+''.join
 DEFS=DEFS.replace('</defs>',_g('path',(0,'#fff3d0',1),(.35,'#d9a45a',.9),(1,'#4d2f14',0))+_g('fire',(0,'#ffd98c',1),(.5,'#f0813a',1),(1,'#b8431f',1))+_g('wood',(0,'#a5402c',1),(1,'#6e2a1f',1))+_g('leaf',(0,'#7fd9a0',1),(1,'#1f6b4c',1))+_g('wsh',(0,'#0B1330',.75),(.4,'#0B1330',0),(.7,'#0B1330',0),(1,'#1d2850',1))+''.join(_g(f'q{n}',(0,'#fff3d0',1),(.2,c,.85),(.75,c,0)) for n,c in enumerate([GOLD,IVORY,BLUE]))+'</defs>')
 ALL=(0,1,2)
 def einstein():return DUNES_SHIFT+glow(540,1190,330,'#4f7fe0',.7)+f'<g transform="rotate(-18 540 1190)">'+''.join(f'<ellipse cx="540" cy="1190" rx="{r}" ry="{r*.42:.0f}" fill="none" stroke="{c}" stroke-width="6"/>'+C(540+r*math.cos(a),1190+r*.42*math.sin(a),z,IVORY) for r,c,a,z in [(150,GOLD,2.4,13),(250,IVORY,.5,17),(350,BLUE,3.6,20),(445,GOLD,1.1,24)])+'</g>'+C(540,1190,110,'#ffd98c','opacity=".8" filter="url(#b8)"')+C(540,1190,58,'#fff6df')
+def skapelse():
+    r2=random;dots=''
+    for i in range(1100):
+        q=14+(r2.random()**.7)*400;a=(i%2)*math.pi+math.log(q)*2.3+r2.gauss(0,.2);x,y=math.cos(a)*q,math.sin(a)*q*.5
+        dots+=C(round(540+x*.96+y*.3),round(1210-x*.3+y*.96),r2.choice([2,3,3,5]),r2.choice([IVORY,BLUE,GOLD]),f'opacity="{1-q/620:.2f}"')
+    return DUNES_SHIFT+glow(540,1200,330,'#4f7fe0',.6)+dots+glow(540,1210,70,'#ffe9b0',.9)+C(540,1210,34,'#fff6df','filter="url(#b8)"')+''.join(C(x,y,44,'#ffb95a','opacity=".5" filter="url(#b8)"')+C(x,y,30,'url(#gold)')+f'<text x="{x}" y="{y+14}" text-anchor="middle" font-family="S" font-size="40" fill="#0B1330">{n}</text>' for n,(x,y) in enumerate([(150+q*130,round(1490-math.sin((q+.5)/7*math.pi)*70)) for q in range(7)],1))
+def syndaflod():
+    w=lambda y,a,p:f'M0,{y}'+''.join(f'L{x},{y+a*math.sin(x/95+p)+a*.35*math.sin(x/41-p):.0f}' for x in range(0,1100,15))
+    lag=''.join(P(w(1255+i*62,9,i)+'V1920H0Z',c) for i,c in enumerate(['#8a6a45','#5a6a86','#a5804a','#3f5270','#7a4a3a','#4a3f5c','#2a2745']))
+    spir=lambda x,y:L('M'+'L'.join(f'{x+math.cos(a/6)*a*.42:.1f},{y+math.sin(a/6)*a*.42:.1f}' for a in range(2,84,2)),'#f0dcae',7)
+    fisk=lambda x,y:L(f'M{x-50},{y}Q{x},{y-32} {x+34},{y}L{x+58},{y-18}V{y+18}L{x+34},{y}Q{x},{y+32} {x-50},{y}Z','#f0dcae',6)
+    return glow(540,1120,280,'#4f7fe0',.6)+P(w(1080,26,1)+'V1920H0Z','#2b57b0')+P(w(1130,22,3)+'V1920H0Z','#21458f')+P(w(1185,18,5)+'V1920H0Z','#19356f')+L(w(1080,26,1),'#a9c6f5',7)+lag+spir(250,1410)+fisk(780,1352)+spir(880,1478)+fisk(470,1480)+R(0,1500,1080,420,'url(#d3)',0,'opacity=".55"')
+def forbund():
+    b=''.join(C(x,y,z*1.6,'#ffb95a','opacity=".6" filter="url(#b8)"')+C(x,y,z,'url(#gold)')+f'<text x="{x}" y="{y+z*.42:.0f}" text-anchor="middle" font-family="S" font-size="{z*1.2:.0f}" fill="#0B1330">{n}</text>' for n,(x,y,z) in enumerate([(130+q*112,1480,30) for q in range(7)]+[(925,1470,48)],1))
+    ring=lambda x,c:C(x,1215,150,'none',f'stroke="{c}" stroke-width="34"')
+    return DUNES_SHIFT+glow(540,1215,300)+ring(440,'url(#gold)')+ring(640,BLUE)+f'<path d="M{440+150*math.cos(-.95):.0f},{1215+150*math.sin(-.95):.0f}A150,150 0 0 1 {440+150*math.cos(-.5):.0f},{1215+150*math.sin(-.5):.0f}" fill="none" stroke="{GOLD}" stroke-width="34"/>'+b
+def kalendrar():
+    rad=lambda y,s,fn,c:fn(200,y+75,48,c)+''.join(R(290+i*152,y,138,150,'#0d1638',16,'stroke="#5a6fb0" stroke-width="3"')+R(290+i*152,y,138,74,'#1b2a5c',16)+f'<text x="{359+i*152}" y="{y+116}" text-anchor="middle" font-family="S" font-size="124" fill="{c}">{d}</text>'+R(290+i*152,y+73,138,4,'#070b20') for i,d in enumerate(s))
+    return DUNES_SHIFT+glow(540,1240,330,'#4f7fe0',.5)+rad(1000,'5787',david,GOLD)+rad(1172,'2026',cross,IVORY)+rad(1344,'1448',moon,BLUE)
+def ljushus():
+    st=lambda z,f,e='':''.join(R(540-z,1295-z,2*z,2*z,f,6,f'transform="rotate({a} 540 1295)" {e}') for a in (0,45))
+    return DUNES_SHIFT+glow(540,1295,330)+''.join(L(f'M540,{1295-262}V{1295-262-(60 if q%2 else 34)}',GOLD,8,f'transform="rotate({q*22.5} 540 1295)" opacity=".85"') for q in range(16))+st(178,'url(#gold)')+st(158,'#1d2b5e')+st(120,'none',f'stroke="{BLUE}" stroke-width="7"')+C(540,1295,118,'#ffb95a','opacity=".7" filter="url(#b8)"')+C(540,1295,92,'url(#door)')+L('M540,1203V1387M448,1295H632M475,1230L605,1360M605,1230L475,1360','#c8923a',6)+C(540,1295,26,'#fffaf0')
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -153,6 +175,8 @@ AVSNITT={
  '21':('Judaism','The family tree',tree1(GOLD),(0,)),'22':('Christianity','The family tree',tree1(IVORY),(1,)),'23':('Islam','The family tree',tree1(BLUE),(2,)),
  '24':('Three Trees','1 shared root',tree3,ALL),'25':('The Family|Quarrel','A theory',quarrel,ALL),
  'E18':('Einstein’s|God','Did Albert believe?',einstein,ALL),
+ 'E17':('Creation','6 days or 13.8 billion years?',skapelse,ALL),'E19':('The Flood','What do the rocks say?',syndaflod,ALL),'E20':('The|Covenant','Why circumcision?',forbund,ALL),
+ 'E21':('3 Calendars','What year is it?',kalendrar,ALL),'E22':('The House|of Light','Islam’s golden age of science',ljushus,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
