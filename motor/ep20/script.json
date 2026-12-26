@@ -1,0 +1,11 @@
+{"speed":1.08,"say":{"Quran": "Kor-ahn", "brit milah": "breet meelah", "hadith": "ha-deeth"},"scenes":[
+{"key": "hook", "lines": ["Why are so many boys circumcised?", "The custom is older than the Bible.", "And people still debate it."]},
+{"key": "egypt", "lines": ["An Egyptian tomb, more than four thousand years old,", "shows it carved on the wall.", "So the custom came first.", "The covenant gave it a new meaning."]},
+{"key": "covenant", "lines": ["In Genesis, God makes a covenant with Abraham.", "The sign is in the body.", "For every boy, on the eighth day."]},
+{"key": "jewish", "lines": ["Jews still count those eight days.", "The ceremony is called brit milah, the covenant of circumcision."]},
+{"key": "church", "lines": ["The Gospel of Luke says Jesus was circumcised on day eight too.", "But around the year fifty, church leaders met in Jerusalem.", "Non-Jewish believers, they decided, did not need it."]},
+{"key": "islam", "lines": ["The Quran does not mention it.", "But a hadith says Abraham circumcised himself, and Muslims follow the custom.", "Scholars differ. A duty, or a recommendation?"]},
+{"key": "science", "lines": ["Today, more than one man in three is circumcised.", "Trials found that it cuts men's risk of catching HIV from women by about sixty percent."]},
+{"key": "debate", "lines": ["In twenty twelve, American paediatricians said the benefits outweigh the risks.", "The Dutch medical association says, wait until the boy can decide."]},
+{"key": "end", "lines": ["What should parents pass on, and what should a child choose?"]}
+]}
