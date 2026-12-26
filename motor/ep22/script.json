@@ -1,0 +1,11 @@
+{"say":{"Quran": "Kor-ahn", "Hunayn ibn Ishaq": "Hoo-nayn ibban Iss-hahk", "al-Khwarizmi": "al Kwa-rizmee", "Ibn al-Haytham": "Ibban al Hay-thum", "Betelgeuse": "Beetle-juice", "Altair": "Al-tair"},"scenes":[
+{"key": "hook", "lines": ["How do you see?", "For centuries, many thinkers believed the eye sends out rays.", "Then a man in Cairo looked into the dark."]},
+{"key": "baghdad", "lines": ["First, Baghdad, in the ninth century.", "Scholars are paid to turn Greek science into Arabic.", "A famous translator, Hunayn ibn Ishaq, is a Christian, in a Muslim empire."]},
+{"key": "algebra", "lines": ["In the same city, al-Khwarizmi writes a book about solving equations.", "Its title gave us the word algebra.", "His name gave us algorithm."]},
+{"key": "verse", "lines": ["The Quran calls God the light","of the heavens and the earth.", "But how does light itself behave, here on Earth?"]},
+{"key": "dark", "lines": ["Around the year one thousand and twenty,","Ibn al-Haytham used a dark room with a tiny hole.", "On the wall, the world outside appeared.", "Light enters the eye, he argued.", "And he urged others to repeat his tests."]},
+{"key": "travel", "lines": ["In Spain, Jews and Christians worked together,","to translate Arabic books.", "His book on light reached Europe in Latin.","Kepler studied it."]},
+{"key": "stars", "lines": ["You can still hear it in the night sky.", "Betelgeuse. Aldebaran. Altair.", "All names from Arabic."]},
+{"key": "fade", "lines": ["Why did the golden age fade?", "War, money, politics, religion?", "Historians still argue."]},
+{"key": "end", "lines": ["Whose light are you reading by?"]}
+]}
