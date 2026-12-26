@@ -1,0 +1,11 @@
+{"say":{"Dionysius": "Dye-oh-nissee-us", "Hijra": "Hij-rah", "Umar": "Oomar", "Ramadan": "Ramma-dahn", "AD": "Eh Dee"},"scenes":[
+{"key": "hook", "lines": ["What year is it?", "At the end of twenty twenty six,", "three calendars gave three different answers."]},
+{"key": "jewish", "lines": ["The Jewish year was five thousand, seven hundred and eighty seven.", "It counts from the creation of the world,", "as rabbis worked it out from the Bible."]},
+{"key": "monk", "lines": ["The Christian year counts from the birth of Jesus.", "A monk called Dionysius set it up, around the year five twenty five.", "But most historians place that birth a little earlier.", "Between six and four BC."]},
+{"key": "zero", "lines": ["And he had no zero.", "So one BC is followed directly by AD one."]},
+{"key": "hijra", "lines": ["The Islamic year was fourteen forty eight.", "It counts from the Hijra, when Muhammad left Mecca for Medina, in six twenty two.", "The caliph Umar started the count, some seventeen years later."]},
+{"key": "sum", "lines": ["But wait. Six twenty two plus fourteen forty eight is two thousand and seventy.", "So what went wrong?"]},
+{"key": "moon", "lines": ["Nothing. The Islamic year follows the moon.", "It is about eleven days shorter.", "So Ramadan wanders through the seasons."]},
+{"key": "leap", "lines": ["The Jewish calendar follows the moon as well,", "but adds an extra month, seven times in nineteen years.", "That keeps Passover in spring."]},
+{"key": "end", "lines": ["The sky does not number its years.", "We do. Where would you begin?"]}
+]}
