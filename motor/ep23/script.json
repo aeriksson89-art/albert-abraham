@@ -1,0 +1,11 @@
+{"speed":1.08,"say":{"Ibn al-Shatir":"Ibban ash-Shah-teer","David Gans":"David Gahnss","Copernicus":"Co-pernicus"},"scenes":[
+{"key":"hook","lines":["Was Galileo's trial a war between faith and science?","It is not that simple."]},
+{"key":"moons","lines":["January, sixteen ten. Galileo points a telescope at Jupiter.","He finds four moons.","So not everything circles the Earth."]},
+{"key":"letter","lines":["Some said a moving Earth clashed with the Bible.","Galileo, a Catholic, quoted a churchman.","The Bible teaches how one goes to heaven,","not how heaven goes."]},
+{"key":"trial","lines":["In sixteen sixteen, the Church called the idea false, and against Scripture.","In sixteen thirty three, he stood trial in Rome.","He had to take it back, and lived under house arrest until he died."]},
+{"key":"tides","lines":["But did he have proof? Not yet.","His favourite argument was the tides.","It was wrong. The moon and the sun pull the sea."]},
+{"key":"star","lines":["A rival model, with the Earth at rest, fitted the planets just as well.","Not until eighteen thirty eight did someone measure a star shifting,","as the Earth moves round the sun."]},
+{"key":"three","lines":["Others watched the same sky.","In Damascus, Ibn al-Shatir had a moon model much like that of Copernicus.","In Prague, the Jewish scholar David Gans joined the star watchers."]},
+{"key":"pope","lines":["In nineteen ninety two, Pope John Paul the Second spoke of","a tragic mutual incomprehension."]},
+{"key":"end","lines":["When the book and the sky seem to disagree, what do you do?"]}
+]}

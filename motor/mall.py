@@ -164,6 +164,34 @@ def kalendrar():
 def ljushus():
     st=lambda z,f,e='':''.join(R(540-z,1295-z,2*z,2*z,f,6,f'transform="rotate({a} 540 1295)" {e}') for a in (0,45))
     return DUNES_SHIFT+glow(540,1295,330)+''.join(L(f'M540,{1295-262}V{1295-262-(60 if q%2 else 34)}',GOLD,8,f'transform="rotate({q*22.5} 540 1295)" opacity=".85"') for q in range(16))+st(178,'url(#gold)')+st(158,'#1d2b5e')+st(120,'none',f'stroke="{BLUE}" stroke-width="7"')+C(540,1295,118,'#ffb95a','opacity=".7" filter="url(#b8)"')+C(540,1295,92,'url(#door)')+L('M540,1203V1387M448,1295H632M475,1230L605,1360M605,1230L475,1360','#c8923a',6)+C(540,1295,26,'#fffaf0')
+def teleskop():
+    sky=C(745,1040,86,'#e9c48f')+''.join(R(745-w,y,2*w,h,c,h/2) for y,h,w,c in [(990,14,66,'#c9935a'),(1022,20,82,'#b57a48'),(1060,16,80,'#d3a26c'),(1088,12,64,'#a86d40')])+C(775,1068,12,'#a5402c')+''.join(C(x,y,10,IVORY)+C(x,y,22,'#fff3d0','opacity=".5" filter="url(#b8)"') for x,y in [(560,1090),(630,1070),(880,1002),(950,984)])
+    return DUNES_SHIFT+glow(745,1040,230,'#4f7fe0',.6)+glow(400,1290,230)+sky+L('M400,1275L290,1530M400,1275L510,1530M400,1275V1530','#8a5421',22)+'<g transform="translate(400,1270) rotate(-33)">'+R(-250,-44,280,88,'url(#hull)',10)+R(20,-58,230,116,'url(#gold)',10)+R(240,-70,38,140,GOLD,10)+R(-285,-34,44,68,GOLD,8)+R(6,-62,30,124,'#f6dc9c',8)+'</g>'+C(400,1272,26,GOLD)
+def sidor():
+    ink=lambda x,y,w,n,c,o=0:''.join(L(f'M{x+i*w/n:.0f},{y+(i*5+o)%3*4}h{w/n*.5:.0f}v{14 if (i+o)%3 else 6}'+('h-8' if (i+o)%4==0 else ''),c,5) for i in range(n))
+    silver='<g transform="translate(290,1130) rotate(-8)">'+R(-150,-80,300,160,'#aab4c5',6)+''.join(ink(-118,-56+i*30,236,9,'#4b5468',i) for i in range(4))+R(-172,-92,36,184,'#dfe5ee',16)+R(136,-92,36,184,'#dfe5ee',16)+'</g>'
+    leaf='<g transform="translate(790,1180) rotate(7)">'+R(-150,-200,300,400,'#ecd9ad',8,'stroke="#a5804a" stroke-width="6"')+''.join(L(f'M118,{-155+i*46}'+''.join(f'q-8,{12 if (j+i)%2 else -14} -26,0' for j in range(9)),'#5a3617',7) for i in range(8))+'</g>'
+    pap='<g transform="translate(500,1330) rotate(-4) scale(1.05)">'+P('M-120,-175L-60,-168L-22,-182L48,-172L118,-178L124,-120L108,-60L116,10L88,62L92,120L40,150L22,185L-34,168L-58,120L-92,96L-86,30L-122,-20L-112,-90Z','#c9a566','stroke="#8a6a34" stroke-width="5"')+''.join(ink(-78,-140+i*40,150,6,'#3f2b14',i+1) for i in range(6))+'</g>'
+    return flat('<g transform="translate(0,45)">'+silver+leaf+pap+'</g>')
+HJARNA='M-205,40C-240,-55 -190,-150 -90,-178C0,-208 110,-192 172,-130C228,-76 232,12 188,62C166,92 122,98 92,92C60,122 -20,112 -62,96C-112,112 -186,102 -205,40Z'
+def bon():
+    gy=['M-170,20C-150,-20 -110,-10 -100,-50S-140,-110 -90,-130','M-60,80C-70,30 -20,30 -30,-20S-80,-70 -40,-110S10,-150 0,-180','M40,100C20,60 60,40 50,0S0,-40 30,-80S80,-120 60,-170','M110,80C90,40 140,30 130,-10S90,-60 120,-90S160,-110 150,-140','M-190,60C-150,70 -130,50 -110,60']
+    sp=[(-150,-20),(-80,-120),(-20,30),(70,-60),(140,-10),(100,-140),(20,-140)]
+    return space('<g transform="translate(540,1255) scale(1.35)">'+P('M58,92C70,140 78,170 74,215H112C112,170 120,130 128,96Z','#8a6f8f')+'<ellipse cx="140" cy="108" rx="68" ry="40" fill="#a5809f"/>'+P(HJARNA,'#d3a3b2','stroke="#f3d9d6" stroke-width="5"')+''.join(L(d,'#8a5f80',7) for d in gy)+''.join(C(x,y,30,'#ffe07a','opacity=".85" filter="url(#b8)"')+C(x,y,7,'#fffaf0') for x,y in sp)+'</g>','#ffb27a')
+def portar():
+    o=''
+    for x,c,f in [(230,GOLD,david),(540,IVORY,cross),(850,BLUE,moon)]:
+        a=lambda w,h,y:f'M{x-w},{y}V{y-h}Q{x-w},{y-h-w*1.3} {x},{y-h-w*1.45}Q{x+w},{y-h-w*1.3} {x+w},{y-h}V{y}Z'
+        o+=C(x,1300,120,c,'opacity=".45" filter="url(#b8)"')+P(a(118,290,1480),'#131c40',f'stroke="{c}" stroke-width="9"')+P(a(88,282,1476),'url(#door)')+f(x,1250,48,'#0B1330')
+    return flat(o)
+def fore():
+    k='';
+    for s,c in ((1,GOLD),(-1,BLUE)):
+        for i in range(9):
+            q=i/8;w=22+math.sqrt(q)*290;k+=f'<ellipse cx="540" cy="{1285-s*q*230:.0f}" rx="{w:.0f}" ry="{w*.19:.0f}" fill="none" stroke="{c}" stroke-width="5" opacity="{.95-.5*q:.2f}"/>'
+        for j in range(12):
+            a=j*.5236;k+=L('M'+'L'.join(f'{540+math.cos(a)*(22+math.sqrt(z/20)*290):.0f},{1285-s*(z/20*230)+math.sin(a)*(22+math.sqrt(z/20)*290)*.19:.0f}' for z in range(21)),c,2.5,'opacity=".5"')
+    return glow(540,1285,330,'#4f7fe0',.55)+k+C(540,1285,90,'#fff3d0','filter="url(#b8)" opacity=".9"')+C(540,1285,24,'#fffaf0')
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -177,6 +205,8 @@ AVSNITT={
  'E18':('Einstein’s|God','Did Albert believe?',einstein,ALL),
  'E17':('Creation','6 days or 13.8 billion years?',skapelse,ALL),'E19':('The Flood','What do the rocks say?',syndaflod,ALL),'E20':('The|Covenant','Why circumcision?',forbund,ALL),
  'E21':('3 Calendars','What year is it?',kalendrar,ALL),'E22':('The House|of Light','Islam’s golden age of science',ljushus,ALL),
+ 'E23':('Galileo','Faith against science?',teleskop,ALL),'E24':('The Oldest|Pages','How old are the books?',sidor,ALL),'E25':('The Praying|Brain','What happens inside?',bon,ALL),
+ 'E26':('After Death','3 answers and 1 question',portar,ALL),'E27':('Before the|Big Bang','Is there a before?',fore,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
