@@ -1,0 +1,11 @@
+{"speed":1.08,"say":{"Quran":"Kor-ahn","Sheol":"Shee-ole","barzakh":"bar-zack","ochre":"oaker"},"scenes":[
+{"key":"hook","lines":["What happens after we die?","Three faiths give three answers.","And science is left with one question."]},
+{"key":"cave","lines":["About a hundred thousand years ago,","people buried their dead in a cave in what is now Israel. Red ochre lay near the bones.","What they believed, we do not know."]},
+{"key":"sheol","lines":["The Hebrew Bible says little about life after death.","It speaks of Sheol, a shadowy place of the dead.","Later, rabbis taught resurrection, and a world to come.","Jews still hold different views."]},
+{"key":"christ","lines":["Christians believe that Jesus rose, and that the dead will rise too.","Then comes judgment. Heaven, or hell.","Catholics also speak of purgatory, where souls are made clean."]},
+{"key":"islam","lines":["In Islam, the dead wait in a state called barzakh.","On the last day, deeds are weighed on scales of justice.","Then the garden, or the fire."]},
+{"key":"none","lines":["Others believe that death is simply the end.","And that this is why each day matters."]},
+{"key":"brain","lines":["In Michigan, researchers studied brain recordings from four dying patients.","In two of them, the brain flared up with fast waves.","Did they experience anything? No one could ask them."]},
+{"key":"question","lines":["So the question stays open.","Does the mind end when the brain does?"]},
+{"key":"end","lines":["What do you hope for?"]}
+]}
