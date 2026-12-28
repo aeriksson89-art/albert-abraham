@@ -1,0 +1,78 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Hawwa": "Howwa",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Every person alive today shares one ancient mother.",
+    "Scientists nicknamed her Eve.",
+    "But she is not the Eve you think."
+   ]
+  },
+  {
+   "key": "bible",
+   "lines": [
+    "In Genesis, Eve is the mother of all living.",
+    "Jews and Christians share her story.",
+    "The Quran speaks of Adam's wife, but never names her.",
+    "Muslim tradition calls her Hawwa."
+   ]
+  },
+  {
+   "key": "mito",
+   "lines": [
+    "Now look inside your cells.",
+    "These tiny power plants are called mitochondria.",
+    "They carry their own DNA, and you got it from your mother."
+   ]
+  },
+  {
+   "key": "study",
+   "lines": [
+    "In nineteen eighty seven, scientists compared that DNA from a hundred and forty seven people.",
+    "The lines met in one woman, who probably lived in Africa."
+   ]
+  },
+  {
+   "key": "alone",
+   "lines": [
+    "But she was not the first woman, and not the only one.",
+    "Many other women lived in her time.",
+    "If a mother has only sons, her line of this DNA stops."
+   ]
+  },
+  {
+   "key": "when",
+   "lines": [
+    "When did she live?",
+    "The first study said about two hundred thousand years ago.",
+    "Another, in twenty thirteen, said between a hundred and a hundred and fifty thousand."
+   ]
+  },
+  {
+   "key": "adam",
+   "lines": [
+    "There is a genetic Adam too, traced from father to son.",
+    "But the two were almost certainly not a couple."
+   ]
+  },
+  {
+   "key": "limit",
+   "lines": [
+    "So this is not proof of the Eve in scripture.",
+    "It is not proof against her either.",
+    "It answers a different question."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "One human family. What does that mean to you?"
+   ]
+  }
+ ]
+}
