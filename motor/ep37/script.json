@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "raven": "rayven"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Two brothers. Two gifts. One field.",
+    "And the first murder in the Bible."
+   ]
+  },
+  {
+   "key": "gifts",
+   "lines": [
+    "Cain grows crops. Abel keeps sheep.",
+    "Both bring an offering to God. Only Abel's is accepted.",
+    "Genesis never clearly says why."
+   ]
+  },
+  {
+   "key": "keeper",
+   "lines": [
+    "Cain kills his brother. Then God asks, where is Abel?",
+    "Am I my brother's keeper? he answers."
+   ]
+  },
+  {
+   "key": "mark",
+   "lines": [
+    "Cain is sent away. But God gives him a mark, so that no one will kill him.",
+    "What it looked like, we are never told."
+   ]
+  },
+  {
+   "key": "raven",
+   "lines": [
+    "The Quran tells the story too, without naming the brothers.",
+    "God sends a raven, scratching the ground,",
+    "to show the killer how to bury the dead. And he is filled with regret."
+   ]
+  },
+  {
+   "key": "world",
+   "lines": [
+    "Jewish sages drew a lesson.",
+    "Destroy one life, and you destroy a whole world.",
+    "The Quran says it is like killing all of humanity."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "For Christians, Abel is an example of faith.",
+    "The New Testament says he still speaks, though he is dead."
+   ]
+  },
+  {
+   "key": "skull",
+   "lines": [
+    "And how old is murder?",
+    "In a Spanish cave lay a skull, four hundred and thirty thousand years old.",
+    "It has two deadly blows. Researchers call it the earliest known case."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Are you your brother's keeper? And who counts as your brother?"
+   ]
+  }
+ ]
+}
