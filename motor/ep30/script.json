@@ -1,0 +1,79 @@
+{
+"speed": 1.08,
+"say": {
+"Ibn Sina": "Ibbn Seena",
+"Leibniz": "Libe-nits",
+"Maimonides": "My-monnideez",
+"Aquinas": "a quine us"
+},
+"scenes": [
+{
+"key": "hook",
+"lines": [
+"Why is there something, and not just nothing?",
+"It may be the deepest question there is.",
+"Even children ask it."
+]
+},
+{
+"key": "leibniz",
+"lines": [
+"In seventeen fourteen, the German thinker Leibniz wrote it down.",
+"Nothing happens without a reason, he argued.",
+"So the world must have one too. He called it God."
+]
+},
+{
+"key": "sina",
+"lines": [
+"Seven centuries earlier, the Muslim philosopher Ibn Sina had gone down the same road.",
+"Everything around us might never have existed.",
+"So there must be something that has to exist."
+]
+},
+{
+"key": "three",
+"lines": [
+"Maimonides, a Jew, and Thomas Aquinas, a Christian, took up the argument.",
+"Three faiths, one line of thought."
+]
+},
+{
+"key": "radio",
+"lines": [
+"Bertrand Russell was not convinced.",
+"On BBC radio, in nineteen forty eight, he said,",
+"the universe is just there, and that's all."
+]
+},
+{
+"key": "anti",
+"lines": [
+"Physics has a puzzle too.",
+"The Big Bang should have made equal amounts of matter and antimatter.",
+"When they meet, both vanish."
+]
+},
+{
+"key": "left",
+"lines": [
+"Yet about one particle in a billion survived.",
+"Every star, and every one of us, is made of the leftovers.",
+"Nobody knows quite why."
+]
+},
+{
+"key": "vacuum",
+"lines": [
+"Some physicists say a universe could arise from nothing.",
+"Critics ask, if there were laws and fields, was it really nothing?"
+]
+},
+{
+"key": "end",
+"lines": [
+"Could there have been nothing at all?"
+]
+}
+]
+}
