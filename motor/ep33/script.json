@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "LUCA": "Luca",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "How did the first living cell begin?",
+    "Nobody knows for sure. But there are clues."
+   ]
+  },
+  {
+   "key": "faith",
+   "lines": [
+    "In Genesis, shared by Jews and Christians,",
+    "God forms a human from dust, and breathes life into him.",
+    "The Quran says every living thing was made from water."
+   ]
+  },
+  {
+   "key": "spark",
+   "lines": [
+    "In nineteen fifty three, Stanley Miller published a famous experiment.",
+    "Water, simple gases, and sparks, like lightning.",
+    "After a week, he had amino acids. Building blocks of life."
+   ]
+  },
+  {
+   "key": "bricks",
+   "lines": [
+    "But bricks are not a house.",
+    "A living cell feeds, grows, and copies itself."
+   ]
+  },
+  {
+   "key": "where",
+   "lines": [
+    "So where did it start?",
+    "Some scientists say hot vents in the deep sea.",
+    "Others say shallow ponds, in the sunlight."
+   ]
+  },
+  {
+   "key": "luca",
+   "lines": [
+    "All life today shares one ancestor, called LUCA.",
+    "A study from twenty twenty four says it lived about four point two billion years ago.",
+    "And it was probably not alone."
+   ]
+  },
+  {
+   "key": "lab",
+   "lines": [
+    "In July twenty twenty six, a team in Minnesota announced a cell built from lifeless parts.",
+    "It copies its DNA, and divides.",
+    "But scientists must keep feeding it.",
+    "Its makers say it is not alive."
+   ]
+  },
+  {
+   "key": "two",
+   "lines": [
+    "Many believers see God behind the chemistry.",
+    "Others think chemistry is enough."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "If we ever do build life, would it change what you believe?"
+   ]
+  }
+ ]
+}

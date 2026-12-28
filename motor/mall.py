@@ -212,6 +212,33 @@ def jordalder():
     c='<clipPath id="jk"><circle cx="540" cy="1235" r="235"/></clipPath>';S=[('#4f9a6c',300),('#b9824a',250),('#8a5421',210),('#a5402c',168),('#d9604a',122),('#f7a14e',78),('#ffe3a0',38)]
     k=''.join(C(540,1235,round(r*.78),q) for q,r in S)
     return DUNES_SHIFT+glow(540,1235,300,'#4f7fe0',.7)+C(540,1235,235,'#2f6fc0')+f'<g clip-path="url(#jk)"><ellipse cx="430" cy="1130" rx="120" ry="70" fill="#4f9a6c"/><ellipse cx="400" cy="1330" rx="95" ry="80" fill="#4f9a6c"/><ellipse cx="620" cy="1080" rx="80" ry="40" fill="#4f9a6c"/></g>'+f'<clipPath id="jq"><path d="M540,1235V980H800V1235Z"/></clipPath><g clip-path="url(#jq)">{k}</g>'+L('M540,1003V1235H772','#f6dc9c',7)+C(540,1235,235,'none',f'stroke="{BLUE}" stroke-width="8"')+''.join(L(f'M540,{1235-262}V{1235-262-(38 if q%3==0 else 22)}',GOLD,9 if q%3==0 else 6,f'transform="rotate({q*30} 540 1235)"') for q in range(1,12))
+def forstacell():
+    w=lambda r,n=0:'M'+'L'.join(f'{540+math.cos(i*.0873)*r*(1+.025*math.sin(i*.262)+.018*math.sin(i*.436)):.1f},{1235+math.sin(i*.0873)*r*(1+.025*math.sin(i*.262)+.018*math.sin(i*.436)):.1f}' for i in range(72))+'Z'
+    dna=lambda o,c:L('M'+'L'.join(f'{540+math.cos(i*.0524)*(95+13*math.sin(i*.4712+o)):.1f},{1235+math.sin(i*.0524)*(95+13*math.sin(i*.4712+o))*.85:.1f}' for i in range(121)),c,10)
+    m=random.Random(33);d=''.join(C(round(540+math.cos(a)*r),round(1235+math.sin(a)*r),m.choice([4,6,8]),m.choice([IVORY,GOLD,BLUE]),f'opacity="{m.uniform(.4,1):.2f}"') for a,r in ((m.random()*6.283,m.uniform(270,400)) for _ in range(190)) if math.sin(a)*r>-215)
+    k=''.join(C(x,y,r,c) for x,y,r,c in [(410,1130,18,GOLD),(660,1140,22,'#f0a56a'),(690,1300,17,BLUE),(400,1330,22,'#f0a56a'),(560,1395,18,GOLD),(530,1070,16,BLUE)])
+    return DUNES_SHIFT+glow(540,1235,320,'#5fd0a0',.6)+d+P(w(235),'#2a7f78',f'stroke="#e9d9a8" stroke-width="16"')+P(w(212),'none','stroke="#f5eedc" stroke-width="6" opacity=".6"')+dna(0,GOLD)+dna(math.pi,BLUE)+k
+def darwin():
+    lf=lambda x,y,z,r,c:f'<g transform="translate({x},{y}) rotate({r}) scale({z})">'+P('M0,0C-70,-60 -80,-170 0,-260C80,-170 70,-60 0,0Z',c,'stroke="#e9fbe9" stroke-opacity=".4" stroke-width="4"')+L('M0,30V-235M0,-60L-42,-105M0,-60L42,-105M0,-120L-42,-165M0,-120L42,-165','#e9fbe9',5,'opacity=".6"')+'</g>'
+    ben=''.join(L(f'M{540+s*46},{1185+i*48}l{s*54},{-28+i*24}l{s*24},30','#1c1426',11) for s in (-1,1) for i in range(3))
+    return DUNES_SHIFT+glow(540,1235,300,'#5fd0a0',.6)+lf(410,1490,1.6,-30,'#4f9a6c')+lf(680,1490,1.6,31,'#3f8060')+lf(540,1520,2.05,0,'#5aa878')+ben+L('M526,1092q-34,-44 -64,-48M554,1092q34,-44 64,-48','#1c1426',9)+C(540,1120,38,'#2b1c3a')+f'<ellipse cx="540" cy="1238" rx="70" ry="100" fill="#2f7f6c" stroke="#7fd0a0" stroke-width="5"/>'+L('M540,1142V1334','#0f2f33',7)+L('M672,1372L805,1505','#8a5421',46)+C(540,1220,196,'#cfe0ff','opacity=".12"')+C(540,1220,196,'none','stroke="url(#gold)" stroke-width="24"')
+def mito():
+    o='';rows=[[540]]+[[540+(i-(n-1)/2)*(760/n) for i in range(n)] for n in (2,4,8,16)];PC=[GOLD,IVORY,BLUE,'#e08a6a','#8fd6a6','#c79ae0']
+    for r in range(4):
+        for i,x in enumerate(rows[r+1]):o+=L(f'M{rows[r][i//2]:.0f},{1030+r*110}L{x:.0f},{1140+r*110}',GOLD,7,'opacity=".8"')
+    for r in range(1,5):
+        for i,x in enumerate(rows[r]):o+=C(round(x),1030+r*110,[0,22,19,17,15][r],PC[(i+r)%6])
+    return DUNES_SHIFT+glow(540,1200,320,'#4f7fe0',.55)+glow(540,1030,90,'#ffd98c',.9)+o+C(540,1030,46,'#fff6df')+C(540,1030,66,'none','stroke="url(#gold)" stroke-width="8"')
+def myter():
+    z=''.join(P(f'M{-w},{-i*72}L{-w+16},{-i*72-72}H{w-16}L{w},{-i*72}Z',['#a5563c','#b5633f','#c0714a','#d58a55'][i],'stroke="#ffd9a0" stroke-width="4"') for i in range(4) for w in [250-i*58])+P('M-34,0L-20,-288H20L34,0Z','#e0a868')+R(-46,-340,92,54,BLUE,4)
+    t=R(-240,-24,480,24,'#c4cfe6')+R(-215,-46,430,22,'#dfe6f5')+''.join(R(-200+i*72,-220,40,174,IVORY) for i in range(6))+R(-222,-246,444,28,'#dfe6f5')+P('M-240,-248L0,-338L240,-248Z',IVORY)
+    g=lambda x,y,k,m:f'<g transform="translate({x},{y}) scale({k})">{m}</g>'
+    return flat(glow(540,1180,200,'#ffd98c',.7)+P('M540,1010L330,1420H600Z','url(#tl)')+P('M540,1010L760,1420H600Z','#6b4420')+g(260,1470,.8,z)+g(815,1470,.8,t))
+def broder():
+    st=lambda x:''.join(R(x+a,b,w,h,c,20,'stroke="#f5eedc" stroke-opacity=".3" stroke-width="4"') for a,b,w,h,c in [(-165,1410,115,78,'#5b6684'),(-46,1406,100,82,'#6b7696'),(58,1412,110,76,'#566180'),(-140,1338,130,70,'#76819f'),(-4,1340,142,68,'#626d8c')])+R(x-176,1300,352,40,'#8a94b0',12)
+    ax=''.join(f'<g transform="translate(290,1262) rotate({i*7.5})">'+L('M0,40V-170','#c8923a',8)+''.join(f'<ellipse cx="{s*10}" cy="{-165-j*19}" rx="8" ry="14" fill="{GOLD if j%2 else "#f3cf7f"}"/>' for j in range(5) for s in (-1,1))+'</g>' for i in range(-4,5))+R(254,1222,72,28,'#a5402c',10)
+    la=''.join(R(780+a,1240,17,64,'#6f658f',6) for a in (-66,-32,40,70))+''.join(C(780+a,1212+b,r,IVORY) for a,b,r in [(-66,0,48),(-22,-26,55),(33,-24,55),(72,6,46),(0,18,61),(-46,26,42),(48,30,42)])+f'<ellipse cx="902" cy="1186" rx="32" ry="44" fill="#4a4260" transform="rotate(28 902 1186)"/>'+C(890,1146,22,IVORY)
+    return flat(st(290)+st(790)+ax+la+L('M556,1010L520,1160L566,1260L516,1370L552,1500','#d9604a',13))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -230,6 +257,9 @@ AVSNITT={
  'E28':('Let There|Be Light','The first light in the universe',urljus,ALL),'E29':('Stardust','Are we made of dust?',stoft,ALL),
  'E30':('Something|or Nothing?','The oldest question',varfor,ALL),'E31':('Fine-Tuned','Luck, law or design?',rattar,ALL),
  'E32':('The Age|of the Earth','From 6,000 to 4.5 billion',jordalder,ALL),
+ 'E33':('The First|Cell','How did life start?',forstacell,ALL),'E34':('Darwin','Did he kill God?',darwin,ALL),
+ 'E35':('Mitochondrial|Eve','Not the Eve you think',mito,ALL),'E36':('Other|Creations','Babylon, Egypt, Greece',myter,ALL),
+ 'E37':('Cain|and Abel','The first murder',broder,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
