@@ -192,6 +192,26 @@ def fore():
         for j in range(12):
             a=j*.5236;k+=L('M'+'L'.join(f'{540+math.cos(a)*(22+math.sqrt(z/20)*290):.0f},{1285-s*(z/20*230)+math.sin(a)*(22+math.sqrt(z/20)*290)*.19:.0f}' for z in range(21)),c,2.5,'opacity=".5"')
     return glow(540,1285,330,'#4f7fe0',.55)+k+C(540,1285,90,'#fff3d0','filter="url(#b8)" opacity=".9"')+C(540,1285,24,'#fffaf0')
+def urljus():
+    w=lambda a,c:f'<g transform="rotate({a} 540 1235)">'+L('M760,1235'+''.join('q14,-34 28,0t28,0' for _ in range(5)),c,10,'opacity=".9"')+'</g>'
+    m=random.Random(28);b=''.join(f'<circle cx="{540+math.cos(a)*r*170:.0f}" cy="{1235+math.sin(a)*r*170:.0f}" r="{m.randint(14,36)}" fill="{m.choice(["#ffb45a","#4f8fe0","#ffdf9a","#1f4a94","#f0813a"])}" opacity=".6"/>' for a,r in ((m.random()*6.283,math.sqrt(m.random())) for _ in range(170)))
+    return DUNES_SHIFT+glow(540,1235,330,'#ffd98c',.8)+'<clipPath id="uk"><circle cx="540" cy="1235" r="178"/></clipPath>'+C(540,1235,178,'#2f5fae')+f'<g clip-path="url(#uk)">{b}</g>'+C(540,1235,178,'none',f'stroke="{GOLD}" stroke-width="10"')+''.join(w(a,c) for a,c in [(0,'#ffe3a0'),(28,'#ffb27a'),(152,'#ffb27a'),(180,'#ffe3a0'),(208,'#ffe3a0'),(332,'#ffe3a0')])
+def stoft():
+    m=random.Random(29);o=''
+    for i in range(620):
+        k=i/620;a=k*15+m.gauss(0,.16);r=40+k*330;x,y=540+math.cos(a)*r,1240+math.sin(a)*r*.52;o+=C(round(x+m.gauss(0,8)),round(y+m.gauss(0,8)),m.choice([3,4,5,7]),m.choice(['#e0b070','#ffe3a0',IVORY,BLUE]) if k<.6 else m.choice(['#e0b070','#b9824a','#8a5f38']),f'opacity="{m.uniform(.5,1):.2f}"')
+    return DUNES_SHIFT+glow(540,1240,300,'#ffb95a',.6)+o+glow(540,1240,60,'#fff3d0',.9)+spark(540,1240,130,'#fffaf0',4,.16)+C(540,1240,30,'#fffaf0')
+def varfor():
+    m=random.Random(30);k=''.join(C(m.randint(545,810),m.randint(985,1485),m.choice([2,3,4,6]),m.choice([IVORY,GOLD,BLUE]),f'opacity="{m.uniform(.5,1):.2f}"') for _ in range(170))
+    arm=''.join(C(round(660+math.cos(a+(i%2)*3.14)*r),round(1225+math.sin(a+(i%2)*3.14)*r*.7),4 if i%3 else 6,IVORY if i%3 else GOLD) for i,(a,r) in enumerate((j*.045,8+j*.75) for j in range(120)))
+    return DUNES_SHIFT+glow(640,1235,260,'#4f7fe0',.7)+'<clipPath id="vk"><circle cx="540" cy="1235" r="250"/></clipPath><g clip-path="url(#vk)">'+R(280,975,260,520,'#04060f')+R(540,975,260,520,'#1b2f6b')+k+glow(660,1225,60,'#ffd98c',.9)+arm+'</g>'+C(540,1235,250,'none','stroke="url(#gold)" stroke-width="14"')+L('M540,985V1485',GOLD,6)
+def rattar():
+    d=lambda x,y,r,v,c:C(x,y,r*1.45,c,'opacity=".28" filter="url(#b8)"')+C(x,y,r,'#1d2b5e',f'stroke="{c}" stroke-width="9"')+''.join(L(f'M{x+math.cos(q)*r*1.14:.0f},{y+math.sin(q)*r*1.14:.0f}L{x+math.cos(q)*r*1.28:.0f},{y+math.sin(q)*r*1.28:.0f}',c if i/10<=v else '#5a6fb0',7) for i in range(11) for q in [-1.571-2.36+4.72*i/10])+L(f'M{x},{y}L{x+math.cos(-3.931+4.72*v)*r*.78:.0f},{y+math.sin(-3.931+4.72*v)*r*.78:.0f}',IVORY,14)+C(x,y,14,IVORY)
+    return flat(d(260,1250,108,.3,GOLD)+d(540,1200,140,.5,IVORY)+d(820,1250,108,.7,BLUE))
+def jordalder():
+    c='<clipPath id="jk"><circle cx="540" cy="1235" r="235"/></clipPath>';S=[('#4f9a6c',300),('#b9824a',250),('#8a5421',210),('#a5402c',168),('#d9604a',122),('#f7a14e',78),('#ffe3a0',38)]
+    k=''.join(C(540,1235,round(r*.78),q) for q,r in S)
+    return DUNES_SHIFT+glow(540,1235,300,'#4f7fe0',.7)+C(540,1235,235,'#2f6fc0')+f'<g clip-path="url(#jk)"><ellipse cx="430" cy="1130" rx="120" ry="70" fill="#4f9a6c"/><ellipse cx="400" cy="1330" rx="95" ry="80" fill="#4f9a6c"/><ellipse cx="620" cy="1080" rx="80" ry="40" fill="#4f9a6c"/></g>'+f'<clipPath id="jq"><path d="M540,1235V980H800V1235Z"/></clipPath><g clip-path="url(#jq)">{k}</g>'+L('M540,1003V1235H772','#f6dc9c',7)+C(540,1235,235,'none',f'stroke="{BLUE}" stroke-width="8"')+''.join(L(f'M540,{1235-262}V{1235-262-(38 if q%3==0 else 22)}',GOLD,9 if q%3==0 else 6,f'transform="rotate({q*30} 540 1235)"') for q in range(1,12))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -207,6 +227,9 @@ AVSNITT={
  'E21':('3 Calendars','What year is it?',kalendrar,ALL),'E22':('The House|of Light','Islam’s golden age of science',ljushus,ALL),
  'E23':('Galileo','Faith against science?',teleskop,ALL),'E24':('The Oldest|Pages','How old are the books?',sidor,ALL),'E25':('The Praying|Brain','What happens inside?',bon,ALL),
  'E26':('After Death','3 answers and 1 question',portar,ALL),'E27':('Before the|Big Bang','Is there a before?',fore,ALL),
+ 'E28':('Let There|Be Light','The first light in the universe',urljus,ALL),'E29':('Stardust','Are we made of dust?',stoft,ALL),
+ 'E30':('Something|or Nothing?','The oldest question',varfor,ALL),'E31':('Fine-Tuned','Luck, law or design?',rattar,ALL),
+ 'E32':('The Age|of the Earth','From 6,000 to 4.5 billion',jordalder,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),

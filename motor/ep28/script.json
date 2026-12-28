@@ -1,0 +1,84 @@
+{
+"speed": 1.08,
+"say": {
+"Quran": "Kor-ahn"
+},
+"scenes": [
+{
+"key": "hook",
+"lines": [
+"What was the first light in the universe?",
+"Some of it is still arriving, right now."
+]
+},
+{
+"key": "day4",
+"lines": [
+"In Genesis, the first words God speaks are, let there be light.",
+"But the sun only comes on day four.",
+"So what was shining?"
+]
+},
+{
+"key": "hidden",
+"lines": [
+"Jewish sages wondered too.",
+"One answer in the Talmud: it was a special light,",
+"hidden away, for the righteous."
+]
+},
+{
+"key": "lamp",
+"lines": [
+"Christians call Jesus the light of the world.",
+"The Quran calls God the light of the heavens and the earth,",
+"like a lamp in a niche, behind shining glass."
+]
+},
+{
+"key": "fog",
+"lines": [
+"Physics tells a story of its own.",
+"The young universe was hot, and glowing like fog.",
+"Light could not travel far."
+]
+},
+{
+"key": "clear",
+"lines": [
+"After about three hundred and eighty thousand years, it had cooled.",
+"The first atoms formed. The fog cleared.",
+"And light was free to cross the universe."
+]
+},
+{
+"key": "horn",
+"lines": [
+"In nineteen sixty four, two scientists in New Jersey heard a hiss in their antenna.",
+"They suspected the pigeons living inside, and cleaned out the droppings.",
+"The hiss stayed."
+]
+},
+{
+"key": "sky",
+"lines": [
+"It was that ancient light, stretched into microwaves.",
+"The oldest light we can see.",
+"It comes from every part of the sky."
+]
+},
+{
+"key": "limit",
+"lines": [
+"Physics can measure that light.",
+"It cannot tell us if anyone called for it."
+]
+},
+{
+"key": "end",
+"lines": [
+"What do you think of, when you hear, let there be light?"
+]
+}
+]
+}
