@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Did Charles Darwin kill God?",
+    "Some people blame him. Some people thank him.",
+    "So what did he say himself?"
+   ]
+  },
+  {
+   "key": "clergy",
+   "lines": [
+    "As a student in Cambridge, Darwin planned to become a clergyman.",
+    "Instead, he boarded a ship called the Beagle."
+   ]
+  },
+  {
+   "key": "origin",
+   "lines": [
+    "In eighteen fifty nine came his book, On the Origin of Species.",
+    "Life changes, over vast ages, by natural selection."
+   ]
+  },
+  {
+   "key": "kingsley",
+   "lines": [
+    "Many were shocked. But one priest, Charles Kingsley, wrote him a friendly letter.",
+    "A God who made life able to develop itself,",
+    "he said, was just as noble an idea."
+   ]
+  },
+  {
+   "key": "annie",
+   "lines": [
+    "Darwin's own faith faded slowly.",
+    "In eighteen fifty one, his daughter Annie died, ten years old.",
+    "Historians still debate how much that changed him."
+   ]
+  },
+  {
+   "key": "letter",
+   "lines": [
+    "In eighteen seventy nine, he wrote that he had never been an atheist,",
+    "in the sense of denying the existence of a God.",
+    "The word that fitted him best, he said, was agnostic."
+   ]
+  },
+  {
+   "key": "abbey",
+   "lines": [
+    "Three years later, he was buried in Westminster Abbey, close to Isaac Newton."
+   ]
+  },
+  {
+   "key": "today",
+   "lines": [
+    "Today, the Catholic Church and many Jews say evolution can fit with faith.",
+    "In a survey of Muslims in twenty two countries, about half accepted it.",
+    "In all three religions, some say no."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Can evolution and God both be true?"
+   ]
+  }
+ ]
+}
