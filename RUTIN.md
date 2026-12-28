@@ -1,4 +1,4 @@
-# Daglig rutin: 5 avsnitt
+# Rutin: 10 avsnitt per dag, i två körningar med 5 i varje
 
 Facebook-sidan Albert & Abraham. Allt tittaren ser och hör är på engelska.
 
@@ -9,7 +9,7 @@ Facebook-sidan Albert & Abraham. Allt tittaren ser och hör är på engelska.
 4. Skriv `motor/ep<nr>/scenes.js` (som ep18, hjälpfunktioner i engine.js). En egen bildidé per scen, inte kopior av ep18. Rubriker y 380-540, bild y 560-1250, text i bild sköts av motorn. Inga ansikten. Avbilda aldrig profeter eller Gud, och rita inga verkliga personer: använd symboler, föremål och platser.
 5. Lägg omslag i `motor/mall.py`: funktion + raden 'E<nr>' i AVSNITT.
 6. `BARA_ROST=1 bash motor/bygg.sh <nr>`, sedan stillbilder: `python3 motor/rec.py ep<nr> still 3 12 ...` (en per scen). Titta på dem och på omslaget. Rätta överlapp, avklippt text och fel. Kör sedan `BARA_FILM=1 bash motor/bygg.sh <nr>`.
-7. `ko/<nr>/meta.json` som i ko/18: godkand true, publiceras = i morgon kl. 09:00, 12:00, 15:00, 18:00 och 21:00 svensk tid (2026-12-27T09:00). Titel högst 90 tecken och slutar med "| Episode <nr>".
+7. `ko/<nr>/meta.json` som i ko/18: godkand true, publiceras = nästa lediga tid i svensk tid (format 2026-12-27T09:00). Dagens tio tider: 09:00, 10:30, 12:00, 13:30, 15:00, 16:30, 18:00, 19:30, 21:00, 22:30. Utgå från den senaste `publiceras` i alla `ko/*/meta.json` och fortsätt med tiderna direkt efter den, i nummerordning, även över till nästa dag. Första tiden ska ligga minst 3 timmar framåt. Titel högst 90 tecken och slutar med "| Episode <nr>".
 8. Committa och pusha till main efter varje avsnitt. Då schemalägger GitHub det på Facebook.
 9. Kontrollera att `status.json` på main har fått avsnitten. Rapportera kort på svenska: vilka som gjorts, när de går ut, länkar till källor och om något stoppade.
 
