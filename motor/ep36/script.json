@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Marduk": "Mardook",
+  "Ptah": "Tah",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Genesis is not the only ancient story of how the world began.",
+    "Here are three others, from three ancient worlds."
+   ]
+  },
+  {
+   "key": "babylon",
+   "lines": [
+    "In Babylon, the god Marduk defeats Tiamat, the sea.",
+    "He splits her body in two.",
+    "One half becomes the sky. The other becomes the earth.",
+    "Humans are made from a slain god's blood, to serve the gods."
+   ]
+  },
+  {
+   "key": "egypt",
+   "lines": [
+    "In Egypt, it begins with dark and lifeless waters.",
+    "Then the first mound of land rises.",
+    "In one version, the god Ptah creates with thought and speech."
+   ]
+  },
+  {
+   "key": "greece",
+   "lines": [
+    "In Greece, around seven hundred BC, the poet Hesiod writes that Chaos came first.",
+    "Then came the Earth, and she gave birth to the sky."
+   ]
+  },
+  {
+   "key": "tablets",
+   "lines": [
+    "In eighteen seventy six, George Smith published Babylonian tablets from Nineveh.",
+    "Suddenly, readers could compare."
+   ]
+  },
+  {
+   "key": "genesis",
+   "lines": [
+    "Genesis also begins with darkness, over deep water.",
+    "But there is one God, no battle, and humans made in God's image."
+   ]
+  },
+  {
+   "key": "debate",
+   "lines": [
+    "Did one story borrow from another?",
+    "Some scholars hear an echo. Others say the link is weak."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "For Jews and Christians, Genesis is holy scripture.",
+    "The Quran also tells of one Creator, who says, Be, and it is."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Why do you think so many stories begin with water?"
+   ]
+  }
+ ]
+}
