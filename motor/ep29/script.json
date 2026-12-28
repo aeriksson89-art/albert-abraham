@@ -1,0 +1,79 @@
+{
+"speed": 1.08,
+"say": {
+"Quran": "Kor-ahn",
+"Simcha Bunim": "Simkha Boonim",
+"Hasidic": "Hassidic"
+},
+"scenes": [
+{
+"key": "hook",
+"lines": [
+"Are you made of dust?",
+"The old books say so.",
+"And in its own way, astronomy agrees."
+]
+},
+{
+"key": "clay",
+"lines": [
+"In Genesis, God forms the first human from the dust of the ground.",
+"In Hebrew, the name Adam echoes adamah, the earth.",
+"The Quran also says that God created you from dust."
+]
+},
+{
+"key": "ash",
+"lines": [
+"On Ash Wednesday, many Christians receive a cross of ash.",
+"They hear the words, remember, you are dust."
+]
+},
+{
+"key": "payne",
+"lines": [
+"In nineteen twenty five, Cecilia Payne worked out what stars are made of.",
+"Mostly hydrogen, she found.",
+"A leading astronomer called it impossible. She was right."
+]
+},
+{
+"key": "hydro",
+"lines": [
+"About six in ten atoms in your body are hydrogen.",
+"That hydrogen goes back to the Big Bang."
+]
+},
+{
+"key": "forge",
+"lines": [
+"Nearly everything else was made in stars.",
+"The carbon in your cells. The oxygen you breathe.",
+"The iron in your blood."
+]
+},
+{
+"key": "burst",
+"lines": [
+"When those stars died, they threw it all into space.",
+"Later, some of it became the Earth. And you."
+]
+},
+{
+"key": "notes",
+"lines": [
+"The old texts were not teaching astronomy.",
+"They were asking what a human being is.",
+"A Hasidic rabbi, Simcha Bunim, said we should carry two notes.",
+"One says, I am dust and ashes.",
+"The other says, the world was created for me."
+]
+},
+{
+"key": "end",
+"lines": [
+"Which note do you need today?"
+]
+}
+]
+}
