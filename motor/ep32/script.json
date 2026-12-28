@@ -1,0 +1,76 @@
+{
+"speed": 1.08,
+"say": {
+"Quran": "Kor-ahn",
+"Ussher": "Usher",
+"Siccar": "Sicker",
+"Kelvin's": "Kelvins"
+},
+"scenes": [
+{
+"key": "hook",
+"lines": [
+"How old is the Earth?",
+"For centuries, many people in Europe would have said, about six thousand years."
+]
+},
+{
+"key": "ussher",
+"lines": [
+"In sixteen fifty, Archbishop James Ussher added up the lifetimes and kings in the Bible.",
+"Creation, he wrote, came in October, four thousand and four BC."
+]
+},
+{
+"key": "jewish",
+"lines": [
+"The Jewish calendar also counts from creation.",
+"By that count, this is the year five thousand seven hundred and eighty seven.",
+"Some take it literally. Others see a symbol."
+]
+},
+{
+"key": "quran",
+"lines": [
+"The Quran speaks of six days, but gives no age for the Earth.",
+"It also says that a day with God is like a thousand years."
+]
+},
+{
+"key": "cliff",
+"lines": [
+"In seventeen eighty eight, James Hutton studied tilted rocks on the Scottish coast.",
+"We find no vestige of a beginning, he wrote."
+]
+},
+{
+"key": "kelvin",
+"lines": [
+"Lord Kelvin pictured the Earth as a cooling ball.",
+"His answer: twenty to four hundred million years."
+]
+},
+{
+"key": "lead",
+"lines": [
+"Then came a better clock.",
+"Uranium slowly turns into lead, at a steady pace.",
+"In nineteen fifty six, Clair Patterson read that clock in a meteorite.",
+"About four and a half billion years."
+]
+},
+{
+"key": "today",
+"lines": [
+"Many believers accept that number.",
+"Some still hold to six thousand years."
+]
+},
+{
+"key": "end",
+"lines": [
+"Does the age of the Earth change what it means to you?"
+]
+}
+]
+}
