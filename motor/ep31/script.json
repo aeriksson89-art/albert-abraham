@@ -1,0 +1,77 @@
+{
+"speed": 1.08,
+"say": {
+"Quran": "Kor-ahn"
+},
+"scenes": [
+{
+"key": "hook",
+"lines": [
+"Is the universe made for life?",
+"Or did we just get lucky?"
+]
+},
+{
+"key": "dials",
+"lines": [
+"Picture a wall of dials.",
+"One sets the strength of gravity.",
+"Another sets the force that holds atomic nuclei together."
+]
+},
+{
+"key": "turn",
+"lines": [
+"Turn gravity far down, and there are no stars and no planets.",
+"Turn the strong force up by half, and almost all hydrogen burns away.",
+"No hydrogen, no water."
+]
+},
+{
+"key": "design",
+"lines": [
+"Many believers see design.",
+"The heavens declare the glory of God, says a psalm shared by Jews and Christians.",
+"The Quran says God gave everything its exact measure."
+]
+},
+{
+"key": "shots",
+"lines": [
+"The philosopher John Leslie imagined fifty expert marksmen.",
+"They all fire at you. They all miss.",
+"Would you call that luck?"
+]
+},
+{
+"key": "puddle",
+"lines": [
+"The writer Douglas Adams imagined a puddle.",
+"It wakes up and thinks, this hole fits me perfectly.",
+"It must have been made for me."
+]
+},
+{
+"key": "multi",
+"lines": [
+"Perhaps there are many universes, each with its own settings.",
+"Then one of them was likely to suit life.",
+"But no one has ever seen another universe."
+]
+},
+{
+"key": "law",
+"lines": [
+"Or perhaps a deeper law fixes every dial.",
+"And some say we cannot work out the odds,",
+"when we only have one universe to look at."
+]
+},
+{
+"key": "end",
+"lines": [
+"Luck, law, or design? What is your answer?"
+]
+}
+]
+}
