@@ -1,0 +1,72 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Idris": "Eedreess"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "There is a list in Genesis. He lived, and he died. He lived, and he died.",
+    "Then comes Enoch. And he simply disappears."
+   ]
+  },
+  {
+   "key": "genesis",
+   "lines": [
+    "He lived three hundred and sixty five years, and walked with God.",
+    "Then he was no more, says Genesis, because God took him."
+   ]
+  },
+  {
+   "key": "where",
+   "lines": [
+    "Took him where? The New Testament says he did not see death.",
+    "Some rabbis read it another way. God took him early, before he could go wrong."
+   ]
+  },
+  {
+   "key": "idris",
+   "lines": [
+    "The Quran speaks of Idris, a man of truth, raised to a high place.",
+    "Many Muslim scholars say he is Enoch. Others are not sure."
+   ]
+  },
+  {
+   "key": "book",
+   "lines": [
+    "Later, Jews wrote books in Enoch's name.",
+    "He tours the heavens, and sees fallen angels, and gates for the sun and moon.",
+    "One part counts a year of three hundred and sixty four days. Exactly fifty two weeks."
+   ]
+  },
+  {
+   "key": "lost",
+   "lines": [
+    "The letter of Jude quotes it. Most churches left it out, and Europe lost it.",
+    "In Ethiopia, the church kept it. It is still in their Bible."
+   ]
+  },
+  {
+   "key": "scrolls",
+   "lines": [
+    "Then, in a cave by the Dead Sea, pieces turned up in Aramaic.",
+    "The oldest are more than two thousand years old."
+   ]
+  },
+  {
+   "key": "seventh",
+   "lines": [
+    "Mesopotamia too had a seventh king, brought before the gods to learn their secrets.",
+    "Enoch is the seventh from Adam."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Why do we need someone who came back with answers?"
+   ]
+  }
+ ]
+}
