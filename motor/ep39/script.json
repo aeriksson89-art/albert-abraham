@@ -1,0 +1,76 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "El Roi": "El Row-ee",
+  "Hajar": "Hah-jar"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A pregnant woman runs into the desert, alone.",
+    "And there, says the Bible, she gives God a name."
+   ]
+  },
+  {
+   "key": "slave",
+   "lines": [
+    "She is Hagar, an Egyptian, enslaved in the house of Abraham and Sarah.",
+    "Sarah treats her harshly. So she runs."
+   ]
+  },
+  {
+   "key": "sees",
+   "lines": [
+    "By a spring, an angel finds her, and promises her a son.",
+    "She calls God El Roi, the God who sees me.",
+    "Many readers note that no one else in the Bible names God like this."
+   ]
+  },
+  {
+   "key": "well",
+   "lines": [
+    "Years later, she is sent away with her son, Ishmael.",
+    "The water runs out.",
+    "Then God opens her eyes, and she sees a well."
+   ]
+  },
+  {
+   "key": "hills",
+   "lines": [
+    "Muslims call her Hajar.",
+    "In Islamic tradition, she runs between two hills, seven times, looking for help.",
+    "Then water rises from the ground."
+   ]
+  },
+  {
+   "key": "pilgrims",
+   "lines": [
+    "The well is called Zamzam.",
+    "And on the pilgrimage to Mecca, Muslims still walk her path."
+   ]
+  },
+  {
+   "key": "rock",
+   "lines": [
+    "The well is about thirty metres deep.",
+    "Water seeps in through sand, and through cracks in the rock below."
+   ]
+  },
+  {
+   "key": "read",
+   "lines": [
+    "Some rabbis imagined her as Pharaoh's own daughter.",
+    "In the New Testament, Paul turns her story into a symbol of slavery and freedom."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "A woman nobody asked. Three religions still tell her story.",
+    "Who goes unseen today?"
+   ]
+  }
+ ]
+}
