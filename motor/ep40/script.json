@@ -1,0 +1,66 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A boy dreams that the sun, the moon and eleven stars bow down to him.",
+    "His brothers want him gone."
+   ]
+  },
+  {
+   "key": "silver",
+   "lines": [
+    "In Genesis, Joseph is sold for twenty pieces of silver.",
+    "He ends up a slave in Egypt, far from his father."
+   ]
+  },
+  {
+   "key": "shirt",
+   "lines": [
+    "The Quran gives him a whole chapter, and speaks of the best of stories.",
+    "His master's wife accuses him. But his shirt is torn from behind.",
+    "He was running away. He goes to prison anyway."
+   ]
+  },
+  {
+   "key": "cows",
+   "lines": [
+    "Then the ruler of Egypt has a dream. Seven fat cows, eaten by seven thin ones.",
+    "Joseph explains. Seven good years, then seven years of hunger. Store the grain."
+   ]
+  },
+  {
+   "key": "forgive",
+   "lines": [
+    "His brothers come, looking for food. And he forgives them.",
+    "God meant it for good, he says in Genesis.",
+    "No blame on you today, he says in the Quran."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "Many Christians see a picture of Jesus here.",
+    "Betrayed, sold for silver, and forgiving."
+   ]
+  },
+  {
+   "key": "stone",
+   "lines": [
+    "Did it happen? No Egyptian text we know of names him.",
+    "But a stone by the Nile tells of seven years of famine, under a much older king.",
+    "Some scholars say it was a common theme in the ancient Near East."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Could you forgive like that?"
+   ]
+  }
+ ]
+}
