@@ -1,0 +1,69 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Pi-Ramesses": "Pie Ram-a-seez",
+  "Raamses": "Ram-seez",
+  "Ashura": "Ah-shoo-rah"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Six hundred thousand men walk out of Egypt. That is what the Bible says.",
+    "So where are the footprints?"
+   ]
+  },
+  {
+   "key": "sinai",
+   "lines": [
+    "With women and children, it could mean two million people.",
+    "Archaeologists have found no trace of such a crowd in Sinai. And no Egyptian text we know of mentions it."
+   ]
+  },
+  {
+   "key": "city",
+   "lines": [
+    "But some details fit. Exodus says the slaves built a city called Raamses.",
+    "Pi-Ramesses was real, a huge royal city in the Nile Delta.",
+    "Diggers there have found stables for hundreds of horses."
+   ]
+  },
+  {
+   "key": "stone",
+   "lines": [
+    "And in Cairo there is a stone, more than three thousand two hundred years old.",
+    "It boasts that Israel is laid waste.",
+    "Most experts call it the oldest mention of Israel. By then, the people were already in Canaan."
+   ]
+  },
+  {
+   "key": "scholars",
+   "lines": [
+    "Most scholars think it did not happen as written.",
+    "Many suspect a real memory behind it, perhaps of a small group that got away.",
+    "Others trust the text as history."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "Jews tell it every Passover, as if they had walked out themselves.",
+    "Christians see a picture of being set free.",
+    "In the Quran, God parts the sea for Moses. Many Muslims fast on Ashura to remember it."
+   ]
+  },
+  {
+   "key": "song",
+   "lines": [
+    "And enslaved people in America sang of Moses, and of freedom."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What do you need from a story? Proof, or a way out?"
+   ]
+  }
+ ]
+}
