@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Bilqis": "Bill-keess",
+  "Makeda": "Ma-kay-da",
+  "Haile Selassie": "Highly Se-lassy",
+  "Sheba": "Sheeba"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "She came with camels, with gold, and with hard questions.",
+    "And to this day, nobody knows who she was."
+   ]
+  },
+  {
+   "key": "bible",
+   "lines": [
+    "In the Bible, the Queen of Sheba hears of Solomon, and travels to Jerusalem to test him.",
+    "The text never gives her name."
+   ]
+  },
+  {
+   "key": "quran",
+   "lines": [
+    "In the Quran, a bird brings the news. A queen with a mighty throne, whose people worship the sun.",
+    "In Solomon's palace, she takes the glass floor for water.",
+    "Then she turns to God."
+   ]
+  },
+  {
+   "key": "names",
+   "lines": [
+    "Muslim writers call her Bilqis. In Ethiopia, she is Makeda.",
+    "A medieval book there says she had a son with Solomon, the first in a line of kings.",
+    "The last emperor, Haile Selassie, claimed them as his ancestors."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "In the Gospels, Jesus speaks of the queen of the south, who came from the ends of the earth to hear wisdom."
+   ]
+  },
+  {
+   "key": "saba",
+   "lines": [
+    "Many scholars place Sheba in Saba, in today's Yemen.",
+    "It grew rich on incense. Pillars of its temples are still standing."
+   ]
+  },
+  {
+   "key": "trace",
+   "lines": [
+    "But no inscription found so far names her. Saba's great age came after Solomon's time."
+   ]
+  },
+  {
+   "key": "jar",
+   "lines": [
+    "In Jerusalem, a broken jar from about that time carries seven letters.",
+    "One scholar reads the name of an incense, in the script of Sheba.",
+    "Others read it quite differently."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "She travelled far to ask her questions. How far would you go?"
+   ]
+  }
+ ]
+}
