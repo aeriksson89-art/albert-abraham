@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Ilyas": "Il-yahss",
+  "Ugarit": "Oogareet"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Every spring, Jewish families pour wine for a guest who is not there.",
+    "His name is Elijah. And many believe he never died."
+   ]
+  },
+  {
+   "key": "carmel",
+   "lines": [
+    "In the Bible, the rain has stopped. The people waver between God and Baal.",
+    "Elijah challenges four hundred and fifty prophets of Baal.",
+    "Fire falls on his altar. And then the rain comes."
+   ]
+  },
+  {
+   "key": "tablets",
+   "lines": [
+    "Who was Baal? In nineteen twenty eight, a farmer in Syria struck an ancient tomb.",
+    "It led to the lost city of Ugarit, and clay tablets about Baal, a god of storms.",
+    "When Baal dies, the rain stops."
+   ]
+  },
+  {
+   "key": "whisper",
+   "lines": [
+    "Later, Elijah hides in a cave. Wind, earthquake, fire. God is not in them.",
+    "Then comes a still, small voice."
+   ]
+  },
+  {
+   "key": "chariot",
+   "lines": [
+    "And at the end, a chariot of fire, and a whirlwind that takes him up to heaven."
+   ]
+  },
+  {
+   "key": "jews",
+   "lines": [
+    "Jews set out a chair for him at circumcisions, and open the door at Passover.",
+    "He is to return before the great day of God."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "In the Gospels, he appears beside Jesus on a mountain.",
+    "Jesus links him to John the Baptist."
+   ]
+  },
+  {
+   "key": "islam",
+   "lines": [
+    "In the Quran, he is the prophet Ilyas. Do you call on Baal, he asks his people.",
+    "Some Muslims say he too was taken up. Others doubt it."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Would you open your door, if you did not know who was coming?"
+   ]
+  }
+ ]
+}

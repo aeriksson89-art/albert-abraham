@@ -79,7 +79,7 @@ def cross(x,y,r,c=IVORY):return R(x-r*.13,y-r,r*.26,r*2,c,r*.05)+R(x-r*.62,y-r*.
 def moon(x,y,r,c=BLUE):
     x-=r*.12;return P(f'M{x+r*.42},{y-r*.9}A{r},{r} 0 1 0 {x+r*.42},{y+r*.9}A{r*.8},{r*.8} 0 1 1 {x+r*.42},{y-r*.9}Z',c)
 def spark(x,y,r,c=IVORY,n=4,k=.2):return P('M'+'L'.join(f'{x+math.sin(a*math.pi/n)*(r if a%2==0 else r*k):.1f},{y-math.cos(a*math.pi/n)*(r if a%2==0 else r*k):.1f}' for a in range(2*n))+'Z',c)
-SYM=[('Judaism',david,GOLD),('Christianity',cross,IVORY),('Islam',moon,BLUE)]
+SYM=[('Judaism',david,GOLD),('Christianity',cross,IVORY),('Islam',moon,BLUE),('Mandaeism',lambda x,y,r,c:P(f'M{x},{y-r}C{x+r*.7},{y-r*.1} {x+r*.75},{y+r*.95} {x},{y+r}C{x-r*.75},{y+r*.95} {x-r*.7},{y-r*.1} {x},{y-r}Z',c),'#9cc8ff')]
 def faiths(y,which):
     from PIL import ImageFont
     f=ImageFont.truetype('o.ttf',42);it=[SYM[w] for w in which];ws=[74+f.getlength(n) for n,_,_ in it];x=540-(sum(ws)+56*(len(it)-1))/2;o=''
@@ -256,6 +256,23 @@ def hiob():
 def jona():
     sc=''.join(L(f'M{600+i*50+(j%2)*24},{1150+j*56}a22,22 0 0 1 0,40','#a0c3f5',5,'opacity=".6"') for i in range(4) for j in range(3))
     return DUNES_SHIFT+glow(540,1220,330,'#4f7fe0',.7)+P('M800,1225C860,1185 895,1110 945,1095C925,1180 925,1270 945,1355C895,1340 860,1265 800,1225Z','#28508c','stroke="#7fa8e6" stroke-width="7"')+P('M470,1066C520,990 610,995 640,1090Z','#28508c','stroke="#7fa8e6" stroke-width="7"')+P('M140,1235C205,1085 400,1035 575,1062C710,1085 790,1165 835,1225C780,1290 690,1370 560,1392C390,1415 205,1370 140,1235Z','#28508c','stroke="#7fa8e6" stroke-width="8"')+L('M150,1262C205,1276 262,1276 306,1256','#0d1734',10)+C(262,1180,23,IVORY)+C(258,1182,12,'#0d1734')+L('M340,1120C378,1190 378,1280 340,1345','#7fa8e6',7)+sc+glow(490,1235,95,'#ffcf7a',1)+P('M490,1165C526,1215 518,1262 490,1266C462,1262 454,1215 490,1165Z','#fffaf0')
+def elia():
+    kr=lambda x,y:R(x-13,y,26,150,IVORY,5)+glow(x,y-40,60,'#ffb95a',.9)+P(f'M{x},{y-82}C{x+26},{y-36} {x+20},{y-6} {x},{y-4}C{x-20},{y-6} {x-26},{y-36} {x},{y-82}Z','#ffcf7a')
+    return flat(glow(720,1200,260,'#ffb95a',.8)+R(598,960,244,460,'#5a3617',8)+R(620,982,200,438,'url(#door)')+P('M620,982L676,966V1452L620,1420Z','#8a5421','stroke="#4d2f14" stroke-width="6"')+C(664,1212,9,GOLD)+P('M620,1420H820L930,1530H540Z','#ffd98c','opacity=".35"')+P('M255,1120H425C430,1240 385,1290 354,1300V1408C402,1412 420,1426 424,1444H256C260,1426 278,1412 326,1408V1300C295,1290 250,1240 255,1120Z','url(#tl)')+'<ellipse cx="340" cy="1120" rx="85" ry="21" fill="#6e2436" stroke="#f3cf7f" stroke-width="8"/>'+kr(170,1294)+kr(505,1294))
+def dopare():
+    v=''.join(f'<ellipse cx="540" cy="1375" rx="{r}" ry="{r*.26:.0f}" fill="none" stroke="#eaf2ff" stroke-width="{w}" opacity="{o}"/>' for r,w,o in ((90,7,.95),(190,6,.7),(300,5,.5),(410,4,.3)))
+    return DUNES_SHIFT+glow(540,1200,330,'#4f8fdc',.8)+P('M0,1300C200,1270 380,1320 540,1300S880,1275 1080,1305V1920H0Z','#2f5fae')+P('M0,1470C250,1440 420,1500 640,1470S960,1450 1080,1475V1920H0Z','#17305f')+v+P('M540,985C605,1090 640,1130 640,1185A100,100 0 0 1 440,1185C440,1130 475,1090 540,985Z','#9cc8ff')+P('M482,1180C482,1215 505,1240 535,1246','none','stroke="#fff" stroke-width="13" stroke-linecap="round"')
+def trappa():
+    return DUNES_SHIFT+glow(540,1150,230,'#ffb95a',.7)+''.join(R(540-(330-i*27),1480-i*43,660-i*54,39,'#ffe3a0' if i%2 else 'url(#gold)',5) for i in range(10))+spark(540,1030,56,'#fffaf0',4,.22)
+def karavan():
+    k='<g transform="translate(500,1290) scale(1.75)">'+''.join(L(f'M{a},10L{a+q*7},70L{a+q*12-4},138','#7a4f1c',15) for a,q in ((-78,1),(-52,-1),(58,-1),(84,1)))+P('M-110,-20C-108,-70 -60,-80 -34,-84C-16,-140 34,-140 50,-84C84,-80 104,-66 112,-40C150,-30 156,-90 164,-140C172,-160 204,-164 226,-148C238,-138 232,-124 214,-122L190,-118C186,-60 176,16 112,22C60,34 -60,36 -96,18C-108,10 -112,0 -110,-20Z','#c8923a')+P('M172,-154l-4,-20l16,12z','#c8923a')+L('M-108,-30q-22,20 -14,52','#7a4f1c',8)+P('M-48,-92C-24,-108 40,-108 64,-92L74,0H-58Z','#a5402c','stroke="#5a1f14" stroke-width="5"')+L('M-54,-40H70',GOLD,9)+L('M-56,-16H72',IVORY,5)+'</g>'
+    return flat(glow(250,1040,120,'#ffd98c',.8)+spark(250,1040,80,'#fffaf0',4,.22)+k)
+def spar():
+    o=''
+    for i in range(11):
+        q=i/10;x=(1-q)**2*180+2*q*(1-q)*420+q*q*800;y=(1-q)**2*1500+2*q*(1-q)*1290+q*q*1110;a=-42+8*q;z=1.9-1.15*q;m=(1 if i%2 else -1)*20*z
+        o+=f'<g transform="translate({x+m*.6:.0f},{y+m*.75:.0f}) rotate({a:.0f}) scale({z:.2f})"><ellipse cx="8" cy="0" rx="21" ry="11" fill="#ffd98c"/><circle cx="-24" cy="0" r="9" fill="#ffd98c"/></g>'
+    return DUNES_SHIFT+glow(820,1080,280,'#ffb95a',.8)+C(840,1070,64,'#fff0c8')+P('M0,1500C250,1330 520,1180 1080,1150V1920H0Z','#2a2f55')+P('M110,1290L240,1110L300,1290Z','url(#tl)')+P('M240,1110L380,1290H300Z','#6b4420')+P('M0,1500C250,1330 520,1180 1080,1150V1920H0Z','#232a50','opacity=".9"')+o
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -280,6 +297,9 @@ AVSNITT={
  'E38':('Ishmael|and Isaac','2 sons, 1 father',tvasoner,ALL),'E39':('Hagar','The woman in the desert',kallan,ALL),
  'E40':('Joseph','The dreamer in 3 books',drommare,ALL),'E41':('Job','Why do good people suffer?',hiob,ALL),
  'E42':('Jonah','The man and the fish',jona,ALL),
+ 'E43':('Elijah','The guest who never died',elia,ALL),'E44':('John the|Baptist','1 prophet, 3 faiths',dopare,(1,2,3)),
+ 'E45':('Enoch|and Idris','The man who vanished',trappa,ALL),'E46':('The Queen|of Sheba','Who was she?',karavan,ALL),
+ 'E47':('The Exodus','What do we know?',spar,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
