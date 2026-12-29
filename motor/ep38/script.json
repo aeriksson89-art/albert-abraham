@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Kaaba": "Kahba"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Two sons. One father.",
+    "Today, three religions look back to this one family."
+   ]
+  },
+  {
+   "key": "tents",
+   "lines": [
+    "In Genesis, Ishmael is born first, to Hagar. Then Isaac, to Sarah.",
+    "The household breaks apart. Hagar and Ishmael are sent into the desert."
+   ]
+  },
+  {
+   "key": "bless",
+   "lines": [
+    "The covenant goes through Isaac, says the Bible.",
+    "But Ishmael is blessed too. He will become a great nation, with twelve princes."
+   ]
+  },
+  {
+   "key": "house",
+   "lines": [
+    "In Islam, both sons are prophets.",
+    "Abraham and Ishmael raise the foundations of the Kaaba, in Mecca."
+   ]
+  },
+  {
+   "key": "altar",
+   "lines": [
+    "And who was nearly sacrificed? In Genesis, it is Isaac.",
+    "The Quran tells of a son, but in that story, it gives no name.",
+    "Early Muslims disagreed. Today, most say Ishmael."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "Christians see hope in it.",
+    "The New Testament says Abraham trusted that God could raise Isaac from the dead."
+   ]
+  },
+  {
+   "key": "dna",
+   "lines": [
+    "In the year two thousand, geneticists compared more than thirteen hundred men.",
+    "Many Jewish and Arab men shared old roots in the Middle East.",
+    "It cannot prove that Abraham lived. But it does point to kinship."
+   ]
+  },
+  {
+   "key": "cave",
+   "lines": [
+    "And Genesis has one more scene.",
+    "When Abraham dies, his two sons bury him in a cave. Isaac and Ishmael. Together."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What would it take to stand side by side again?"
+   ]
+  }
+ ]
+}

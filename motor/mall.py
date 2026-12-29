@@ -239,6 +239,23 @@ def broder():
     ax=''.join(f'<g transform="translate(290,1262) rotate({i*7.5})">'+L('M0,40V-170','#c8923a',8)+''.join(f'<ellipse cx="{s*10}" cy="{-165-j*19}" rx="8" ry="14" fill="{GOLD if j%2 else "#f3cf7f"}"/>' for j in range(5) for s in (-1,1))+'</g>' for i in range(-4,5))+R(254,1222,72,28,'#a5402c',10)
     la=''.join(R(780+a,1240,17,64,'#6f658f',6) for a in (-66,-32,40,70))+''.join(C(780+a,1212+b,r,IVORY) for a,b,r in [(-66,0,48),(-22,-26,55),(33,-24,55),(72,6,46),(0,18,61),(-46,26,42),(48,30,42)])+f'<ellipse cx="902" cy="1186" rx="32" ry="44" fill="#4a4260" transform="rotate(28 902 1186)"/>'+C(890,1146,22,IVORY)
     return flat(st(290)+st(790)+ax+la+L('M556,1010L520,1160L566,1260L516,1370L552,1500','#d9604a',13))
+def tvasoner():
+    sp=lambda pts,c:''.join(f'<ellipse cx="{x}" cy="{y}" rx="20" ry="11" fill="{c}" transform="rotate({a} {x} {y})"/>' for x,y,a in pts)
+    l=[(455-i*34+(i%2)*26,1290+i*30+(i%2)*14,135) for i in range(6)]
+    return flat(P('M540,985L345,1275H620Z','url(#tl)')+P('M540,985L735,1265L620,1275Z','url(#tr)')+P('M540,1080C526,1150 505,1220 482,1275H592C582,1210 562,1130 540,1080Z','url(#door)')+sp(l,'#ffd98c')+sp([(1080-x,y,180-a) for x,y,a in l],'#9cc0ff')+glow(225,1450,90,'#ffb95a',.9)+glow(855,1450,90,'#7fa8e6',.9)+''.join(P(f'M{x},1385C{x+34},1435 {x+26},1475 {x},1478C{x-26},1475 {x-34},1435 {x},1385Z',c) for x,c in ((225,'#ffd98c'),(855,'#b9d2ff'))))
+def kallan():
+    st=''.join(L(f'M{540+i*84+(42 if r else 0)},{1322+r*62-abs(i)*8}v52','#4a5472',6) for r in range(2) for i in range(-2,3) if abs(i*84+(42 if r else 0))<205)
+    return DUNES_SHIFT+glow(540,1200,300,'#4f8fdc',.75)+P('M530,1010H550L680,1262H400Z','#fff3d0','opacity=".35"')+spark(540,1010,80,'#fffaf0',4,.2)+P('M320,1262V1400A220,66 0 0 0 760,1400V1262Z','#6b7696')+'<ellipse cx="540" cy="1262" rx="220" ry="66" fill="#8a94b0"/>'+st+L('M322,1330A220,66 0 0 0 758,1330','#4a5472',6)+'<ellipse cx="540" cy="1262" rx="168" ry="46" fill="#0d1734"/><ellipse cx="540" cy="1270" rx="150" ry="37" fill="#4f8fdc"/><ellipse cx="540" cy="1270" rx="80" ry="18" fill="none" stroke="#eaf2ff" stroke-width="5"/>'
+def drommare():
+    k=''.join(spark(round(540+math.cos(-2.75+i*.236)*290),round(1330+math.sin(-2.75+i*.236)*290),30,'#fffaf0',4,.24) for i in range(11))
+    ax=''.join(f'<g transform="translate(540,1420) rotate({i*8})">'+L('M0,40V-170','#c8923a',8)+''.join(f'<ellipse cx="{s*10}" cy="{-165-j*19}" rx="8" ry="14" fill="{GOLD if j%2 else "#f3cf7f"}"/>' for j in range(5) for s in (-1,1))+'</g>' for i in range(-4,5))+R(500,1376,80,32,'#a5402c',10)
+    return flat(glow(225,1120,110,'#ffb95a',.9)+C(225,1120,66,'#ffd98c')+''.join(L('M225,1032V1002','#ffd98c',9,f'transform="rotate({a} 225 1120)"') for a in range(0,360,30))+moon(860,1120,72,'#dfe6ff')+k+ax)
+def hiob():
+    m=random.Random(41);lo=''.join(f'<ellipse cx="{x}" cy="{y}" rx="19" ry="10" fill="{m.choice(["#5aa878","#8fd6a6",GOLD])}" transform="rotate({m.randint(0,180)} {x} {y})"/>' for x,y in ((m.randint(600,930),m.randint(1030,1440)) for _ in range(46)))
+    return DUNES_SHIFT+glow(540,1200,320,'#4f7fe0',.7)+L('M520,1490C530,1390 512,1320 522,1230M528,1320C480,1250 420,1215 372,1130M522,1260C560,1180 640,1160 690,1070M430,1200C392,1180 345,1190 305,1170M610,1165C665,1165 715,1155 765,1165M522,1235C516,1160 540,1090 530,1010','#8a6a50',26)+lo
+def jona():
+    sc=''.join(L(f'M{600+i*50+(j%2)*24},{1150+j*56}a22,22 0 0 1 0,40','#a0c3f5',5,'opacity=".6"') for i in range(4) for j in range(3))
+    return DUNES_SHIFT+glow(540,1220,330,'#4f7fe0',.7)+P('M800,1225C860,1185 895,1110 945,1095C925,1180 925,1270 945,1355C895,1340 860,1265 800,1225Z','#28508c','stroke="#7fa8e6" stroke-width="7"')+P('M470,1066C520,990 610,995 640,1090Z','#28508c','stroke="#7fa8e6" stroke-width="7"')+P('M140,1235C205,1085 400,1035 575,1062C710,1085 790,1165 835,1225C780,1290 690,1370 560,1392C390,1415 205,1370 140,1235Z','#28508c','stroke="#7fa8e6" stroke-width="8"')+L('M150,1262C205,1276 262,1276 306,1256','#0d1734',10)+C(262,1180,23,IVORY)+C(258,1182,12,'#0d1734')+L('M340,1120C378,1190 378,1280 340,1345','#7fa8e6',7)+sc+glow(490,1235,95,'#ffcf7a',1)+P('M490,1165C526,1215 518,1262 490,1266C462,1262 454,1215 490,1165Z','#fffaf0')
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -260,6 +277,9 @@ AVSNITT={
  'E33':('The First|Cell','How did life start?',forstacell,ALL),'E34':('Darwin','Did he kill God?',darwin,ALL),
  'E35':('Mitochondrial|Eve','Not the Eve you think',mito,ALL),'E36':('Other|Creations','Babylon, Egypt, Greece',myter,ALL),
  'E37':('Cain|and Abel','The first murder',broder,ALL),
+ 'E38':('Ishmael|and Isaac','2 sons, 1 father',tvasoner,ALL),'E39':('Hagar','The woman in the desert',kallan,ALL),
+ 'E40':('Joseph','The dreamer in 3 books',drommare,ALL),'E41':('Job','Why do good people suffer?',hiob,ALL),
+ 'E42':('Jonah','The man and the fish',jona,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
