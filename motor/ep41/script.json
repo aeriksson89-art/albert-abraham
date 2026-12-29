@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Ayyub": "Eye-yoob",
+  "Job": "Jobe"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A good man loses everything.",
+    "And he asks the oldest question there is. Why?"
+   ]
+  },
+  {
+   "key": "loss",
+   "lines": [
+    "His name is Job. The Bible calls him blameless.",
+    "He loses his animals, his ten children, and then his health."
+   ]
+  },
+  {
+   "key": "friends",
+   "lines": [
+    "His friends think they know why. You must have done something wrong.",
+    "Job says no. And he wants an answer from God."
+   ]
+  },
+  {
+   "key": "storm",
+   "lines": [
+    "God answers from a storm, but gives no reason.",
+    "Where were you, he asks, when I laid the foundations of the earth?",
+    "And the friends? God says they were wrong."
+   ]
+  },
+  {
+   "key": "talmud",
+   "lines": [
+    "Was Job real? In the Talmud, one sage says he never existed.",
+    "It is a parable. Others disagreed."
+   ]
+  },
+  {
+   "key": "spring",
+   "lines": [
+    "In the Quran, he is Ayyub. He prays, and strikes the ground.",
+    "Cool water flows, and he is healed.",
+    "Muslims honour his patience. The New Testament does too."
+   ]
+  },
+  {
+   "key": "babylon",
+   "lines": [
+    "The question is not only biblical.",
+    "A Babylonian poem, over three thousand years old,",
+    "tells of a faithful man who suffers."
+   ]
+  },
+  {
+   "key": "shock",
+   "lines": [
+    "In nineteen sixty six, psychologists ran a test.",
+    "People watched a woman who seemed to get electric shocks.",
+    "When they could not help, many began to look down on her.",
+    "It is easier to believe that the world is fair."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "When someone suffers, do you explain? Or do you stay?"
+   ]
+  }
+ ]
+}
