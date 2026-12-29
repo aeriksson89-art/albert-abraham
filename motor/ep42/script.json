@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Nineveh": "Ninnevuh"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Can a man survive three days inside a fish?",
+    "Maybe that is not the real question."
+   ]
+  },
+  {
+   "key": "ship",
+   "lines": [
+    "God sends Jonah to warn the city of Nineveh.",
+    "He takes a ship the other way. A storm comes, and he is thrown into the sea."
+   ]
+  },
+  {
+   "key": "fish",
+   "lines": [
+    "The Hebrew Bible never says whale. It says a great fish.",
+    "He prays in its belly, and it spits him out on land."
+   ]
+  },
+  {
+   "key": "whale",
+   "lines": [
+    "Is it possible? Only the sperm whale has a throat wide enough for a human.",
+    "A sailor was said to have survived it, in the eighteen nineties.",
+    "A historian checked. The story fell apart."
+   ]
+  },
+  {
+   "key": "read",
+   "lines": [
+    "Many believers call it a miracle. Others read a parable."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "Jews read the book on Yom Kippur, the day of atonement.",
+    "In Matthew, Jesus compares it to his own three days in the earth.",
+    "In the Quran, Jonah prays in the dark, there is no god but you."
+   ]
+  },
+  {
+   "key": "nineveh",
+   "lines": [
+    "Nineveh was real. Its ruins lie in Mosul, in Iraq.",
+    "A shrine said to be Jonah's tomb was blown up there in twenty fourteen.",
+    "In tunnels below, archaeologists found traces of an Assyrian palace."
+   ]
+  },
+  {
+   "key": "mercy",
+   "lines": [
+    "In the story, the city changes its ways, and is spared.",
+    "And Jonah is angry."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Why is mercy so hard, when it goes to someone else?"
+   ]
+  }
+ ]
+}
