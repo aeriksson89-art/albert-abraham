@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Yahya": "Yah-ya",
+  "Josephus": "Joe-see-fuss"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "One man's head is said to rest in four different cities.",
+    "Three faiths honour him as a prophet."
+   ]
+  },
+  {
+   "key": "river",
+   "lines": [
+    "John was a Jewish preacher who baptised people in the river Jordan.",
+    "The Jewish historian Josephus calls him a good man.",
+    "He says Herod had him killed, afraid of a revolt."
+   ]
+  },
+  {
+   "key": "dance",
+   "lines": [
+    "Two Gospels tell it another way. A girl dances for Herod, and asks for John's head on a plate."
+   ]
+  },
+  {
+   "key": "christ",
+   "lines": [
+    "For Christians, John prepares the way. He baptises Jesus in the Jordan."
+   ]
+  },
+  {
+   "key": "islam",
+   "lines": [
+    "In Islam he is Yahya, born to old parents. The Quran says God gave him wisdom as a child."
+   ]
+  },
+  {
+   "key": "mandaeans",
+   "lines": [
+    "Then there is a faith few people know.",
+    "The Mandaeans, from the rivers of Iraq and Iran, see John as their last great prophet.",
+    "They are baptised in flowing water, again and again."
+   ]
+  },
+  {
+   "key": "heads",
+   "lines": [
+    "In the great mosque of Damascus, a shrine is said to hold his head.",
+    "In two thousand and one, a pope stopped there to pray.",
+    "Rome, Amiens and Munich have claims too."
+   ]
+  },
+  {
+   "key": "bones",
+   "lines": [
+    "In twenty ten, bones were found under an old church in Bulgaria. A small box beside them carried John's name.",
+    "Oxford dated one bone to the first century. The DNA fits the Middle East.",
+    "Whose bones? No one can prove it."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What matters most? Where he rests, or what he said?"
+   ]
+  }
+ ]
+}
