@@ -1,0 +1,43 @@
+name: Schemalägg på YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      prov:
+        description: "Prov: ladda upp ett avsnitt som privat"
+        type: boolean
+        default: true
+  schedule:
+    - cron: "47 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+jobs:
+  youtube:
+    if: github.event_name == 'workflow_dispatch' || vars.YT_GRANSKAD == 'ja'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - name: Ladda upp
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_GRANSKAD: ${{ vars.YT_GRANSKAD }}
+        run: python youtube.py ${{ inputs.prov && '--prov' || '' }}
+      - name: Spara status
+        if: always()
+        run: |
+          [ -f youtube_status.json ] || exit 0
+          git config user.name "albert-abraham"
+          git config user.email "actions@users.noreply.github.com"
+          git add youtube_status.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Uppdatera YouTube-status"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
