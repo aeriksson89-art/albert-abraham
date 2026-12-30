@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Aksum": "Ahk-soom",
+  "Josiah": "Joe-sigh-ah",
+  "Talmud": "Tahl-mood"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A wooden chest, covered in gold. Inside, says the Bible, are the stone tablets of Moses.",
+    "Then it vanishes. And nobody writes down how."
+   ]
+  },
+  {
+   "key": "room",
+   "lines": [
+    "It stood in the innermost room of Solomon's Temple.",
+    "Only the high priest could enter, one day a year."
+   ]
+  },
+  {
+   "key": "fire",
+   "lines": [
+    "Around five eighty six BC, Babylon burned the Temple.",
+    "The Bible lists the pots and shovels they carried off. It does not mention the ark."
+   ]
+  },
+  {
+   "key": "rabbis",
+   "lines": [
+    "The rabbis of the Talmud disagreed. Some said it went to Babylon.",
+    "Others said King Josiah had hidden it under the Temple.",
+    "An older book says it was sealed in a cave, on a mountain."
+   ]
+  },
+  {
+   "key": "aksum",
+   "lines": [
+    "In Aksum, Ethiopia, the church says the ark is there. Only one guardian may see it.",
+    "A British scholar said he got in during the Second World War, and saw a medieval copy."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "In the Quran, angels bring the ark to King Saul's people, as a sign of peace.",
+    "And Catholics call Mary the ark of the covenant, because she carried the word of God."
+   ]
+  },
+  {
+   "key": "science",
+   "lines": [
+    "Archaeologists have found no trace of it. Wood burns. Gold melts."
+   ]
+  },
+  {
+   "key": "empty",
+   "lines": [
+    "When the Temple was rebuilt, there was no ark inside.",
+    "And still, people came to pray."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Does a holy thing have to be found, to matter?"
+   ]
+  }
+ ]
+}
