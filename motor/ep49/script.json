@@ -1,0 +1,69 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Dawud": "Dah-wood",
+  "Zabur": "Za-boor",
+  "Tel Dan": "Tell Dan",
+  "Aramaic": "Arra-may-ick"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A shepherd. A giant. A king.",
+    "But for years, some scholars said David may never have lived."
+   ]
+  },
+  {
+   "key": "find",
+   "lines": [
+    "Then, in nineteen ninety three, at Tel Dan in northern Israel,",
+    "Gila Cook notices a stone, reused in an old wall. It has writing on it."
+   ]
+  },
+  {
+   "key": "boast",
+   "lines": [
+    "It is the boast of an enemy king, in Aramaic, some twenty eight hundred years old.",
+    "He claims to have beaten a king of Israel, and a king of the House of David."
+   ]
+  },
+  {
+   "key": "meaning",
+   "lines": [
+    "Most experts read that as a royal family, named after its founder.",
+    "A few critics read the letters another way."
+   ]
+  },
+  {
+   "key": "size",
+   "lines": [
+    "But what kind of king was he? Some see a strong kingdom, with fortified towns.",
+    "Others see the chief of a small hill village, who grew larger in memory.",
+    "The stone cannot settle that."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "Jews wait for a Messiah from David's line. Christians call Jesus the son of David.",
+    "In Islam, Dawud is a prophet. The mountains and the birds sing praise with him."
+   ]
+  },
+  {
+   "key": "fault",
+   "lines": [
+    "The Bible also tells of his guilt. He took another man's wife, and had the man killed.",
+    "Many Muslim scholars reject that story, since prophets are protected from such sins."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "His people sang his name. His enemy carved it in stone.",
+    "Who would you trust to remember you?"
+   ]
+  }
+ ]
+}
