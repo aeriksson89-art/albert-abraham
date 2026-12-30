@@ -1,0 +1,79 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Kaaba": "Kah-bah",
+  "Medina": "Meh-dee-nah",
+  "Canopus": "Can-oh-pus",
+  "Petra": "Pet-rah"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Which way did the first Muslims pray?",
+    "One man with a map says, not toward Mecca."
+   ]
+  },
+  {
+   "key": "turn",
+   "lines": [
+    "Islam teaches that the first Muslims prayed toward Jerusalem.",
+    "Then, in Medina, the direction was turned to the Kaaba in Mecca.",
+    "The Quran speaks of that change."
+   ]
+  },
+  {
+   "key": "others",
+   "lines": [
+    "Jews pray toward Jerusalem.",
+    "Christians have often prayed toward the east, where the sun rises."
+   ]
+  },
+  {
+   "key": "claim",
+   "lines": [
+    "In twenty seventeen, the writer Dan Gibson published a book.",
+    "He compared old mosques with modern maps.",
+    "The earliest ones, he said, point to Petra, the rock city in Jordan."
+   ]
+  },
+  {
+   "key": "king",
+   "lines": [
+    "David King, a historian of Islamic astronomy, says no.",
+    "The first builders had no way to calculate an exact line across a desert."
+   ]
+  },
+  {
+   "key": "sky",
+   "lines": [
+    "They looked to the sky instead.",
+    "In Egypt, the first mosque faced the sunrise in midwinter.",
+    "In Iraq, the first one faced the sunset."
+   ]
+  },
+  {
+   "key": "kaaba",
+   "lines": [
+    "And the Kaaba itself is lined up with the sky.",
+    "Its long side points to where a bright star rises. Canopus."
+   ]
+  },
+  {
+   "key": "debate",
+   "lines": [
+    "One statistical study gave Gibson some support.",
+    "But it used only his own measurements.",
+    "Most historians have not followed him. They still look to Mecca."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "A line on a modern map, or a star above the desert.",
+    "When you judge the past, whose map do you use?"
+   ]
+  }
+ ]
+}
