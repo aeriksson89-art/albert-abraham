@@ -1,0 +1,76 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Ararat": "Arra-rat",
+  "Al-Judi": "Al Joo-dee",
+  "Syriac": "Sirri-ack",
+  "Bryce": "Brice"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "The astronaut James Irwin walked on the Moon. Then he went looking for Noah's Ark.",
+    "Why do we keep searching?"
+   ]
+  },
+  {
+   "key": "irwin",
+   "lines": [
+    "In the nineteen eighties, he led expeditions to Mount Ararat, in Turkey.",
+    "He fell, and nearly died. He never found the ark."
+   ]
+  },
+  {
+   "key": "region",
+   "lines": [
+    "But Genesis does not name one peak. It says, the mountains of Ararat.",
+    "Scholars read that as a whole region, an ancient kingdom."
+   ]
+  },
+  {
+   "key": "judi",
+   "lines": [
+    "The Quran says the ark came to rest on Al-Judi.",
+    "Many place it far to the south, and early Syriac Christians did the same."
+   ]
+  },
+  {
+   "key": "wood",
+   "lines": [
+    "In eighteen seventy six, James Bryce found a piece of wood, high up on Ararat.",
+    "He thought it might be from the ark. He could not prove it."
+   ]
+  },
+  {
+   "key": "boat",
+   "lines": [
+    "Not far away lies a shape like a giant boat.",
+    "Geologists who studied it say that nature made it."
+   ]
+  },
+  {
+   "key": "proof",
+   "lines": [
+    "Every few years, someone says, we found it. So far, no claim has held up.",
+    "And archaeologists warn that even a very old plank could not tell us whose ship it was."
+   ]
+  },
+  {
+   "key": "mean",
+   "lines": [
+    "For believers, the story carries more than wood.",
+    "In Judaism, a promise under the rainbow.",
+    "In Christianity, an image of rescue, and of baptism.",
+    "In Islam, a prophet who kept on warning his people."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "So what are we really looking for, up there in the ice?"
+   ]
+  }
+ ]
+}
