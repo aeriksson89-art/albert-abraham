@@ -1,0 +1,70 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Bab edh-Dhra": "Bahb ed-Drah",
+  "Numeira": "Noo-may-rah",
+  "Tall el-Hammam": "Tahl el Ham-mahm",
+  "Ezekiel": "Ee-zee-kee-ell",
+  "Sodom": "Soddum"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Fire falls from the sky. A city is gone. A woman turns to salt.",
+    "Was Sodom a real place?"
+   ]
+  },
+  {
+   "key": "plead",
+   "lines": [
+    "In Genesis, Abraham bargains with God. Would you spare the city for fifty good people? For ten?",
+    "In the Quran too, he pleads for them."
+   ]
+  },
+  {
+   "key": "salt",
+   "lines": [
+    "By the Dead Sea stands Mount Sodom, a hill made mostly of salt.",
+    "One of its pillars is called Lot's wife."
+   ]
+  },
+  {
+   "key": "ruins",
+   "lines": [
+    "On the eastern side lie Bab edh-Dhra and Numeira.",
+    "Two towns that ended more than four thousand years ago.",
+    "Some said these were Sodom and Gomorrah. Others say the dates do not fit."
+   ]
+  },
+  {
+   "key": "rock",
+   "lines": [
+    "In twenty twenty one, a study claimed that a space rock had exploded over another town, Tall el-Hammam.",
+    "The news went around the world."
+   ]
+  },
+  {
+   "key": "retract",
+   "lines": [
+    "In twenty twenty five, the journal withdrew it. The data did not support the claim.",
+    "Several of the authors still disagree. So far, nobody has proved where Sodom was."
+   ]
+  },
+  {
+   "key": "sin",
+   "lines": [
+    "And what was the sin? Many Christians and Muslims have read it as sex between men.",
+    "Others point to violence against strangers.",
+    "The prophet Ezekiel names pride, and no help for the poor."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What would make a city worth saving?"
+   ]
+  }
+ ]
+}
