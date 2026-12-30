@@ -1,0 +1,86 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Caesarea": "Sezza-ree-a",
+  "Philo": "Fye-low",
+  "Pilate": "Pie-lut",
+  "Pontius": "Pon-shus",
+  "Tiberius": "Tie-beer-ee-us",
+  "Josephus": "Jo-see-fus"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "He is the judge in the most famous trial in history.",
+    "Then one day, someone found his name in a staircase."
+   ]
+  },
+  {
+   "key": "dig",
+   "lines": [
+    "Nineteen sixty one, by the sea at Caesarea.",
+    "Italian archaeologists are clearing an ancient theatre.",
+    "One of the stones has writing on it."
+   ]
+  },
+  {
+   "key": "name",
+   "lines": [
+    "Much of it is worn away. But a name can still be read.",
+    "Pontius Pilate. And his title, prefect of Judea."
+   ]
+  },
+  {
+   "key": "temple",
+   "lines": [
+    "It once honoured the emperor Tiberius.",
+    "Three hundred years later, builders used it as a step."
+   ]
+  },
+  {
+   "key": "writers",
+   "lines": [
+    "Two Jewish writers of the first century describe him.",
+    "Philo's book calls him stubborn and cruel.",
+    "Josephus says he angered Jerusalem by bringing in images of the emperor."
+   ]
+  },
+  {
+   "key": "gospel",
+   "lines": [
+    "In the Gospels, he hesitates, and gives in to the crowd.",
+    "Christians still say his name in their creed."
+   ]
+  },
+  {
+   "key": "quran",
+   "lines": [
+    "The Quran does not name him.",
+    "It says that Jesus was not killed, and not crucified. It only appeared so."
+   ]
+  },
+  {
+   "key": "proof",
+   "lines": [
+    "So what does the stone prove? It confirms that Pilate was real, and governed Judea.",
+    "What was said at the trial, no stone can tell us."
+   ]
+  },
+  {
+   "key": "gone",
+   "lines": [
+    "After violence against the Samaritans, he was ordered back to Rome.",
+    "There, history loses him."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "A whole life, and one decision is remembered.",
+    "Which of yours would you want in stone?"
+   ]
+  }
+ ]
+}
