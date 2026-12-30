@@ -1,0 +1,67 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Garstang": "Garstang"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Seven days of marching. Seven trumpets. One great shout.",
+    "And the walls of Jericho fall. But did they?"
+   ]
+  },
+  {
+   "key": "old",
+   "lines": [
+    "Jericho is one of the oldest towns on earth.",
+    "It had a stone wall and a tower about ten thousand years ago.",
+    "Long before the pyramids."
+   ]
+  },
+  {
+   "key": "garstang",
+   "lines": [
+    "In the nineteen thirties, John Garstang dug up fallen walls.",
+    "He dated them to about fourteen hundred BC. It seemed to fit the Bible."
+   ]
+  },
+  {
+   "key": "kenyon",
+   "lines": [
+    "Then came Kathleen Kenyon. Those walls, she found, were more than a thousand years older.",
+    "She did find a city destroyed by fire. But around fifteen fifty BC."
+   ]
+  },
+  {
+   "key": "gap",
+   "lines": [
+    "Many scholars look for Joshua more than three centuries later.",
+    "From that time, no city wall has been found.",
+    "A few researchers still defend a later fire, and a match with the Bible."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "On the last day of Sukkot, Jews circle the synagogue seven times. One tradition says it recalls Jericho.",
+    "The New Testament says the walls fell by faith.",
+    "And in Islam, a hadith says God held back the sun for Joshua, on his march to Jerusalem."
+   ]
+  },
+  {
+   "key": "limits",
+   "lines": [
+    "Archaeology can date a wall. It can date a fire.",
+    "It cannot dig up a shout, or a prayer."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "If the walls did not fall that way, does the story fall too?"
+   ]
+  }
+ ]
+}
