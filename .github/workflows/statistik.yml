@@ -1,0 +1,39 @@
+name: Hämta statistik från Facebook
+on:
+  workflow_dispatch:
+    inputs:
+      spara:
+        description: "Spara siffrorna i repot (blir publika så länge repot är publikt)"
+        type: boolean
+        default: false
+  # Daglig körning är avstängd tills Alex sagt ja till att siffrorna sparas i ett publikt repo:
+  # schedule:
+  #   - cron: "37 0 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: statistik
+  cancel-in-progress: false
+jobs:
+  statistik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - name: Hämta
+        env:
+          FB_USER_TOKEN: ${{ secrets.FB_USER_TOKEN }}
+        run: python statistik.py
+      - name: Spara
+        if: github.event_name == 'schedule' || inputs.spara
+        run: |
+          git config user.name "albert-abraham"
+          git config user.email "actions@users.noreply.github.com"
+          git add statistik.json statistik.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Uppdatera statistik"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1

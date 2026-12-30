@@ -1,4 +1,4 @@
-# Avsnitt 17-126
+# Avsnitt 17-127
 
 - 17 Creation: 6 days or 13.8 billion years?
 - 18 Einstein's God: Did Albert believe?
@@ -41,72 +41,73 @@
 - 55 Noah's Ark: Why do we keep looking?
 - 56 Petra and Mecca: Reading old maps
 - 57 Newton: The secret theologian
-- 58 Maimonides: Doctor, rabbi, philosopher
-- 59 Avicenna: The book that taught Europe medicine
-- 60 Averroes: Can faith and reason agree?
-- 61 Mendel: The monk who found genetics
-- 62 Kepler: Reading God's geometry
-- 63 Al-Khwarizmi: The man behind the algorithm
-- 64 Pascal: Should you bet on God?
-- 65 Maryam al-Ijliyya: The astrolabe maker
-- 66 Abdus Salam: Faith and a Nobel Prize
-- 67 Why Do We Believe? The psychology of faith
-- 68 Do Animals Mourn? The roots of ritual
-- 69 Near-Death: What do people see?
-- 70 Dreams: Messages or memory?
-- 71 Awe: What the stars do to your brain
-- 72 Singing Together: Why it bonds us
-- 73 Free Will: Are you choosing this?
-- 74 Consciousness: The hard problem
-- 75 Placebo: When belief changes the body
-- 76 Pareidolia: Faces in the clouds
-- 77 Passover, Easter, Eid: 3 feasts of freedom?
-- 78 Hanukkah: The light that lasted
-- 79 Yom Kippur: The day everything stops
-- 80 Laylat al-Qadr: The night of power
-- 81 Sabbath: Who invented the weekend?
-- 82 Baptism, Mikveh, Wudu: Why water?
-- 83 Weddings: 3 ways to say yes
-- 84 Funerals: 3 ways to say goodbye
-- 85 Naming a Child: What's in a name?
-- 86 Purim and Ashura: Joy and grief
-- 87 The Cross: From execution to hope
-- 88 The Star of David: Younger than you think
-- 89 The Crescent: Was it always Islam's?
-- 90 The Number 7: Why is it everywhere?
-- 91 The Number 40: Again and again
-- 92 Allah, Elohim, God: Same word family?
-- 93 Images of God: Why some say no
-- 94 Head Coverings: Kippa, veil, hijab
-- 95 Bells, Shofar, Adhan: 3 calls
-- 96 Halos: Where did they come from?
-- 97 The Star of Bethlehem: Comet, planet or story?
-- 98 Eclipses: From omen to prediction
-- 99 The Black Stone: What do we know?
-- 100 Aliens: Would they change religion?
-- 101 Praying in Space: Which way is Mecca?
-- 102 Black Holes: Where time ends
-- 103 Dark Matter: Believing in the unseen
-- 104 The Multiverse: Science or faith?
-- 105 How It All Ends: 3 endings from physics
-- 106 Moon Sighting: Eyes or equations?
-- 107 Miracles: Can science test one?
-- 108 Evil: If God is good, why?
-- 109 Morality: Do we need God to be good?
-- 110 Atheism: As old as belief?
-- 111 The Golden Rule: 3 books, 1 idea
-- 112 Hell: Who drew the map?
-- 113 The Soul: Does it weigh 21 grams?
-- 114 Heretics: Who decides what is true?
-- 115 Holy War: What do the words mean?
-- 116 Forgiveness: What does it do to us?
-- 117 AI: Can a machine have a soul?
-- 118 A Robot Priest: Would you confess?
-- 119 Gene Editing: Playing God?
-- 120 Lab-Grown Meat: Is it kosher or halal?
-- 121 Living Forever: Would we want to?
-- 122 Digital Afterlife: Talking to the dead
-- 123 Mars: The first temple on another world
-- 124 Will Religion Disappear? What the numbers say
-- 125 If Abraham Met Albert: One conversation
-- 126 One Family, Again: What have we learned?
+- 58 Genetic Adam: The father of us all?
+- 59 Maimonides: Doctor, rabbi, philosopher
+- 60 Avicenna: The book that taught Europe medicine
+- 61 Averroes: Can faith and reason agree?
+- 62 Mendel: The monk who found genetics
+- 63 Kepler: Reading God's geometry
+- 64 Al-Khwarizmi: The man behind the algorithm
+- 65 Pascal: Should you bet on God?
+- 66 Maryam al-Ijliyya: The astrolabe maker
+- 67 Abdus Salam: Faith and a Nobel Prize
+- 68 Why Do We Believe? The psychology of faith
+- 69 Do Animals Mourn? The roots of ritual
+- 70 Near-Death: What do people see?
+- 71 Dreams: Messages or memory?
+- 72 Awe: What the stars do to your brain
+- 73 Singing Together: Why it bonds us
+- 74 Free Will: Are you choosing this?
+- 75 Consciousness: The hard problem
+- 76 Placebo: When belief changes the body
+- 77 Pareidolia: Faces in the clouds
+- 78 Passover, Easter, Eid: 3 feasts of freedom?
+- 79 Hanukkah: The light that lasted
+- 80 Yom Kippur: The day everything stops
+- 81 Laylat al-Qadr: The night of power
+- 82 Sabbath: Who invented the weekend?
+- 83 Baptism, Mikveh, Wudu: Why water?
+- 84 Weddings: 3 ways to say yes
+- 85 Funerals: 3 ways to say goodbye
+- 86 Naming a Child: What's in a name?
+- 87 Purim and Ashura: Joy and grief
+- 88 The Cross: From execution to hope
+- 89 The Star of David: Younger than you think
+- 90 The Crescent: Was it always Islam's?
+- 91 The Number 7: Why is it everywhere?
+- 92 The Number 40: Again and again
+- 93 Allah, Elohim, God: Same word family?
+- 94 Images of God: Why some say no
+- 95 Head Coverings: Kippa, veil, hijab
+- 96 Bells, Shofar, Adhan: 3 calls
+- 97 Halos: Where did they come from?
+- 98 The Star of Bethlehem: Comet, planet or story?
+- 99 Eclipses: From omen to prediction
+- 100 The Black Stone: What do we know?
+- 101 Aliens: Would they change religion?
+- 102 Praying in Space: Which way is Mecca?
+- 103 Black Holes: Where time ends
+- 104 Dark Matter: Believing in the unseen
+- 105 The Multiverse: Science or faith?
+- 106 How It All Ends: 3 endings from physics
+- 107 Moon Sighting: Eyes or equations?
+- 108 Miracles: Can science test one?
+- 109 Evil: If God is good, why?
+- 110 Morality: Do we need God to be good?
+- 111 Atheism: As old as belief?
+- 112 The Golden Rule: 3 books, 1 idea
+- 113 Hell: Who drew the map?
+- 114 The Soul: Does it weigh 21 grams?
+- 115 Heretics: Who decides what is true?
+- 116 Holy War: What do the words mean?
+- 117 Forgiveness: What does it do to us?
+- 118 AI: Can a machine have a soul?
+- 119 A Robot Priest: Would you confess?
+- 120 Gene Editing: Playing God?
+- 121 Lab-Grown Meat: Is it kosher or halal?
+- 122 Living Forever: Would we want to?
+- 123 Digital Afterlife: Talking to the dead
+- 124 Mars: The first temple on another world
+- 125 Will Religion Disappear? What the numbers say
+- 126 If Abraham Met Albert: One conversation
+- 127 One Family, Again: What have we learned?

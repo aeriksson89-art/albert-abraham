@@ -2,7 +2,8 @@
 
 Facebook-sidan Albert & Abraham. Allt tittaren ser och hör är på engelska.
 
-1. Hämta main. Nästa avsnitt är de lägsta numren i `avsnitt.md` som inte har `ko/<nr>/video.mp4`. Ta fem.
+1. Hämta main. Nästa avsnitt är de lägsta numren i `avsnitt.md` som inte har `ko/<nr>/video.mp4`. Ta fem. Listan slutar på 127 (ett avsnitt lades till 30 december 2026), så den är klar först när 127 finns, även om det står 126 någon annanstans.
+   Läs också `statistik.md` om den finns: den visar hur publicerade avsnitt har gått och kan ge idéer till krok och upplägg. Dra inga slutsatser av avsnitt med under 100 visningar och ändra inte ordningen i listan på egen hand.
 2. Sök och kontrollera varje påstående mot minst två bra källor. Det som inte går att belägga tas bort. Skriv källorna i meta.json.
 3. Skriv `motor/ep<nr>/script.json` (som ep18): 190-215 ord, 8-9 scener, en fråga som krok, de tre traditionerna, vetenskapen, öppet slut. Filmen måste bli under 88 sekunder, annars tar Facebook inte emot den som Reel. Svåra namn får ljudstavning i "say": {"Namn": "uttal"}.
    Säg vad traditionerna lär ("In Islam...", "Christians believe...") och vad forskningen visar. Ta aldrig ställning, håna ingen och sätt inga påhittade ord i någons mun. Citat: korta och belagda.
