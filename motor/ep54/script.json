@@ -1,0 +1,76 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Oresme": "Oh-rem",
+  "Turin": "Tyoo-rin",
+  "flax": "flacks"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A strip of linen, more than four metres long. On it, the faint image of a crucified man.",
+    "Is this the cloth that wrapped Jesus?"
+   ]
+  },
+  {
+   "key": "france",
+   "lines": [
+    "The Gospels say that he was buried in linen.",
+    "But this cloth is first known from France, in the thirteen fifties."
+   ]
+  },
+  {
+   "key": "doubt",
+   "lines": [
+    "Even then, people argued.",
+    "A scholar of that century, Nicole Oresme, called it a fake."
+   ]
+  },
+  {
+   "key": "carbon",
+   "lines": [
+    "Linen comes from flax. A living plant takes in carbon fourteen.",
+    "When it is cut, that carbon slowly fades. Like a clock."
+   ]
+  },
+  {
+   "key": "labs",
+   "lines": [
+    "In nineteen eighty eight, a small piece was dated.",
+    "Three laboratories took part.",
+    "The result: between twelve sixty and thirteen ninety. The Middle Ages."
+   ]
+  },
+  {
+   "key": "critics",
+   "lines": [
+    "Critics say the piece came from a repair.",
+    "Or that the numbers do not match well enough.",
+    "A textile expert who examined the cloth rejected the repair idea.",
+    "Experts in dating still accept the result. How the image was made is still debated."
+   ]
+  },
+  {
+   "key": "church",
+   "lines": [
+    "The Catholic Church does not say that it is real, or that it is false.",
+    "Pope John Paul the second left that question to the scientists.",
+    "He called the cloth a mirror of the Gospel."
+   ]
+  },
+  {
+   "key": "plain",
+   "lines": [
+    "Jews and Muslims, too, have a tradition of burying their dead in plain cloth.",
+    "Rich or poor, the same."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Can a cloth hold a truth that no test can measure?"
+   ]
+  }
+ ]
+}
