@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Whiston": "Wiss-ton",
+  "Yahuda": "Ya-hoo-da",
+  "Principia": "Prin-kippy-a",
+  "Trinity": "Trinnity",
+  "Maimonides": "My-monni-deez"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "He showed that one force pulls the apple down, and keeps the Moon in orbit.",
+    "But Isaac Newton had a secret."
+   ]
+  },
+  {
+   "key": "words",
+   "lines": [
+    "He wrote millions of words about God, the Bible and prophecy.",
+    "Most of it, he never published."
+   ]
+  },
+  {
+   "key": "trinity",
+   "lines": [
+    "Most Christians believe in one God, in three persons.",
+    "Newton read the old texts, and decided that this was a mistake.",
+    "For him, Jesus was the Son of God, but not God Himself."
+   ]
+  },
+  {
+   "key": "danger",
+   "lines": [
+    "That was dangerous. William Whiston, who took over his post in Cambridge,",
+    "said it openly. He lost his job."
+   ]
+  },
+  {
+   "key": "temple",
+   "lines": [
+    "Newton also read Jewish thinkers, like Maimonides.",
+    "He even drew a plan of the Temple in Jerusalem."
+   ]
+  },
+  {
+   "key": "date",
+   "lines": [
+    "From the Bible he worked out a year. Twenty sixty.",
+    "Not the end of the world, but of an age. It may end later, he wrote."
+   ]
+  },
+  {
+   "key": "one",
+   "lines": [
+    "And his science? His most famous book speaks of God, too.",
+    "The sun, the planets and the comets, he wrote, come from a wise and powerful Being.",
+    "For him, it was all one search."
+   ]
+  },
+  {
+   "key": "sale",
+   "lines": [
+    "In nineteen thirty six, his papers were sold in London.",
+    "A Jewish scholar, Abraham Yahuda, bought many of them.",
+    "Today they are in Jerusalem."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What do you believe, that you have never said out loud?"
+   ]
+  }
+ ]
+}
