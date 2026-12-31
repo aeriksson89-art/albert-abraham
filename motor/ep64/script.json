@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "al-Khwarizmi": "al Kwarrizmi",
+  "Muhammad ibn Musa": "Muhammad ibbun Moosa",
+  "al-jabr": "al jabber",
+  "algorismus": "algo-rizmus",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "There is a man hiding in your phone.",
+    "He lived twelve hundred years ago, and his name became the word algorithm."
+   ]
+  },
+  {
+   "key": "who",
+   "lines": [
+    "Muhammad ibn Musa al-Khwarizmi worked in Baghdad.",
+    "The caliph gathered scholars there, in what is called the House of Wisdom."
+   ]
+  },
+  {
+   "key": "algebra",
+   "lines": [
+    "He wrote a book about solving equations.",
+    "One word in the title was al-jabr.",
+    "It means restoring. We say algebra."
+   ]
+  },
+  {
+   "key": "words",
+   "lines": [
+    "There was no x, and no plus sign.",
+    "He explained it all in words, and drew squares to prove it."
+   ]
+  },
+  {
+   "key": "inherit",
+   "lines": [
+    "Why? For trade, for land, and for lawsuits.",
+    "And for inheritance. The Quran gives fixed shares to a family, and someone had to do the sums."
+   ]
+  },
+  {
+   "key": "jewish",
+   "lines": [
+    "He also wrote about the Jewish calendar.",
+    "It is the oldest detailed account of its rabbinic rules that we still have."
+   ]
+  },
+  {
+   "key": "digits",
+   "lines": [
+    "In another book, he explained numbers from India.",
+    "Nine signs, and a zero. The same idea we count with today."
+   ]
+  },
+  {
+   "key": "latin",
+   "lines": [
+    "Three centuries later, Christian Europe read him in Latin.",
+    "His name became algorismus. First, it meant counting with the new numbers.",
+    "Today, it means the steps a machine follows."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Indian numbers, a Muslim scholar, a Latin book.",
+    "Whose ideas are you using right now, without knowing it?"
+   ]
+  }
+ ]
+}
