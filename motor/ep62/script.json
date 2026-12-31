@@ -1,0 +1,72 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Brno": "Burr-no",
+  "hadith": "ha-deeth"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "He never passed his teacher's exam.",
+    "But in a monastery garden, he found the rules of heredity."
+   ]
+  },
+  {
+   "key": "talmud",
+   "lines": [
+    "People had long seen that things run in families.",
+    "The Talmud says, if two brothers died after circumcision, do not circumcise the third.",
+    "Many doctors now read that as a bleeding disease, passed on by mothers."
+   ]
+  },
+  {
+   "key": "hadith",
+   "lines": [
+    "In a hadith, a man wonders why his child has a different colour.",
+    "The Prophet asks about his camels.",
+    "Perhaps, he says, it comes from an ancestor."
+   ]
+  },
+  {
+   "key": "friar",
+   "lines": [
+    "Gregor Mendel was a farmer's son, and a Catholic friar in Brno."
+   ]
+  },
+  {
+   "key": "peas",
+   "lines": [
+    "For eight years he crossed peas. Nearly thirty thousand plants.",
+    "Yellow or green, round or wrinkled. And he counted."
+   ]
+  },
+  {
+   "key": "ratio",
+   "lines": [
+    "Cross yellow with green, and all the children are yellow.",
+    "But among the grandchildren, green comes back. About one in four."
+   ]
+  },
+  {
+   "key": "silence",
+   "lines": [
+    "In eighteen sixty five, he told the local science society. But very few took notice.",
+    "There is no sign that Darwin ever knew of him."
+   ]
+  },
+  {
+   "key": "found",
+   "lines": [
+    "Mendel became abbot, and died in eighteen eighty four.",
+    "Sixteen years later, three scientists reached the same rules, and the world found his paper."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What are you planting today, that others will see grow?"
+   ]
+  }
+ ]
+}
