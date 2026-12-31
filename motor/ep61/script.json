@@ -1,0 +1,76 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Averroes": "Avverro-eez",
+  "Ibn Rushd": "Ibbun Rooshd",
+  "al-Ghazali": "al Ga-zah-lee",
+  "Aquinas": "Uh-kwine-us"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Can a holy book and human reason both be right?",
+    "A Muslim judge said yes. And one day, his books were burned."
+   ]
+  },
+  {
+   "key": "who",
+   "lines": [
+    "Ibn Rushd was born in Cordoba, in eleven twenty six. Europe called him Averroes.",
+    "He was a judge, and the ruler's doctor."
+   ]
+  },
+  {
+   "key": "aristotle",
+   "lines": [
+    "That ruler found Aristotle hard to follow.",
+    "So Averroes began to explain him, book after book."
+   ]
+  },
+  {
+   "key": "attack",
+   "lines": [
+    "The great Muslim thinker al-Ghazali had warned that the philosophers went against the faith.",
+    "Averroes answered. The Quran itself, he said, calls us to study the world with reason."
+   ]
+  },
+  {
+   "key": "truth",
+   "lines": [
+    "Truth does not oppose truth, he wrote.",
+    "If a verse seems to clash with proof, look for a deeper meaning.",
+    "But that, he warned, is a task for the trained."
+   ]
+  },
+  {
+   "key": "burn",
+   "lines": [
+    "In eleven ninety five, he fell from favour. He was sent away, and books of his were burned.",
+    "He was forgiven, not long before he died."
+   ]
+  },
+  {
+   "key": "europe",
+   "lines": [
+    "But his words travelled. Jewish scholars put them into Hebrew.",
+    "Christians read them in Latin, and called him the Commentator."
+   ]
+  },
+  {
+   "key": "fight",
+   "lines": [
+    "Thomas Aquinas read him, and argued hard against him.",
+    "In Paris, ideas linked to his name were banned.",
+    "Yet Dante gave him a place among the great thinkers."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "When two truths seem to clash, which one do you question first?"
+   ]
+  }
+ ]
+}
