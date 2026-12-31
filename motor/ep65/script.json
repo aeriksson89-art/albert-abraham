@@ -1,0 +1,73 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Blaise Pascal": "Blaise Pascal",
+  "Fermat": "Fair-mah",
+  "al-Ghazali": "al Ga-zah-lee",
+  "Mishnah": "Meeshna"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Should you bet on God?",
+    "One of history's great mathematicians said yes."
+   ]
+  },
+  {
+   "key": "game",
+   "lines": [
+    "Sixteen fifty four. A gambler has a question for Blaise Pascal.",
+    "If a game is broken off, how do you share the money?",
+    "His letters with Pierre de Fermat helped found the science of chance."
+   ]
+  },
+  {
+   "key": "fire",
+   "lines": [
+    "That November, one night, Pascal had a powerful experience of God.",
+    "He wrote it down, and kept it sewn inside his coat until he died."
+   ]
+  },
+  {
+   "key": "wager",
+   "lines": [
+    "Later came his wager. Reason cannot settle whether God exists, he said. But you must bet.",
+    "If you win, you win everything. If you lose, you lose nothing."
+   ]
+  },
+  {
+   "key": "islam",
+   "lines": [
+    "He was not the first. In Islam, al-Ghazali had made a similar argument, more than five centuries earlier."
+   ]
+  },
+  {
+   "key": "jew",
+   "lines": [
+    "In Judaism, the Mishnah says, weigh the cost of a good deed against its reward.",
+    "But there, the question is how you live."
+   ]
+  },
+  {
+   "key": "critics",
+   "lines": [
+    "Critics ask, which God? The same bet could work for many religions.",
+    "And can you believe something, just because it pays?"
+   ]
+  },
+  {
+   "key": "habit",
+   "lines": [
+    "Pascal's advice was to start by living as if you believed.",
+    "He died at thirty nine. The wager was found among his unfinished notes."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Is faith a bet, a gift, or a choice?"
+   ]
+  }
+ ]
+}
