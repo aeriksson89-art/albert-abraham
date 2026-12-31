@@ -327,6 +327,30 @@ def tvaljus():
 def artskida():
     pe=lambda x,c,d:C(x,0,56,c,f'stroke="{d}" stroke-width="6"')+C(x-19,-21,10,'#fff','opacity=".75"')
     return flat(glow(540,1230,330,'#8fd0a8',.7)+'<g transform="translate(540,1200) rotate(-12)">'+P('M-400,0C-270,-140 270,-140 400,0C270,140 -270,140 -400,0Z','#3f8a48','stroke="#235a30" stroke-width="12"')+P('M-346,0C-230,-92 230,-92 346,0C230,92 -230,92 -346,0Z','#8fce84')+''.join(pe(-228+i*114,*(('#f0cf4a','#a87f1c') if c else ('#5fae58','#2f6e38'))) for i,c in enumerate([1,1,0,1,1]))+L('M400,0Q450,-14 474,-70','#3f8a48',20)+'</g>'+''.join(L(f'M{x},1500V{1500-h}','#4f9a5c',9)+''.join(f'<ellipse cx="{x+q*26}" cy="{1480-i*36}" rx="26" ry="12" fill="#5fae68" transform="rotate({-q*28} {x+q*26} {1480-i*36})"/>' for i in range(2) for q in (-1,1))+C(x,1500-h,17,c) for x,h,c in [(200,110,IVORY),(330,96,'#d9a0e8'),(540,100,IVORY),(750,110,'#d9a0e8'),(880,96,IVORY)]))
+def polyeder(k,x,y,R,a,b,c,w):
+    f=(1+5**.5)/2;S=(-1,1)
+    V={'ico':[q for u in S for v in S for q in ((0,u,v*f),(u,v*f,0),(v*f,0,u))],'dod':[(u,v,q) for u in S for v in S for q in S]+[q for u in S for v in S for q in ((0,u/f,v*f),(u/f,v*f,0),(v*f,0,u/f))]}[k]
+    V=[tuple(z/math.hypot(*q) for z in q) for q in V];m=min(math.dist(p,q) for p in V for q in V if p!=q);T=[]
+    for X,Y,Z in V:
+        x1=X*math.cos(a)+Z*math.sin(a);z1=-X*math.sin(a)+Z*math.cos(a);T.append((x+R*x1,y+R*(Y*math.cos(b)-z1*math.sin(b)),Y*math.sin(b)+z1*math.cos(b)))
+    return ''.join(L(f'M{p[0]:.0f},{p[1]:.0f}L{q[0]:.0f},{q[1]:.0f}',c,w,f'opacity="{.45+.55*(p[2]+q[2]>0):.2f}"') for i,p in enumerate(T) for j,q in enumerate(T) if i<j and math.dist(V[i],V[j])<m*1.05)+''.join(C(f'{p[0]:.0f}',f'{p[1]:.0f}',w*1.4,IVORY) for p in T)
+def mynt(x,y,r,s,k=1):return f'<g transform="translate({x},{y}) scale({k},1)">'+C(0,r*.06,r,'#8a5421')+C(0,0,r*.97,'url(#gold)')+C(0,0,r*.78,'none',f'stroke="#8a5421" stroke-width="{r*.05:.0f}"')+f'<text x="0" y="{r*.38:.0f}" text-anchor="middle" font-family="S" font-size="{r*1.1:.0f}" fill="#5a3617">{s}</text></g>'
+def soliden():
+    return space(glow(540,1250,250,'#ffb95a',.45)+f'<ellipse cx="540" cy="1250" rx="420" ry="110" fill="none" stroke="{BLUE}" stroke-width="5" opacity=".7" transform="rotate(-14 540 1250)"/>'+C(948,1150,20,'#e0704a')+polyeder('dod',540,1250,235,.5,.5,GOLD,9)+polyeder('ico',540,1250,110,.3,.4,BLUE,6)+C(540,1250,26,'#fff3d0'))
+def algoritm():
+    rad=''.join(f'<text x="{x}" y="{y}" text-anchor="middle" font-family="S" font-size="74" fill="{BLUE}" opacity=".5">{n}</text>' for n,(x,y) in enumerate([(215,1110),(300,1290),(190,1440),(130,1240),(865,1120),(790,1290),(890,1440),(950,1260),(300,1440),(790,1450)]))
+    return space(rad+R(385,1000,310,520,'#1a2142',46,f'stroke="#a9b5d0" stroke-width="10"')+R(408,1026,264,468,'#0a1233',28)+R(500,1040,80,16,'#a9b5d0',8)+glow(540,1260,110,'#ffb95a',.55)+'<text x="540" y="1335" text-anchor="middle" font-family="S" font-size="250" fill="url(#gold)">x</text>'+''.join(R(438+i*36,1420,24,14,BLUE,5,f'opacity="{.4+(i%3)*.25:.2f}"') for i in range(6)))
+def insats():return flat(''.join(L(f'M{540+290*math.cos(a):.0f},{1230+260*math.sin(a):.0f}L{540+365*math.cos(a):.0f},{1230+325*math.sin(a):.0f}','#ffe2a0',7,'opacity=".6"') for a in [i*math.pi/9 for i in range(18)])+mynt(540,1230,225,'?')+die(215,1420,62,5,3,1)+die(875,1420,62,2,6,3))
+def astrolab():
+    x,y=540,1270;o=C(x,y-292,27,'none',f'stroke="{GOLD}" stroke-width="10"')+P(f'M{x-76},{y-205}C{x-56},{y-258} {x-28},{y-246} {x},{y-272}C{x+28},{y-246} {x+56},{y-258} {x+76},{y-205}Z','url(#gold)')+C(x,y,226,'#8a5421')+C(x,y,219,'url(#gold)')+C(x,y,184,'#3d2b1a')
+    o+=''.join(L(f'M{x+214*math.cos(a):.0f},{y+214*math.sin(a):.0f}L{x+(196 if i%5 else 190)*math.cos(a):.0f},{y+(196 if i%5 else 190)*math.sin(a):.0f}','#5a3617',3) for i,a in enumerate([i*math.pi/30 for i in range(60)]))
+    r=C(0,0,176,'none','stroke="#f0c66e" stroke-width="11"')+C(0,-58,112,'none','stroke="#f0c66e" stroke-width="12"')+L('M-176,0H176M0,-176V176','#f0c66e',7)
+    for i in range(11):
+        a=i*.571+.3;q=[152,112,140,84,130][i%5];X,Y=math.cos(a)*q,math.sin(a)*q;r+=L(f'M{X*.7:.0f},{Y*.7:.0f}Q{X*.8-Y*.2:.0f},{Y*.8+X*.2:.0f} {X:.0f},{Y:.0f}','#f0c66e',6)+C(f'{X:.0f}',f'{Y:.0f}',7,IVORY)
+    return flat(o+f'<g transform="translate({x},{y}) rotate(24)">{r}</g><g transform="translate({x},{y}) rotate(-35)">'+R(-202,-9,404,18,'#fbe3a6',7,'stroke="#8a5421" stroke-width="3"')+'</g>'+C(x,y,15,'#fff3d0')+''.join(spark(a,b,q) for a,b,q in [(205,1120,30),(880,1090,36),(250,1400,22),(850,1370,24)]))
+def krafter():
+    v=lambda j,c:L('M'+'L'.join(f'{q},{1250+j*150*max(0,min(1,(560-q)/420))**1.3+math.sin(q/34+(1.6 if j>0 else 0)*max(0,(560-q)/420))*36:.0f}' for q in range(40,562,8)),c,13)
+    return space(glow(560,1250,150,'#fff3d0',.7)+v(-1,GOLD)+v(1,BLUE)+L('M'+'L'.join(f'{q},{1250+math.sin(q/34)*36:.0f}' for q in range(560,1044,8)),IVORY,20)+C(560,1236,60,'#fff3d0','filter="url(#b8)"')+C(560,1236,34,'#ffffff'))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -363,6 +387,9 @@ AVSNITT={
  'E58':('Genetic|Adam','The father of us all?',genadam,ALL),'E59':('Maimonides','Doctor, rabbi, philosopher',labyrint,ALL),
  'E60':('Avicenna','The book that taught medicine',kanon,ALL),'E61':('Averroes','Can faith and reason agree?',tvaljus,ALL),
  'E62':('Mendel','The monk who found genetics',artskida,ALL),
+ 'E63':('Kepler','Reading God’s geometry',soliden,ALL),'E64':('Al-Khwarizmi','The man behind the algorithm',algoritm,ALL),
+ 'E65':('Pascal','Should you bet on God?',insats,ALL),'E66':('Al-Ijliyya','The astrolabe maker',astrolab,ALL),
+ 'E67':('Abdus|Salam','Faith and a Nobel Prize',krafter,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),

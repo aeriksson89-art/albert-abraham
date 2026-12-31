@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Kepler": "Kepler",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Can you study geometry, and call it worship?",
+    "Johannes Kepler did."
+   ]
+  },
+  {
+   "key": "plan",
+   "lines": [
+    "As a young man, he wanted to serve the Lutheran church.",
+    "But he was offered a job as a mathematics teacher instead."
+   ]
+  },
+  {
+   "key": "solids",
+   "lines": [
+    "One day in class, an idea struck him.",
+    "People knew six planets, with five gaps between them.",
+    "And there are exactly five perfect solids. This, he thought, was God's plan."
+   ]
+  },
+  {
+   "key": "letter",
+   "lines": [
+    "I wanted to become a theologian, he wrote to his old teacher.",
+    "Now, through my effort, God is being celebrated in astronomy."
+   ]
+  },
+  {
+   "key": "mars",
+   "lines": [
+    "The plan was beautiful. But it did not fit the sky.",
+    "So he studied Mars, with the best measurements of his time.",
+    "His circle missed by a quarter of the Moon's width."
+   ]
+  },
+  {
+   "key": "ellipse",
+   "lines": [
+    "He could have ignored it. Instead, he gave up the circle.",
+    "Mars moves in an ellipse, with the Sun at one focus."
+   ]
+  },
+  {
+   "key": "trial",
+   "lines": [
+    "Life was hard. His own church refused him communion, over doctrine.",
+    "And his mother was tried as a witch. He helped defend her, and she went free."
+   ]
+  },
+  {
+   "key": "three",
+   "lines": [
+    "In the Psalms, read by Jews and Christians, the heavens declare the glory of God.",
+    "In the Quran, everything is created in due measure.",
+    "Science can test the measure. Not who, if anyone, set it."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "The universe is full of patterns. What do you read in them?"
+   ]
+  }
+ ]
+}
