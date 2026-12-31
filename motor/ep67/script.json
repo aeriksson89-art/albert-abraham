@@ -1,0 +1,78 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Abdus Salam": "Abdooss Salaam",
+  "Salam": "Salaam",
+  "Quran": "Kor-ahn",
+  "Ahmadis": "Aamadeez",
+  "Ahmadi": "Aamadee",
+  "CERN": "Sern"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A physicist stands up at the Nobel banquet, and quotes the Quran.",
+    "His name was Abdus Salam."
+   ]
+  },
+  {
+   "key": "town",
+   "lines": [
+    "He was born in nineteen twenty six, in a small town in what is now Pakistan.",
+    "A scholarship took him to Cambridge."
+   ]
+  },
+  {
+   "key": "forces",
+   "lines": [
+    "Nature has several forces. One carries light and electricity.",
+    "Another, the weak force, helps the Sun to burn."
+   ]
+  },
+  {
+   "key": "unify",
+   "lines": [
+    "Salam, Sheldon Glashow and Steven Weinberg found that the two are really one.",
+    "In nineteen eighty three, CERN found the particles the theory needed."
+   ]
+  },
+  {
+   "key": "trio",
+   "lines": [
+    "They shared the prize. Salam was a devout Muslim.",
+    "Weinberg came from a Jewish family, and was a sharp critic of religion.",
+    "Same equations."
+   ]
+  },
+  {
+   "key": "verse",
+   "lines": [
+    "The verse he chose says, look again. Do you see any flaw?",
+    "The deeper we search, he said, the more we wonder."
+   ]
+  },
+  {
+   "key": "law",
+   "lines": [
+    "But Salam was an Ahmadi.",
+    "Ahmadis see themselves as Muslims. Many other Muslims do not.",
+    "In nineteen seventy four, Pakistan's parliament declared them non-Muslim.",
+    "On his gravestone, the word Muslim was later covered."
+   ]
+  },
+  {
+   "key": "centre",
+   "lines": [
+    "In Italy, he had built a centre for scientists from poorer countries.",
+    "His prize money went to help them too."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "When you look deeper, what does your wonder tell you?"
+   ]
+  }
+ ]
+}
