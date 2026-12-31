@@ -1,0 +1,72 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Aquinas": "Uh-kwine-us",
+  "Maimonides": "My-monni-deez"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A refugee. A doctor. A rabbi.",
+    "Moses Maimonides asked if a person of faith can also think like a philosopher."
+   ]
+  },
+  {
+   "key": "exile",
+   "lines": [
+    "He was born in Cordoba, in Muslim Spain, around eleven thirty eight.",
+    "Then new rulers gave Jews and Christians a hard choice. Convert, leave, or die.",
+    "His family left."
+   ]
+  },
+  {
+   "key": "loss",
+   "lines": [
+    "They settled in Egypt. There, his brother David, a merchant, drowned at sea.",
+    "For about a year, Maimonides was crushed by grief."
+   ]
+  },
+  {
+   "key": "doctor",
+   "lines": [
+    "He became a doctor at the sultan's court.",
+    "In a letter he describes his day. First the palace.",
+    "Then a house full of patients, Jews and non-Jews, until he could hardly speak."
+   ]
+  },
+  {
+   "key": "law",
+   "lines": [
+    "Still, he wrote. He put the whole of Jewish law in order, in one great work."
+   ]
+  },
+  {
+   "key": "guide",
+   "lines": [
+    "And he wrote for people torn between faith and philosophy.",
+    "The Guide for the Perplexed."
+   ]
+  },
+  {
+   "key": "god",
+   "lines": [
+    "When the Bible speaks of God's face, he said, it is an image. God has no body.",
+    "We can say what God is not. What God is, lies beyond our words."
+   ]
+  },
+  {
+   "key": "bridge",
+   "lines": [
+    "He learned from Muslim thinkers.",
+    "And the great Christian teacher, Thomas Aquinas, quoted him as Rabbi Moses."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Is it a weakness to be perplexed? Or is that where wisdom begins?"
+   ]
+  }
+ ]
+}
