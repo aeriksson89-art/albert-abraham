@@ -1,0 +1,79 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Avicenna": "Avvi-senna",
+  "Ibn Sina": "Ibbun Seena",
+  "Bukhara": "Bookara",
+  "Toledo": "Toh-lay-doh",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "For centuries, doctors in Europe learned from one book.",
+    "It was written by a Muslim from Central Asia."
+   ]
+  },
+  {
+   "key": "boy",
+   "lines": [
+    "Ibn Sina was born near Bukhara, around nine eighty. Europe called him Avicenna.",
+    "By his own account, he knew the Quran by heart at ten."
+   ]
+  },
+  {
+   "key": "forty",
+   "lines": [
+    "Then one book defeated him. Aristotle's Metaphysics. He read it forty times.",
+    "At last he bought a small book by al-Farabi, and it all made sense."
+   ]
+  },
+  {
+   "key": "pray",
+   "lines": [
+    "When he was stuck, he went to the mosque to pray."
+   ]
+  },
+  {
+   "key": "canon",
+   "lines": [
+    "As a doctor, he gathered what he knew in five books. The Canon of Medicine."
+   ]
+  },
+  {
+   "key": "test",
+   "lines": [
+    "How do you test a medicine? Try it on one illness at a time, he wrote.",
+    "Start with a weak dose. See if it works every time.",
+    "And test it on people. What works on a horse may not work on us."
+   ]
+  },
+  {
+   "key": "wrong",
+   "lines": [
+    "Not all of it was right. Like Galen before him, he thought health was a balance of four fluids."
+   ]
+  },
+  {
+   "key": "bridge",
+   "lines": [
+    "In Toledo, the book was put into Latin. In Rome, into Hebrew.",
+    "So Muslims, Christians and Jews learned from the same pages."
+   ]
+  },
+  {
+   "key": "float",
+   "lines": [
+    "He also imagined a person floating in the dark, seeing nothing, feeling nothing.",
+    "He would still know that he exists, said Avicenna. For him, that pointed to the soul."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What would be left of you, in the dark?"
+   ]
+  }
+ ]
+}
