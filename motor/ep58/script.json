@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Every man alive today can trace his father's line back to one man.",
+    "Scientists nicknamed him Adam. Is he the Adam of scripture?"
+   ]
+  },
+  {
+   "key": "books",
+   "lines": [
+    "In Genesis, God forms Adam from the earth.",
+    "In Islam, he is made from clay, and is the first prophet.",
+    "For Christians, Jesus is the new Adam, who makes things right."
+   ]
+  },
+  {
+   "key": "trail",
+   "lines": [
+    "Science follows a smaller trail. The Y chromosome.",
+    "It passes from father to son, almost unchanged."
+   ]
+  },
+  {
+   "key": "perry",
+   "lines": [
+    "In twenty thirteen, the DNA of one African American man surprised the experts.",
+    "His Y chromosome fitted nowhere on the family tree.",
+    "The closest matches came from Cameroon."
+   ]
+  },
+  {
+   "key": "root",
+   "lines": [
+    "So the tree needed a deeper root.",
+    "That study put genetic Adam more than three hundred thousand years ago.",
+    "Others say two hundred and fifty thousand, or less."
+   ]
+  },
+  {
+   "key": "alone",
+   "lines": [
+    "But he was not the first man, and not the only one.",
+    "Many other men lived in his time.",
+    "When a man has no sons, his Y line ends."
+   ]
+  },
+  {
+   "key": "title",
+   "lines": [
+    "And the title can move.",
+    "Find a new branch, or lose an old one, and Adam becomes someone else."
+   ]
+  },
+  {
+   "key": "peace",
+   "lines": [
+    "The rabbis asked a different question. Why did God begin with one person?",
+    "For the sake of peace, they said.",
+    "So that no one can say, my father was greater than yours."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "If we are one family, who is a stranger?"
+   ]
+  }
+ ]
+}
