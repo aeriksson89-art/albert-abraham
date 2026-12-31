@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "al-Ijliyya": "al Ij-lee-ya",
+  "Mariam": "Marryum",
+  "al-Ijli": "al Ij-lee",
+  "Sayf al-Dawla": "Sife ad-Dow-la",
+  "Aleppo": "Aleppo",
+  "Verona": "Verona"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A thousand years ago, a woman worked with the smartest device of her time.",
+    "We do not even know her first name."
+   ]
+  },
+  {
+   "key": "device",
+   "lines": [
+    "The astrolabe was a map of the sky, made of brass.",
+    "Measure the height of a star, turn the disc, and you could tell the time, by day or by night."
+   ]
+  },
+  {
+   "key": "line",
+   "lines": [
+    "Our source is a book catalogue from Baghdad, from the late tenth century.",
+    "In a list of astrolabe makers, it names al-Ijli. And then, his daughter."
+   ]
+  },
+  {
+   "key": "court",
+   "lines": [
+    "She was the pupil of a master.",
+    "And she was with Sayf al-Dawla, the ruler of Aleppo.",
+    "That is all it says."
+   ]
+  },
+  {
+   "key": "name",
+   "lines": [
+    "Today, she is often called Mariam.",
+    "But no known old source gives that name. And none of her work has been found."
+   ]
+  },
+  {
+   "key": "islam",
+   "lines": [
+    "For Muslims, the astrolabe could show the times of prayer, and the direction of Mecca."
+   ]
+  },
+  {
+   "key": "others",
+   "lines": [
+    "Jewish scholars wrote about it in Hebrew. One astrolabe in Verona carries both Arabic and Hebrew.",
+    "And in England, the poet Chaucer explained it to a ten year old boy."
+   ]
+  },
+  {
+   "key": "rock",
+   "lines": [
+    "In nineteen ninety, an asteroid was discovered.",
+    "It now carries her family name. Al-Ijliyya."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "One line in one book. How many others were never written down?"
+   ]
+  }
+ ]
+}
