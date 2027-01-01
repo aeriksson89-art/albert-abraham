@@ -1,0 +1,81 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "pareidolia": "parry-doh-lia",
+  "Pareidolia": "Parry-doh-lia",
+  "Torah": "Tor-ah",
+  "rhesus": "ree-sus"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Look at this house. Is it looking back at you?",
+    "It has two windows, and a door. That is all."
+   ]
+  },
+  {
+   "key": "name",
+   "lines": [
+    "It is called pareidolia.",
+    "We see faces in clouds, in sockets, and in burnt toast."
+   ]
+  },
+  {
+   "key": "fast",
+   "lines": [
+    "In one study, objects that looked like faces woke the brain's face area, in about a sixth of a second.",
+    "Ordinary objects did not."
+   ]
+  },
+  {
+   "key": "monkey",
+   "lines": [
+    "Monkeys seem to do it too.",
+    "Five of them looked longer at objects with a face in them, than at similar things without."
+   ]
+  },
+  {
+   "key": "mars",
+   "lines": [
+    "In nineteen seventy six, a spacecraft photographed a face on Mars.",
+    "Sharper pictures came later. It was a hill, in slanting light."
+   ]
+  },
+  {
+   "key": "toast",
+   "lines": [
+    "In two thousand and four, an old cheese sandwich sold for twenty eight thousand dollars.",
+    "The seller saw the Virgin Mary in it."
+   ]
+  },
+  {
+   "key": "belief",
+   "lines": [
+    "In a small Finnish study, believers saw more faces than sceptics.",
+    "But they also saw them where there were none."
+   ]
+  },
+  {
+   "key": "trad",
+   "lines": [
+    "In the Torah, God tells Moses, you cannot see my face.",
+    "Paul hopes to see, one day, face to face.",
+    "The Quran says, wherever you turn, there is the face of God."
+   ]
+  },
+  {
+   "key": "mean",
+   "lines": [
+    "A sign, or just the brain at work? People see it differently."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Where did you last see a face, that was not there?"
+   ]
+  }
+ ]
+}
