@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Chalmers": "Chahl-mers",
+  "Christof Koch": "Kristoff Kock"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "You taste coffee. You see red. You feel pain.",
+    "Why does it feel like anything at all?"
+   ]
+  },
+  {
+   "key": "hard",
+   "lines": [
+    "In nineteen ninety five, philosopher David Chalmers called it the hard problem.",
+    "Science can study how the brain sees, and remembers.",
+    "But why is there someone in there, who feels it?"
+   ]
+  },
+  {
+   "key": "bet",
+   "lines": [
+    "In nineteen ninety eight, brain scientist Christof Koch made a bet with him.",
+    "Within twenty five years, we would find a clear pattern in the brain.",
+    "In twenty twenty three, he lost. He paid in wine."
+   ]
+  },
+  {
+   "key": "test",
+   "lines": [
+    "In twenty twenty five, two leading theories faced the same test, with two hundred and fifty six people.",
+    "Neither passed it all."
+   ]
+  },
+  {
+   "key": "patient",
+   "lines": [
+    "Some patients cannot move or speak.",
+    "But asked to imagine things, like playing tennis,",
+    "one in four showed it in their brain."
+   ]
+  },
+  {
+   "key": "views",
+   "lines": [
+    "Some say the mind is simply what the brain does.",
+    "Others say there is something more."
+   ]
+  },
+  {
+   "key": "soul",
+   "lines": [
+    "A Jewish morning prayer says, the soul you placed within me is pure.",
+    "The Catholic Church teaches that God creates every soul."
+   ]
+  },
+  {
+   "key": "ruh",
+   "lines": [
+    "In the Quran, people ask about the spirit.",
+    "The answer is that humans have been given only a little knowledge."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Who is looking out through your eyes?"
+   ]
+  }
+ ]
+}
