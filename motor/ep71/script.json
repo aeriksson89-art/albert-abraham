@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Talmud": "Tahl-mood",
+  "hadith": "ha-deeth"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Every night, for about two hours, you see things that are not there.",
+    "Is someone sending you a message?"
+   ]
+  },
+  {
+   "key": "joseph",
+   "lines": [
+    "In the Bible and the Quran, Joseph dreams that the sun, the moon and eleven stars bow down to him.",
+    "Later, he explains a king's dream, and helps Egypt survive a famine."
+   ]
+  },
+  {
+   "key": "talmud",
+   "lines": [
+    "The Talmud calls a dream one sixtieth of prophecy.",
+    "And a dream left unexplained, is like a letter left unread."
+   ]
+  },
+  {
+   "key": "matthew",
+   "lines": [
+    "In the Gospel of Matthew, a dream warns a family to flee by night."
+   ]
+  },
+  {
+   "key": "three",
+   "lines": [
+    "A hadith in Islam sorts dreams into three kinds.",
+    "Good news from God. Distress from Satan.",
+    "And the thoughts of your own mind."
+   ]
+  },
+  {
+   "key": "tetris",
+   "lines": [
+    "Then scientists let people play Tetris for three days.",
+    "As they fell asleep, many saw falling blocks.",
+    "Even patients with amnesia, who could not remember playing."
+   ]
+  },
+  {
+   "key": "maze",
+   "lines": [
+    "In another study, people learned a maze, and took a nap.",
+    "The few who dreamed about it improved far more.",
+    "Perhaps the sleeping brain was still at work on it."
+   ]
+  },
+  {
+   "key": "why",
+   "lines": [
+    "But why do we dream at all?",
+    "Memory? Emotions? Or just noise? Researchers still do not agree."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What dream have you never been able to forget?"
+   ]
+  }
+ ]
+}
