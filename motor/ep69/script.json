@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Qafzeh": "Kaff-zeh",
+  "midrash": "mid-rahsh"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "In twenty eighteen, an orca lost her calf.",
+    "She carried its body for seventeen days.",
+    "Years later, she lost another, and did it again."
+   ]
+  },
+  {
+   "key": "calves",
+   "lines": [
+    "In India, five elephant calves were found in ditches, covered with earth.",
+    "Researchers think the herds buried them. Other experts are not convinced."
+   ]
+  },
+  {
+   "key": "skulls",
+   "lines": [
+    "In one experiment, elephants touched and smelled an elephant skull more,",
+    "than the skull of a buffalo or a rhino."
+   ]
+  },
+  {
+   "key": "crows",
+   "lines": [
+    "Crows gather noisily around their dead.",
+    "But tests suggest that they are learning about danger."
+   ]
+  },
+  {
+   "key": "grave",
+   "lines": [
+    "Our own oldest known graves go back around a hundred thousand years.",
+    "In Qafzeh cave, in Israel, a child of about twelve was buried with deer antlers on the chest."
+   ]
+  },
+  {
+   "key": "raven",
+   "lines": [
+    "In the Quran, God sends a raven. It scratches the ground,",
+    "and shows Adam's son how to bury his brother.",
+    "In a Jewish midrash, it is two birds."
+   ]
+  },
+  {
+   "key": "cave",
+   "lines": [
+    "In Genesis, Abraham buys a cave to bury Sarah.",
+    "In Judaism, Christianity and Islam, burial came to carry a hope, that the dead will rise."
+   ]
+  },
+  {
+   "key": "limit",
+   "lines": [
+    "So do animals grieve? Many scientists think some do. But they are careful.",
+    "We can see what an animal does. We cannot ask what it feels."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What do we do for the dead, and what do we do for ourselves?"
+   ]
+  }
+ ]
+}
