@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Augustine": "Aw-gus-tin"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Look up at a sky full of stars.",
+    "Why does it make you feel so small? And why can that feel good?"
+   ]
+  },
+  {
+   "key": "draw",
+   "lines": [
+    "In one study, tourists in California drew themselves.",
+    "Those at a great view in Yosemite drew themselves smaller, than those at a busy harbour."
+   ]
+  },
+  {
+   "key": "trees",
+   "lines": [
+    "In another, students looked up at tall trees for one minute. Others looked at a building.",
+    "Then someone dropped a box of pens.",
+    "The tree group picked up slightly more."
+   ]
+  },
+  {
+   "key": "brain",
+   "lines": [
+    "In a brain scanner, thirty two people watched mountains and waterfalls.",
+    "Areas linked to thinking about yourself became less active."
+   ]
+  },
+  {
+   "key": "review",
+   "lines": [
+    "These are small studies.",
+    "But a review of more than two hundred points the same way. Awe can make us kinder."
+   ]
+  },
+  {
+   "key": "psalm",
+   "lines": [
+    "In the Psalms, shared by Jews and Christians, someone looks up at the moon and stars,",
+    "and asks, what is man, that thou art mindful of him?"
+   ]
+  },
+  {
+   "key": "aug",
+   "lines": [
+    "The Christian bishop Augustine saw people marvel at mountains and stars,",
+    "and forget to wonder at themselves."
+   ]
+  },
+  {
+   "key": "quran",
+   "lines": [
+    "The Quran says there are signs in the heavens, and in night and day, for people who reflect."
+   ]
+  },
+  {
+   "key": "same",
+   "lines": [
+    "For a believer, awe can become worship. Without faith, it is still wonder."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "When did you last feel small, in a good way?"
+   ]
+  }
+ ]
+}
