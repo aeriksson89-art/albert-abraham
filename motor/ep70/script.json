@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "barzakh": "bar-zack",
+  "Talmud": "Tahl-mood"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Their hearts had stopped. Doctors brought them back.",
+    "And some of them came back with a story."
+   ]
+  },
+  {
+   "key": "dutch",
+   "lines": [
+    "A Dutch study asked three hundred and forty four survivors.",
+    "Eighteen percent remembered something."
+   ]
+  },
+  {
+   "key": "seen",
+   "lines": [
+    "People speak of peace. A tunnel. A bright light. Meeting someone.",
+    "Much of it sounds alike. But we explain it through our own culture and faith."
+   ]
+  },
+  {
+   "key": "brain",
+   "lines": [
+    "In twenty twenty three, researchers reported on four dying patients.",
+    "In two of them, brain activity surged near the end.",
+    "What they experienced, no one can know."
+   ]
+  },
+  {
+   "key": "test",
+   "lines": [
+    "Do people really leave the body?",
+    "One team showed pictures above patients during resuscitation.",
+    "Twenty eight survivors were interviewed. None had seen the picture."
+   ]
+  },
+  {
+   "key": "talmud",
+   "lines": [
+    "In the Talmud, a rabbi's son falls gravely ill, and returns.",
+    "He says he saw an upside-down world. The high were low, and the low were high."
+   ]
+  },
+  {
+   "key": "two",
+   "lines": [
+    "In the New Testament, Paul writes of a man caught up to heaven.",
+    "In the body or out of it, he does not know.",
+    "The Quran speaks of barzakh, a barrier between death and resurrection."
+   ]
+  },
+  {
+   "key": "limit",
+   "lines": [
+    "These patients came close to death, and returned.",
+    "What they saw is real to them. What it proves is still an open question."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "If it happened to you, what would you believe?"
+   ]
+  }
+ ]
+}
