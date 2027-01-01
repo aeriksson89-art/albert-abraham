@@ -371,6 +371,23 @@ def vordnad():
     for i in range(520):
         r=24+i*.72;a=(i%3)*2.094+math.log(r)*2.3+random.uniform(-.45,.45);o+=C(round(540+math.cos(a)*r,1),round(1190+math.sin(a)*r*.5,1),5 if i%9==0 else 2.8,[IVORY,GOLD,BLUE][i%3],f'opacity="{.95-r/560:.2f}"')
     return space(o+glow(540,1190,80,'#fff3d0',.9)+P('M0,1530C300,1420 780,1420 1080,1530V1920H0Z','#0c1230')+C(540,1388,15,IVORY)+P('M515,1462V1432C515,1400 565,1400 565,1432V1462Z',IVORY))
+def korsang():
+    N=lambda x,y,z,c:f'<g transform="translate({x},{y}) scale({z})">'+L('M0,0V-110C30,-96 52,-80 44,-46',c,10)+f'<ellipse cx="-18" cy="4" rx="24" ry="17" fill="{c}" transform="rotate(-20 -18 4)"/></g>'
+    Y=lambda x:1185+math.sin(x/170)*34
+    o=''.join(L('M'+'L'.join(f'{x},{Y(x)+l*30:.0f}' for x in range(-40,1130,20)),IVORY,4,'opacity=".5"') for l in range(-2,3))
+    o+=''.join(N(x,round(Y(x)+d),1.25,c) for x,d,c in [(150,0,GOLD),(300,-30,IVORY),(450,30,BLUE),(600,-15,GOLD),(750,15,IVORY),(900,-40,BLUE)])
+    return flat(o+''.join(C(x,1350,42,c)+P(f'M{x-66},1510V1470C{x-66},1385 {x+66},1385 {x+66},1470V1510Z',c) for x,c in [(240,GOLD),(390,IVORY),(540,BLUE),(690,'#d98a7a'),(840,'#7fd0a0')]))
+def vagskal():
+    v=''.join(L(d,c,w,e) for d,c,w,e in [('M540,1560V1330','#c9b27a',88,''),('M540,1340C540,1200 320,1230 230,1060','#c9b27a',66,''),('M540,1340C540,1200 760,1230 850,1060','#c9b27a',66,''),('M540,1560V1330C540,1200 320,1230 230,1060M540,1330C540,1200 760,1230 850,1060','#7a5a2c',6,'stroke-dasharray="26 26"')])
+    return flat(glow(230,1040,120,'#ffb95a',.6)+glow(850,1040,120,'#7fa8e6',.7)+v+''.join(C(x,1040,62,c,'stroke="#0B1330" stroke-width="6"')+f'<text x="{x}" y="1066" text-anchor="middle" font-family="S" font-size="80" fill="#0B1330">?</text>' for x,c in [(230,GOLD),(850,BLUE)])+C(540,1392,30,IVORY)+P('M492,1510V1470C492,1412 588,1412 588,1470V1510Z',IVORY))
+def medvetande():
+    return space(glow(540,1230,260,'#ffb95a',.55)+''.join(f'<circle cx="540" cy="1265" r="{r}" fill="none" stroke="{c}" stroke-width="5" opacity="{o}"/>' for r,c,o in [(262,GOLD,.7),(294,IVORY,.45),(326,BLUE,.35)])+P('M400,1460V1200C400,1010 680,1010 680,1200V1460Z','url(#door)','stroke="#8a5421" stroke-width="18"')+C(540,1278,40,'#5a3617')+P('M474,1452V1400C474,1306 606,1306 606,1400V1452Z','#5a3617')+''.join(spark(x,y,r) for x,y,r in [(200,1080,26),(880,1070,32),(170,1400,20),(905,1400,22)]))
+def placebo():
+    k='transform="translate(540,1240) rotate(-20)"'
+    return flat(f'<g {k}>'+P('M-90,-110H-270A110,110 0 0 0 -270,110H-90Z','#d9705e','stroke="#7a3026" stroke-width="8"')+L('M-270,-66H-130','#ffffff',18,'opacity=".5"')+P('M90,-110H270A110,110 0 0 1 270,110H90Z',IVORY,'stroke="#a99f88" stroke-width="8"')+'</g>'+glow(540,1240,90,'#ffe2a0',.9)+P('M540,1300C430,1215 470,1150 540,1195C610,1150 650,1215 540,1300Z','#e88a78')+''.join(spark(x,y,r,'#fff3d0') for x,y,r in [(520,1090,24),(590,1040,18),(480,1010,14)]))
+def husansikte():
+    w=lambda x:R(x,1190,120,104,'#ffd98c',8,'stroke="#5a3617" stroke-width="12"')+L(f'M{x+60},1190V1294M{x},1242H{x+120}','#5a3617',8)
+    return flat(glow(540,1240,200)+R(690,1000,64,170,'#6a4f5a',4)+R(330,1130,420,350,'#c98a5a',4,'stroke="#5a3617" stroke-width="10"')+P('M270,1140L540,950L810,1140Z','#7a3f34','stroke="#4a221c" stroke-width="10"')+w(380)+w(580)+P('M490,1480V1395C490,1330 590,1330 590,1395V1480Z','#5a2f1c','stroke="#3a1c10" stroke-width="8"')+C(570,1420,7,GOLD)+''.join(C(x,y,r,'#dfe5f4','opacity=".85"') for x,y,r in [(170,1080,36),(215,1055,46),(265,1080,36),(850,1040,30),(892,1018,40),(936,1040,30)]))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -413,6 +430,9 @@ AVSNITT={
  'E68':('Why Do We|Believe?','The psychology of faith',someone,ALL),'E69':('Do Animals|Mourn?','The roots of ritual',elefant,ALL),
  'E70':('Near-Death','What do people see?',tunnel,ALL),'E71':('Dreams','Messages or memory?',drom,ALL),
  'E72':('Awe','What the stars do to your brain',vordnad,ALL),
+ 'E73':('Singing|Together','Why it bonds us',korsang,ALL),'E74':('Free Will','Are you choosing this?',vagskal,ALL),
+ 'E75':('Conscious-|ness','The hard problem',medvetande,ALL),'E76':('Placebo','When belief changes the body',placebo,ALL),
+ 'E77':('Pareidolia','Faces in the clouds',husansikte,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),

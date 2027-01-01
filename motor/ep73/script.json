@@ -1,0 +1,81 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Levites": "Lee-vites",
+  "Sufis": "Soo-fees"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Why does singing with strangers feel so good?",
+    "And can it really bring us closer?"
+   ]
+  },
+  {
+   "key": "klass",
+   "lines": [
+    "In one study, adults joined new classes for seven months.",
+    "Some of them sang. Others did crafts, or creative writing."
+   ]
+  },
+  {
+   "key": "ice",
+   "lines": [
+    "After one month, the singers felt much closer to each other.",
+    "By the end, the others had caught up.",
+    "The researchers called it the ice-breaker effect."
+   ]
+  },
+  {
+   "key": "choir",
+   "lines": [
+    "Another team followed a choir of two hundred and thirty two.",
+    "After singing, they felt closer, and could bear more pain.",
+    "Endorphins may be the reason. But that was not proven."
+   ]
+  },
+  {
+   "key": "heart",
+   "lines": [
+    "In Sweden, eleven young people sang a hymn together.",
+    "Their hearts sped up, and slowed down, in step.",
+    "Song guides the breath, and breath guides the heart."
+   ]
+  },
+  {
+   "key": "temple",
+   "lines": [
+    "Jewish tradition says the Levites sang in the Temple, with a psalm for each day of the week."
+   ]
+  },
+  {
+   "key": "rome",
+   "lines": [
+    "Around the year one hundred and twelve, a Roman governor wrote about the Christians.",
+    "They met before dawn, and sang a hymn to Christ."
+   ]
+  },
+  {
+   "key": "islam",
+   "lines": [
+    "In Islam, the Quran is recited with melody, but usually not called music.",
+    "Scholars disagree about songs. Many Sufis sing poems of devotion."
+   ]
+  },
+  {
+   "key": "same",
+   "lines": [
+    "Some sing to God. Others sing at a concert, or a football match.",
+    "Either way, they breathe together."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Who did you last sing with?"
+   ]
+  }
+ ]
+}
