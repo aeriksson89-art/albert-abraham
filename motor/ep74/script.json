@@ -1,0 +1,81 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Quran": "Kor-ahn",
+  "Libet": "Libbet",
+  "Maimonides": "My-mon-i-deez",
+  "Augustine": "Aw-gus-tin"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "You chose to watch this. Or did you?",
+    "Some say your brain decided first."
+   ]
+  },
+  {
+   "key": "libet",
+   "lines": [
+    "In nineteen eighty three, Benjamin Libet asked five people to move a hand, whenever they wished.",
+    "A clock showed when they felt the urge."
+   ]
+  },
+  {
+   "key": "delay",
+   "lines": [
+    "Brain activity began about a third of a second before that feeling.",
+    "So had the brain already decided?"
+   ]
+  },
+  {
+   "key": "scan",
+   "lines": [
+    "In two thousand and eight, brain scans hinted at a choice, several seconds ahead.",
+    "But they were right only about sixty percent of the time. A coin gets fifty."
+   ]
+  },
+  {
+   "key": "noise",
+   "lines": [
+    "Newer research suggests something else.",
+    "The signal may be random noise, building up until we move.",
+    "Scientists still disagree."
+   ]
+  },
+  {
+   "key": "small",
+   "lines": [
+    "And these were tiny choices, like moving a finger.",
+    "Not whom to love, or whether to forgive."
+   ]
+  },
+  {
+   "key": "rambam",
+   "lines": [
+    "The Jewish thinker Maimonides wrote that free will is granted to everyone.",
+    "But if God knows everything? No human mind, he said, can fully grasp that."
+   ]
+  },
+  {
+   "key": "grace",
+   "lines": [
+    "Christians have argued about it for centuries.",
+    "Augustine said we need God's grace to do good. Calvin taught that God chose who will be saved."
+   ]
+  },
+  {
+   "key": "quran",
+   "lines": [
+    "The Quran speaks to whoever wills to take a right course.",
+    "And then it says, you do not will, except that God wills."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "So, are you choosing this?"
+   ]
+  }
+ ]
+}
