@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "fitra": "fit-rah"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Why do humans believe in God?",
+    "Psychologists have gone looking for an answer.",
+    "It may begin with a rustle in the dark."
+   ]
+  },
+  {
+   "key": "rustle",
+   "lines": [
+    "You hear something in the grass. Is it the wind, or a predator?",
+    "Better to guess wrong, than to be eaten."
+   ]
+  },
+  {
+   "key": "agent",
+   "lines": [
+    "One theory says our minds are quick to sense someone behind what happens.",
+    "It is famous. But the evidence is still debated."
+   ]
+  },
+  {
+   "key": "rocks",
+   "lines": [
+    "Children also look for purpose.",
+    "In one study, they were asked why some rocks are pointy.",
+    "Many said, so that animals can scratch when they itch."
+   ]
+  },
+  {
+   "key": "parents",
+   "lines": [
+    "But instinct is not the whole story.",
+    "In a study of fourteen hundred Americans,",
+    "what best predicted belief was seeing your parents live their faith."
+   ]
+  },
+  {
+   "key": "think",
+   "lines": [
+    "Does careful thinking weaken belief?",
+    "A famous experiment said yes.",
+    "But when others repeated it with more people, the effect was gone."
+   ]
+  },
+  {
+   "key": "three",
+   "lines": [
+    "A Jewish story compares Abraham to a traveller, who sees a palace in flames, and asks, who owns it?",
+    "The Christian reformer John Calvin wrote of a sense of God in every mind.",
+    "Islam speaks of fitra, a nature we are born with."
+   ]
+  },
+  {
+   "key": "limit",
+   "lines": [
+    "Explaining why we believe, does not tell us if it is true.",
+    "A believer may see a gift. A sceptic may see a habit of the brain."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Where did your belief, or your doubt, begin?"
+   ]
+  }
+ ]
+}

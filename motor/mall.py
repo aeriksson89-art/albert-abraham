@@ -351,6 +351,26 @@ def astrolab():
 def krafter():
     v=lambda j,c:L('M'+'L'.join(f'{q},{1250+j*150*max(0,min(1,(560-q)/420))**1.3+math.sin(q/34+(1.6 if j>0 else 0)*max(0,(560-q)/420))*36:.0f}' for q in range(40,562,8)),c,13)
     return space(glow(560,1250,150,'#fff3d0',.7)+v(-1,GOLD)+v(1,BLUE)+L('M'+'L'.join(f'{q},{1250+math.sin(q/34)*36:.0f}' for q in range(560,1044,8)),IVORY,20)+C(560,1236,60,'#fff3d0','filter="url(#b8)"')+C(560,1236,34,'#ffffff'))
+def someone():
+    P0=[(540,1055),(540,1125),(470,1150),(415,1240),(610,1150),(665,1240),(540,1275),(480,1395),(600,1395)]
+    o=''.join(L(f'M{P0[a][0]},{P0[a][1]}L{P0[b][0]},{P0[b][1]}',GOLD,5) for a,b in [(0,1),(1,2),(2,3),(1,4),(4,5),(1,6),(6,7),(6,8)])+''.join(C(x,y,26,'#ffe2a0','opacity=".6" filter="url(#b8)"')+spark(x,y,34 if i==0 else 20) for i,(x,y) in enumerate(P0))
+    gr=lambda y,h,c,n:''.join(P(f'M{x-9},{y}Q{x},{y-H*.6:.0f} {x+b:.0f},{y-H:.0f}Q{x+12},{y-H*.5:.0f} {x+11},{y}Z',c) for x,H,b in [(i*1100/n-10,h*random.uniform(.55,1),random.uniform(-30,46)) for i in range(n)])
+    return space(glow(540,1210,200,'#7fa8e6',.5)+o+gr(1560,230,'#1d4a4a',64)+gr(1600,190,'#0f2c34',64)+R(0,1590,1080,330,'#0b1f29'),'#4f7fe0')
+def elefant():
+    c,d='#7d86a6','#5d6685'
+    e=''.join(R(x,20,46,150,d if k else c,12) for x,k in [(-88,1),(24,1),(-140,0),(74,0)])+P('M-150,40C-180,-60 -130,-130 -20,-136C60,-140 130,-120 140,-40V60C60,90 -90,90 -150,40Z',c)+L('M-158,-20q-26,40 -18,90',c,10)+L('M196,-40C240,0 232,60 244,128',c,40)+P('M110,-130C170,-170 240,-130 232,-60C226,-10 170,10 130,-10Z',c)+L('M196,-8Q226,30 262,22',IVORY,13)+P('M120,-120C60,-130 44,-50 70,0C100,30 140,0 150,-50C152,-90 140,-116 120,-120Z','#939cbc',f'stroke="{d}" stroke-width="5"')+C(196,-78,7,'#0B1330')
+    return flat(C(770,1085,62,'#dfe5f4')+glow(770,1085,110,'#cfdcff',.5)+f'<g transform="translate(480,1270) scale(1.25)">{e}</g>'+P('M700,1485C740,1400 880,1395 930,1485Z','#8a6a4a')+''.join(C(x,y,9,IVORY) for x,y in [(770,1432),(812,1418),(856,1434)]))
+def tunnel():
+    return space(''.join(f'<circle cx="540" cy="1250" r="{r}" fill="none" stroke="{[BLUE,GOLD][i%2]}" stroke-width="{6+i*5}" opacity="{.95-i*.12:.2f}"/>' for i,r in enumerate([70,108,156,214,284]))+glow(540,1250,120,'#fff3d0',.95)+C(540,1250,62,'#fff8e4','filter="url(#b8)"')+C(540,1250,38,'#ffffff'))
+def drom():
+    m=''.join(C(x,y,r,'#dfe5f4') for x,y,r in [(560,1120,62),(620,1070,76),(706,1064,80),(780,1114,64),(670,1146,86),(520,1232,20),(492,1272,12)])+R(590,1060,160,106,'url(#gold)',10,'stroke="#8a5421" stroke-width="5"')+L('M594,1064L670,1126L746,1064','#8a5421',6)
+    b=L('M230,1270V1510M850,1360V1510','#8a5421',24)+R(230,1400,620,58,'#8a5421',10)+R(244,1356,592,56,IVORY,24)+R(262,1308,180,66,'#dfe5f4',28)+P('M440,1360C470,1276 680,1276 836,1346V1412H440Z','#3f5fa8','stroke="#2c4480" stroke-width="5"')+C(412,1312,38,'#c9b27a')
+    return flat(C(260,1120,58,'#dfe5f4')+glow(260,1120,100,'#cfdcff',.5)+b+m)
+def vordnad():
+    o=''
+    for i in range(520):
+        r=24+i*.72;a=(i%3)*2.094+math.log(r)*2.3+random.uniform(-.45,.45);o+=C(round(540+math.cos(a)*r,1),round(1190+math.sin(a)*r*.5,1),5 if i%9==0 else 2.8,[IVORY,GOLD,BLUE][i%3],f'opacity="{.95-r/560:.2f}"')
+    return space(o+glow(540,1190,80,'#fff3d0',.9)+P('M0,1530C300,1420 780,1420 1080,1530V1920H0Z','#0c1230')+C(540,1388,15,IVORY)+P('M515,1462V1432C515,1400 565,1400 565,1432V1462Z',IVORY))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -390,6 +410,9 @@ AVSNITT={
  'E63':('Kepler','Reading God’s geometry',soliden,ALL),'E64':('Al-Khwarizmi','The man behind the algorithm',algoritm,ALL),
  'E65':('Pascal','Should you bet on God?',insats,ALL),'E66':('Al-Ijliyya','The astrolabe maker',astrolab,ALL),
  'E67':('Abdus|Salam','Faith and a Nobel Prize',krafter,ALL),
+ 'E68':('Why Do We|Believe?','The psychology of faith',someone,ALL),'E69':('Do Animals|Mourn?','The roots of ritual',elefant,ALL),
+ 'E70':('Near-Death','What do people see?',tunnel,ALL),'E71':('Dreams','Messages or memory?',drom,ALL),
+ 'E72':('Awe','What the stars do to your brain',vordnad,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),
