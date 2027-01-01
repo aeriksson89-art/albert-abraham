@@ -1,0 +1,69 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Talmud": "Tahl-mood",
+  "hadith": "hah-deeth",
+  "Placebo": "Pla-see-bo",
+  "placebo": "pla-see-bo"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Can a pill with no medicine in it make you feel better?",
+    "Sometimes, yes. Even when you know."
+   ]
+  },
+  {
+   "key": "open",
+   "lines": [
+    "In one study, people with a troubled gut got empty pills, and were told so.",
+    "After three weeks, fifty nine percent felt relief. Without pills, thirty five."
+   ]
+  },
+  {
+   "key": "tooth",
+   "lines": [
+    "In nineteen seventy eight, patients had wisdom teeth removed.",
+    "Some got relief from a placebo.",
+    "A drug that blocks the body's own painkillers took it away."
+   ]
+  },
+  {
+   "key": "asthma",
+   "lines": [
+    "But belief has limits.",
+    "For people with asthma, a fake inhaler felt almost as good as the real one.",
+    "Yet when doctors measured, only the real one clearly opened their lungs."
+   ]
+  },
+  {
+   "key": "keep",
+   "lines": [
+    "So a placebo can ease how we feel. It does not replace treatment.",
+    "And most of these studies were small, and short."
+   ]
+  },
+  {
+   "key": "prayer",
+   "lines": [
+    "What about prayer? In a study of eighteen hundred heart patients, being prayed for did not lower complications.",
+    "The researchers said this does not test whether God exists."
+   ]
+  },
+  {
+   "key": "trad",
+   "lines": [
+    "In the Talmud, doctors are given permission to heal.",
+    "In the Gospel of Mark, Jesus tells a woman, thy faith hath made thee whole.",
+    "And a hadith says, make use of medical treatment."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What has hope done for you?"
+   ]
+  }
+ ]
+}
