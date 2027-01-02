@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Ashura": "Ah-shoo-rah",
+  "Medina": "Muh-dee-nah",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "A motorway with no cars. Only children on bicycles.",
+    "Once a year, almost a whole country goes quiet."
+   ]
+  },
+  {
+   "key": "stop",
+   "lines": [
+    "It is Yom Kippur in Israel.",
+    "The airport closes. The buses stop. Radio and television go silent."
+   ]
+  },
+  {
+   "key": "air",
+   "lines": [
+    "You can even measure it in the air.",
+    "Around Tel Aviv, one exhaust gas dropped by more than eighty percent."
+   ]
+  },
+  {
+   "key": "goat",
+   "lines": [
+    "In Leviticus, this is the Day of Atonement.",
+    "A goat carries the people's sins away into the desert.",
+    "That is where we get the word scapegoat."
+   ]
+  },
+  {
+   "key": "rule",
+   "lines": [
+    "Today there is no goat. There is a fast of about twenty five hours, and prayer.",
+    "But the old rabbis added a catch.",
+    "The day cannot fix what you did to someone else, until you make peace with them."
+   ]
+  },
+  {
+   "key": "cross",
+   "lines": [
+    "Christians read that old ritual as a picture of Jesus.",
+    "They believe he made peace with God, once and for all."
+   ]
+  },
+  {
+   "key": "ashura",
+   "lines": [
+    "Many Muslims fast on the day of Ashura.",
+    "A hadith links it to a day when the Jews of Medina fasted, in memory of Moses."
+   ]
+  },
+  {
+   "key": "trial",
+   "lines": [
+    "And does forgiving help? In a trial with over four thousand people in five countries,",
+    "a short workbook on forgiveness slightly eased anxiety and low mood."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "If the world stopped today, who would you call?"
+   ]
+  }
+ ]
+}
