@@ -1,0 +1,74 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Antiochus": "An-tie-o-kus",
+  "Josephus": "Joe-see-fus",
+  "Sukkot": "Soo-kott",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "One small jar of oil. Enough for one day.",
+    "It burns for eight. But who first told that story?"
+   ]
+  },
+  {
+   "key": "revolt",
+   "lines": [
+    "About two thousand two hundred years ago, King Antiochus banned the Jewish way of life.",
+    "He took over the Temple in Jerusalem.",
+    "A family of rebels, the Maccabees, won it back."
+   ]
+  },
+  {
+   "key": "books",
+   "lines": [
+    "Two old books describe the party. Eight days of joy.",
+    "Neither one mentions oil that would not run out."
+   ]
+  },
+  {
+   "key": "lights",
+   "lines": [
+    "The historian Josephus calls the feast, Lights.",
+    "He only guesses why. He tells of no miracle either."
+   ]
+  },
+  {
+   "key": "talmud",
+   "lines": [
+    "The jar of oil appears in the Talmud, centuries later.",
+    "One historian thinks the rabbis wanted to honour light, more than war."
+   ]
+  },
+  {
+   "key": "eight",
+   "lines": [
+    "So why eight days? One of the old books has an answer.",
+    "They had missed Sukkot, an autumn feast, during the war. So they held it late."
+   ]
+  },
+  {
+   "key": "faiths",
+   "lines": [
+    "Those books are not in the Jewish Bible. Catholics and Orthodox Christians kept them.",
+    "And in John's Gospel, Jesus walks in the Temple at this feast, in winter."
+   ]
+  },
+  {
+   "key": "niche",
+   "lines": [
+    "The Quran does not mention Hanukkah.",
+    "But it compares God's light to a lamp, lit with oil from a blessed olive tree."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "Does a light have to be a miracle, to keep you going?"
+   ]
+  }
+ ]
+}
