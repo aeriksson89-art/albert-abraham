@@ -388,6 +388,30 @@ def placebo():
 def husansikte():
     w=lambda x:R(x,1190,120,104,'#ffd98c',8,'stroke="#5a3617" stroke-width="12"')+L(f'M{x+60},1190V1294M{x},1242H{x+120}','#5a3617',8)
     return flat(glow(540,1240,200)+R(690,1000,64,170,'#6a4f5a',4)+R(330,1130,420,350,'#c98a5a',4,'stroke="#5a3617" stroke-width="10"')+P('M270,1140L540,950L810,1140Z','#7a3f34','stroke="#4a221c" stroke-width="10"')+w(380)+w(580)+P('M490,1480V1395C490,1330 590,1330 590,1395V1480Z','#5a2f1c','stroke="#3a1c10" stroke-width="8"')+C(570,1420,7,GOLD)+''.join(C(x,y,r,'#dfe5f4','opacity=".85"') for x,y,r in [(170,1080,36),(215,1055,46),(265,1080,36),(850,1040,30),(892,1018,40),(936,1040,30)]))
+def trebord():
+    t=lambda x,y,m,r=135:C(x,y,r,'#dfe5f4')+C(x,y,r-7,'none','stroke="#8f9cc4" stroke-width="5"')+C(x,y,r*.74,'none','stroke="#aab4d4" stroke-width="4"')+m
+    mz=f'<g transform="translate(215,1290) rotate(8)">'+R(-76,-76,152,152,'#ecd9a8',12,'stroke="#b98a4a" stroke-width="6"')+''.join(C(-57+i*23,-57+j*23,3,'#8a5a2a') for i in range(6) for j in range(6))+''.join(C(a,b,q,'#a8672c','opacity=".55"') for a,b,q in [(-38,-30,14),(24,-46,10),(42,18,14),(-16,36,15)])+'</g>'
+    eg=''.join(f'<g transform="translate({x},{y}) rotate({r}) scale(.68)">'+P('M0,-90C50,-90 72,-10 70,22C66,70 30,86 0,86C-30,86 -66,70 -70,22C-72,-10 -50,-90 0,-90Z',c,'stroke="#3a2040" stroke-width="5"')+L('M-66,0Q-33,-26 0,0T66,0M-70,30Q-35,4 0,30T70,30','#f8e2a8',7)+'</g>' for x,y,r,c in [(503,1225,-14,'#c8553f'),(577,1230,14,'#4f7fb0')])
+    da=''.join(f'<ellipse cx="{865+a}" cy="{1292+b}" rx="36" ry="21" fill="#7a3f1e" stroke="#4a220e" stroke-width="4" transform="rotate({r} {865+a} {1292+b})"/>' for a,b,r in [(-44,20,22),(2,32,-12),(46,16,18),(-24,-18,-16),(28,-20,12),(0,-50,6)])
+    return flat(t(215,1290,mz)+t(540,1225,eg)+t(865,1290,da)+''.join(glow(x,1455,45,'#ffb95a',.8)+R(x-10,1470,20,54,IVORY,4)+P(f'M{x},1410C{x+20},1440 {x+15},1466 {x},1468C{x-15},1466 {x-20},1440 {x},1410Z','#ffd98c') for x in (378,702)))
+def hanukia():
+    o=''
+    for i in range(1,5):
+        o+=L(f'M{540-i*82},1190V1225C{540-i*82},{1270+i*26} {540-i*42},{1275+i*36} 540,{1275+i*36}C{540+i*42},{1275+i*36} {540+i*82},{1270+i*26} {540+i*82},1225V1190',GOLD,18)
+    o+=L('M540,1160V1490',GOLD,24)+P('M400,1520H680L640,1478H440Z','url(#gold)')
+    for i in range(-4,5):
+        x,y=540+i*82,1150 if i==0 else 1184
+        o+=R(x-26,y,52,18,'#f3cf7f',6)+R(x-11,y-84,22,82,IVORY if i%2 else '#9cc0f0',4)+C(x,y-120,44,'#ffb95a','opacity=".6" filter="url(#b8)"')+P(f'M{x},{y-158}C{x+24},{y-122} {x+17},{y-88} {x},{y-86}C{x-17},{y-88} {x-24},{y-122} {x},{y-158}Z','#ffd98c')+P(f'M{x},{y-130}C{x+11},{y-112} {x+8},{y-92} {x},{y-91}C{x-8},{y-92} {x-11},{y-112} {x},{y-130}Z','#fffaf0')
+    return flat(o)
+def tomvag():
+    w=lambda y:2+(y-1250)/55
+    bk=lambda x,y,z,c,k:f'<g transform="translate({x},{y}) scale({z})">'+''.join(C(a,0,52,'none',f'stroke="{IVORY}" stroke-width="9"') for a in (-78,78))+L('M-78,0L-34,-82L48,-86L0,0ZM-34,-82L0,0M78,0L44,-112H74',c,11)+L('M-56,-98H-14','#8a5421',14)+L('M-32,-118L18,-56L10,10',k,18)+L('M-34,-112L0,-186',k,40)+L('M4,-176L62,-118',k,15)+C(14,-236,31,k)+P('M-18,-242A32,32 0 0 1 46,-242Z',c)+'</g>'
+    return glow(540,1210,330)+''.join(R(i*96-30,1120-((i*53)%90),84,260,'#141c42',3) for i in range(12))+P('M-20,1250H1100V1920H-20Z','#161e40')+P('M505,1250H575L1180,1920H-100Z','#2b3561')+L('M505,1250L-100,1920M575,1250L1180,1920','#cfd8ee',7)+''.join(P(f'M{540-w(a):.0f},{a:.0f}H{540+w(a):.0f}L{540+w(b):.0f},{b:.0f}H{540-w(b):.0f}Z',IVORY,'opacity=".85"') for a,b in [(1250+(i/7)**2*670,1250+((i+.55)/7)**2*670) for i in range(7)])+bk(330,1470,1.2,GOLD,IVORY)+bk(760,1410,.9,BLUE,'#f0cfa0')
+def fanus():
+    return flat(moon(250,1150,88,'#fff0c8')+spark(330,1080,30)+spark(850,1120,36,'#ffe2a0')+spark(770,1040,20)+glow(590,1290,220,'#ffb95a',.8)+f'<g transform="translate(590,1310) scale(1.35)">'+C(0,-158,16,'none',f'stroke="{GOLD}" stroke-width="7"')+P('M-44,-88C-40,-126 -14,-132 0,-146C14,-132 40,-126 44,-88Z','url(#gold)')+P('M-52,-86H52L78,40L48,96H-48L-78,40Z','#ffe3a0','stroke="#8a5421" stroke-width="7"')+P('M-52,-86H-26L-39,40L-44,96H-48L-78,40Z','#4f8f9c')+P('M52,-86H26L39,40L44,96H48L78,40Z','#4f8f9c')+L('M-26,-86L-39,40L-23,96M26,-86L39,40L23,96M-66,-20H66M-78,40H78','#8a5421',6)+P('M0,-40C24,-4 17,28 0,30C-17,28 -24,-4 0,-40Z','#ff9a3c')+R(-60,94,120,20,GOLD,6,'stroke="#8a5421" stroke-width="5"')+'</g>')
+def hangmatta():
+    tr=lambda x:L(f'M{x},1500C{x-10},1380 {x+10},1260 {x},1130','#6b4420',40)+''.join(C(x+a,b,r,c) for a,b,r,c in [(-72,1120,82,'#2f6a50'),(72,1120,84,'#2f6a50'),(0,1060,104,'#3f8a62')])
+    return flat(tr(170)+tr(910)+L('M172,1290Q350,1390 540,1400T908,1290M172,1290Q350,1460 540,1482T908,1290','#c9b27a',7)+P('M300,1352Q540,1470 780,1352Q680,1512 540,1516T300,1352Z','#d9705e','stroke="#8a3a2c" stroke-width="7"')+''.join(L(f'M{540+a},{1412-abs(a)*.14}L{540+a*.9},{1502-abs(a)*.26}',IVORY,9) for a in (-105,-35,35,105))+moon(540,1180,70,'#fff0c8')+spark(650,1120,22))
 AVSNITT={
  '01':('One Family','3 religions, 1 album',album,ALL),'02':('Adam & Eve','1 garden, 3 readings',garden,ALL),'03':('Noah','1 flood, 3 books',ark,ALL),
  '04':('Abraham','1 man, 3 religions',lambda:desert(TENT),ALL),'05':('Moses','Same sea, same law',moses,ALL),'06':('David &|Solomon','2 kings, 3 books',kings,ALL),
@@ -433,6 +457,9 @@ AVSNITT={
  'E73':('Singing|Together','Why it bonds us',korsang,ALL),'E74':('Free Will','Are you choosing this?',vagskal,ALL),
  'E75':('Conscious-|ness','The hard problem',medvetande,ALL),'E76':('Placebo','When belief changes the body',placebo,ALL),
  'E77':('Pareidolia','Faces in the clouds',husansikte,ALL),
+ 'E78':('Passover,|Easter, Eid','3 feasts of freedom?',trebord,ALL),'E79':('Hanukkah','The light that lasted',hanukia,ALL),
+ 'E80':('Yom Kippur','The day everything stops',tomvag,ALL),'E81':('Laylat|al-Qadr','The night of power',fanus,ALL),
+ 'E82':('Sabbath','Who invented the weekend?',hangmatta,ALL),
  'Q1':('The Dice','Is the world decided?',dice,()),'Q2':('Entanglement','Far apart, still one?',entangle,()),'Q3':('Uncertainty','Can we know it all?',lens,()),
  'Q4':('Quantum|Computers','Many things at once',chip,()),'Q5':('The Moment|We Look','The measurement problem',look,()),'Q6':('Quantum|Biology','Does life use it?',leaf,()),
  'Q7':('Light','What is it, really?',light,()),'Q8':('Atoms',"Why can't you walk through walls?",wall,()),

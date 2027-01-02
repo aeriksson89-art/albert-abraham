@@ -1,0 +1,79 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Pâques": "Pack",
+  "Pesach": "Pay-sakh",
+  "Eid al-Fitr": "Eed al-Fitter",
+  "Eid al-Adha": "Eed al-Ad-ha",
+  "Eid slowly": "Eed slowly",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Three feasts. Three tables.",
+    "Are they all about freedom?"
+   ]
+  },
+  {
+   "key": "seder",
+   "lines": [
+    "At Passover, Jews eat flat bread and bitter herbs.",
+    "An old rule says, see yourself as if you had just walked out of Egypt."
+   ]
+  },
+  {
+   "key": "name",
+   "lines": [
+    "Easter grew out of that same feast.",
+    "In French it is Pâques. In Russian, Paskha.",
+    "Both go back to Pesach, the Hebrew name for Passover."
+   ]
+  },
+  {
+   "key": "lamb",
+   "lines": [
+    "Paul wrote that Christ is our Passover lamb.",
+    "For Christians, Easter means freedom from sin and death."
+   ]
+  },
+  {
+   "key": "eid",
+   "lines": [
+    "Islam has two great feasts.",
+    "Eid al-Fitr ends the fast of Ramadan.",
+    "Eid al-Adha remembers Abraham, ready to give up his son. An animal was offered instead."
+   ]
+  },
+  {
+   "key": "share",
+   "lines": [
+    "Many families share the meat with the poor.",
+    "Here the heart is not escape. It is thanks, and trust in God."
+   ]
+  },
+  {
+   "key": "moon",
+   "lines": [
+    "All three follow the moon.",
+    "Jews add a leap month, to keep Passover in spring.",
+    "The Muslim year is about eleven days shorter than the sun's. So Eid slowly travels through every season."
+   ]
+  },
+  {
+   "key": "dig",
+   "lines": [
+    "Did it all happen? Historians still debate the exodus.",
+    "And no dig can settle a miracle.",
+    "But for thousands of years, people have sat down, and told the story again."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What does freedom taste like to you?"
+   ]
+  }
+ ]
+}
