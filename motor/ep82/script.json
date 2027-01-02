@@ -1,0 +1,77 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Constantine": "Constan-tine",
+  "1908": "Nineteen oh eight",
+  "1929": "nineteen twenty nine",
+  "1940": "nineteen forty",
+  "321": "three twenty one",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "Who invented the weekend?",
+    "Moses, Babylon, or a cotton mill?"
+   ]
+  },
+  {
+   "key": "sky",
+   "lines": [
+    "A day is the Earth turning. A year is one trip around the Sun.",
+    "But a week? Nothing in the sky takes exactly seven days."
+   ]
+  },
+  {
+   "key": "babylon",
+   "lines": [
+    "Many say it came from Babylon. But one leading historian finds no proof of that.",
+    "The oldest steady seven day week we know of is Jewish."
+   ]
+  },
+  {
+   "key": "torah",
+   "lines": [
+    "In the Torah, God rests on the seventh day.",
+    "So everyone must rest. Servants too, and even the animals."
+   ]
+  },
+  {
+   "key": "sunday",
+   "lines": [
+    "Christians chose Sunday, the day they believe Jesus rose.",
+    "In the year 321, the emperor Constantine made it a day of rest in the cities."
+   ]
+  },
+  {
+   "key": "friday",
+   "lines": [
+    "In Islam, Friday is for prayer together.",
+    "The Quran says, leave your trade. And when the prayer is over, you may go back to it."
+   ]
+  },
+  {
+   "key": "mill",
+   "lines": [
+    "1908. A mill in New England starts closing on Saturdays too, for its Jewish workers.",
+    "Sunday was already free. That made two days.",
+    "Henry Ford followed in the nineteen twenties."
+   ]
+  },
+  {
+   "key": "soviet",
+   "lines": [
+    "In 1929, the Soviet Union tried to end the weekend.",
+    "Workers got different days off, marked by colour.",
+    "Families were split. By 1940, the old week was back."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "When did you last truly rest?"
+   ]
+  }
+ ]
+}
