@@ -1,0 +1,75 @@
+{
+ "speed": 1.08,
+ "say": {
+  "Laylat al-Qadr": "Lay-lat al-Kadder",
+  "Qadr": "Kadder",
+  "Shavuot": "Shah-voo-ott",
+  "Quran": "Kor-ahn"
+ },
+ "scenes": [
+  {
+   "key": "hook",
+   "lines": [
+    "One night, better than a thousand months.",
+    "That is more than eighty three years. A whole lifetime."
+   ]
+  },
+  {
+   "key": "quran",
+   "lines": [
+    "In Islam, this is Laylat al-Qadr, the Night of Power.",
+    "Muslims believe it is when the Quran was first sent down."
+   ]
+  },
+  {
+   "key": "word",
+   "lines": [
+    "The word Qadr can mean power, or measure, or destiny.",
+    "So some call it the Night of Decree."
+   ]
+  },
+  {
+   "key": "date",
+   "lines": [
+    "But which night is it? Nobody knows for sure.",
+    "A hadith says, search the odd nights, among the last ten of Ramadan.",
+    "Many Sunnis mark the twenty seventh. Many Shia look to the twenty third."
+   ]
+  },
+  {
+   "key": "dawn",
+   "lines": [
+    "So people fill the mosques, and pray for hours.",
+    "The chapter about this night is only five verses long. It ends with peace, until dawn."
+   ]
+  },
+  {
+   "key": "others",
+   "lines": [
+    "Other faiths have their own long nights.",
+    "On Shavuot, many Jews study until morning, to remember Sinai.",
+    "And early Christians kept watch all night before Easter."
+   ]
+  },
+  {
+   "key": "sleep",
+   "lines": [
+    "Science cannot find the night. But it can count sleep.",
+    "Across twenty four studies, people slept almost an hour less during Ramadan."
+   ]
+  },
+  {
+   "key": "leaf",
+   "lines": [
+    "And in Birmingham lies a very old page of the Quran.",
+    "Its parchment was dated to between 568 and 645. That overlaps with Muhammad's lifetime."
+   ]
+  },
+  {
+   "key": "end",
+   "lines": [
+    "What would you stay awake for?"
+   ]
+  }
+ ]
+}
